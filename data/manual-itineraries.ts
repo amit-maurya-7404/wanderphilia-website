@@ -3945,14 +3945,16 @@ export const kpmgPawnaManualItinerary: ManualItinerary = {
   leadName: 'KPMG Team',
   vehicleType: 'Self-Drive / AC Coach Available on Request',
   mealPlan: 'Evening Snacks, Barbecue Starters, Unlimited Buffet Dinner & Morning Breakfast',
-  heroImage: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1600&q=85',
+  heroImage: '/images/pawna/pool-camp-04.avif',
   galleryImages: [
-    'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80'
+    '/images/pawna/pool-camp-04.avif',
+    '/images/pawna/pool-camp-01.avif',
+    '/images/pawna/pool-camp-05.avif',
+    '/images/pawna/pool-camp-07.avif',
+    '/images/pawna/pool-camp-09.avif',
+    '/images/pawna/pool-camp-13.avif',
+    '/images/pawna/pool-camp-15.avif',
+    '/images/pawna/pool-camp-17.avif'
   ],
   moments: [
     'Lakeside Swimming Pool relaxation overlooking scenic Pawna Lake waters',
@@ -4017,7 +4019,7 @@ export const kpmgPawnaManualItinerary: ManualItinerary = {
         }
       ],
       stayLocation: 'Pawna Lake (Lakeside Pool Campsite)',
-      image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/pawna/pool-camp-04.avif',
       meals: 'Evening Snacks, Barbecue Starters & Buffet Dinner'
     },
     {
@@ -4046,7 +4048,7 @@ export const kpmgPawnaManualItinerary: ManualItinerary = {
         }
       ],
       stayLocation: 'Departure',
-      image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/pawna/pool-camp-07.avif',
       meals: 'Breakfast'
     }
   ],
