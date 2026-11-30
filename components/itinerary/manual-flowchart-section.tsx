@@ -210,14 +210,6 @@ export function ManualFlowchartSection({
                 <h3 className="text-xs sm:text-base font-black text-stone-900 tracking-tight leading-snug break-words whitespace-normal flex-1">
                   {cleanHeadline}
                 </h3>
-
-                {/* Optional Duration & KM Pill */}
-                {day.durationNote && (
-                  <span className="hidden md:inline-flex items-center gap-1 bg-stone-100 text-stone-700 text-xs font-semibold px-2.5 py-1 rounded-lg border border-stone-200 shrink-0">
-                    <Clock className="w-3 h-3 text-orange-600 shrink-0" />
-                    <span>{day.durationNote}</span>
-                  </span>
-                )}
               </div>
 
               {/* Right Chevron Toggle Button */}
