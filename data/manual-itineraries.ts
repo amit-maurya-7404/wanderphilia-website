@@ -7619,6 +7619,382 @@ export const thailandDimpleRevised2ManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const thailandDimpleRevised3ManualItinerary: ManualItinerary = {
+  id: 'thailand-dimple-revised-3',
+  slug: 'thailand-dimple-revised-3',
+  title: "7 Days Curated Thailand Getaway Specially Curated for Ms. Dimple",
+  subtitle: 'Bangkok, Krabi & Phuket with Grand Palace & Yona Beach Club (Revised 3)',
+  duration: '6 Nights / 7 Days | 06 Dec – 12 Dec 2026',
+  numNights: 6,
+  numDays: 7,
+  dates: '06 Dec – 12 Dec 2026',
+  route: 'New Delhi → Bangkok (2N) → Krabi (2N) → Phuket (2N) → New Delhi',
+  routeSummary: '2N Bangkok | 2N Krabi | 2N Phuket',
+  destination: 'Thailand',
+  travelStyle: 'Curated Tropical Escape with Beach Club',
+  tripType: 'Customised Private Holiday',
+  leadName: 'Ms. Dimple',
+  vehicleType: 'Private 1-SUV for Airport, Sightseeing & Inter-City Transfers + 2 Private Sedans Bangkok Airport Arrival',
+  mealPlan: 'Self-Booked (Chao Phraya Indian Dinner Cruise, Krabi 4-Island Lunch & Phi Phi Island Lunch Included)',
+  heroImage: 'https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1600&q=85',
+  galleryImages: [
+    'https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80'
+  ],
+  accommodations: [
+    { city: 'Bangkok', nights: 2, hotelName: 'Self-Booked', roomCategory: 'Self-Booked' },
+    { city: 'Krabi', nights: 2, hotelName: 'Self-Booked', roomCategory: 'Self-Booked' },
+    { city: 'Phuket', nights: 2, hotelName: 'Self-Booked', roomCategory: 'Self-Booked' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: 'Sun, 06 Dec',
+      title: 'Day 1 | Welcome to Bangkok — Private Transfer (2 Sedans) & Leisure',
+      route: 'Bangkok Suvarnabhumi Airport (BKK) → Bangkok Hotel',
+      durationNote: 'Arrival & Private Transfer (1-Sedan + 1-Sedan)',
+      intro: 'Sawasdee! Arrive in vibrant Bangkok at 14:10 on Air India from New Delhi. Meet our representative at the airport arrival hall and board your two private sedans (1-Sedan + 1-Sedan) for a smooth and comfortable transfer to your Bangkok hotel. Check-in, unpack, and enjoy your evening at leisure exploring nearby night markets, riverside cafés, or relaxing with authentic Thai massage.',
+      timeline: [
+        '02:10 PM - Land at Bangkok Suvarnabhumi Airport (BKK) via Air India Flight from New Delhi',
+        'Warm meet-and-greet by our representative at the airport arrival hall',
+        'Private transfer from Bangkok Airport to Bangkok hotel in 2 private sedans (1-Sedan + 1-Sedan)',
+        'Check-in at your hotel, freshen up and relax',
+        'Evening at leisure to explore local night markets, vibrant street food, or riverside walkways',
+        'Overnight stay in Bangkok [1N]'
+      ],
+      stayLocation: 'Bangkok (Self-Booked)',
+      image: 'https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: 'Mon, 07 Dec',
+      title: 'Day 2 | Grand Palace & Emerald Buddha + Wat Arun & Wat Pho Tour (1-SUV) + Chao Phraya Dinner Cruise',
+      route: 'Bangkok Hotel → Grand Palace (Emerald Buddha) → Wat Pho (Reclining Buddha) → Wat Arun → Gems Gallery → Chao Phraya River Pier',
+      durationNote: '10:00 AM Private 1-SUV City & Temple Tour + 05:00 PM SIC Indian Dinner Cruise',
+      intro: 'A culturally immersive day in Bangkok! At 10:00 AM, board your private 1-SUV to explore Thailand\'s most sacred royal and religious sanctuaries with all entrance tickets included: the magnificent Grand Palace and Temple of the Emerald Buddha, the revered Wat Pho with its giant Reclining Buddha, the stunning riverside Wat Arun (Temple of Dawn), and the world-class Gems Gallery. In the evening at 05:00 PM, transfer to board the romantic Chao Phraya Dinner Cruise featuring a delicious Indian buffet, live music, and illuminated river views.',
+      timeline: [
+        'Morning: Breakfast at your hotel',
+        '10:00 AM: Private 1-SUV pickup from hotel lobby for comprehensive Royal & Temple Tour',
+        'Visit The Grand Palace & Wat Phra Kaew (Emerald Buddha) — marvel at Thailand\'s most iconic royal sanctuary with intricate gold leaf carvings and sacred Buddha (Tickets Included for 4 Adults)',
+        'Visit Wat Pho (Temple of the Reclining Buddha) — see the majestic 46-meter-long gold-plated reclining Buddha and birth home of traditional Thai massage (Tickets Included for 4 Adults)',
+        'Visit Wat Arun Ratchawararam (Temple of Dawn) — admire the iconic towering riverside prang adorned with colorful porcelain and seashells (Tickets Included for 4 Adults)',
+        'Visit Gems Gallery — Asia\'s largest certified gemstone and jewelry center with guided demonstration',
+        'Return to hotel to relax and freshen up',
+        '05:00 PM: SIC pickup from hotel lobby to Chao Phraya River Pier',
+        'Board the Chao Phraya River Dinner Cruise — savor a sumptuous Indian buffet dinner, enjoy live band performances, and admire night-lit views of Bangkok\'s historic riverside landmarks',
+        'SIC return transfer back to hotel',
+        'Overnight stay in Bangkok [2N]'
+      ],
+      sections: [
+        {
+          title: 'Included Sightseeing & Attractions Today:',
+          items: [
+            'Private 1-SUV for Grand Palace Tour + 2 Temples + Gems Gallery (10:00 AM Pick up)',
+            'Grand Palace & Emerald Buddha admission tickets included (4 Adults)',
+            'Wat Arun Ratchawararam (Temple of Dawn) admission tickets included (4 Adults)',
+            'Wat Pho (Reclining Buddha) admission tickets included (4 Adults)',
+            'Gems Gallery visit included',
+            'Chao Phraya River Dinner Cruise with Indian Dinner & roundtrip SIC transfers included (5:00 PM Pick up, 4 Adults)'
+          ]
+        }
+      ],
+      stayLocation: 'Bangkok (Self-Booked)',
+      image: 'https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast & Cruise Dinner'
+    },
+    {
+      day: 3,
+      date: 'Tue, 08 Dec',
+      title: 'Day 3 | Fly to Krabi — Private 1-SUV Airport Transfers & Beachside Relaxation',
+      route: 'Bangkok Hotel → BKK Airport ✈ Krabi Airport (KBV) → Krabi Hotel',
+      durationNote: 'Domestic Flight & Private 1-SUV Transfers',
+      intro: 'Check out from Bangkok and transfer in your private 1-SUV to Bangkok Airport for your morning flight to Krabi. On arrival at Krabi International Airport, your private 1-SUV awaits to whisk you to your tropical beach resort. Spend the afternoon and evening at leisure on Ao Nang Beach.',
+      timeline: [
+        'Early morning check-out from Bangkok hotel',
+        'Private 1-SUV transfer from Bangkok hotel to Bangkok Airport (BKK)',
+        '07:00 AM - 08:30 AM: Flight Vietjet Air to Krabi International Airport (KBV) [Self-Booked]',
+        'Arrival at Krabi Airport & private 1-SUV transfer to your Krabi hotel',
+        'Check-in at your hotel and relax amidst lush limestone cliffs and sea breeze',
+        'Afternoon & evening at leisure to explore Ao Nang Beach, local night markets, and seaside cafés',
+        'Overnight stay in Krabi [1N]'
+      ],
+      sections: [
+        {
+          title: 'Transfers Included Today:',
+          items: [
+            'Private 1-SUV transfer: Bangkok Hotel to Bangkok Airport',
+            'Private 1-SUV transfer: Krabi Airport to Krabi Hotel'
+          ]
+        }
+      ],
+      stayLocation: 'Krabi (Self-Booked)',
+      image: 'https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast'
+    },
+    {
+      day: 4,
+      date: 'Wed, 09 Dec',
+      title: 'Day 4 | Krabi 4-Island Tour by Long Tail Boat with Lunch',
+      route: 'Ao Nang Pier ⛵ Koh Poda, Chicken Island, Tup Island & Phra Nang Cave Beach',
+      durationNote: '08:00 AM Island Hopping Excursion (SIC Transfer - Tuk Tuk)',
+      intro: 'Embark on Krabi\'s signature island hopping adventure by traditional Long Tail Boat! Cruise across turquoise Andaman waters to Koh Poda, Chicken Island, the famous sandbar at Tup Island, and dramatic Phra Nang Cave Beach. Enjoy snorkeling among coral reefs and a delicious island lunch.',
+      timeline: [
+        'Breakfast at hotel',
+        '08:00 AM: Tuk Tuk / SIC transfer pickup from hotel to the boat pier',
+        'Board traditional Long Tail Boat for Krabi 4 Island Tour (4 Adults)',
+        'Visit Koh Poda with powdery white sands and crystal-clear waters',
+        'Cruise past Chicken Island for photo opportunities and vibrant reef snorkeling',
+        'Walk across the miraculous sandbar connecting Tup and Mor Islands during low tide',
+        'Visit sacred Phra Nang Cave Beach surrounded by limestone karsts and emerald lagoons',
+        'Boxed picnic lunch included on the island',
+        'Afternoon boat ride back to pier and Tuk Tuk transfer back to hotel',
+        'Evening at leisure in Ao Nang',
+        'Overnight stay in Krabi [2N]'
+      ],
+      sections: [
+        {
+          title: 'Krabi 4-Island Tour Details:',
+          items: [
+            'Long Tail Boat 4-Island Tour with life jackets & snorkeling masks (4 Adults)',
+            'Boxed picnic lunch & drinking water included',
+            'Roundtrip Tuk Tuk / SIC pier transfers included (08:00 AM Pick up)',
+            'Note: National Park Fee (NPF) payable directly on spot as per government rules'
+          ]
+        }
+      ],
+      stayLocation: 'Krabi (Self-Booked)',
+      image: 'https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast & Island Lunch'
+    },
+    {
+      day: 5,
+      date: 'Thu, 10 Dec',
+      title: 'Day 5 | Scenic Drive to Phuket with Enroute City Tour + Yona Beach Club Afternoon Pass',
+      route: 'Krabi Hotel → Scenic Drive across Sarasin Bridge → Enroute Phuket City Tour → Phuket Hotel → Yona Beach Club (Patong Area)',
+      durationNote: '08:00 AM Overland Transfer (1-SUV) & 03:30 PM Yona Beach Club Transfer (1-SUV)',
+      intro: 'After breakfast, depart Krabi in your private 1-SUV for a picturesque overland journey to Phuket Island. Along the way, enjoy an enroute Phuket City Tour discovering historic Sino-Portuguese heritage in Old Phuket Town and coastal viewpoints before checking into your Phuket hotel. In the afternoon at 03:30 PM, transfer by private 1-SUV to the world-famous Yona Beach Club — the ultimate multi-level floating beach club offering infinity pools, vibrant music, and panoramic Andaman sunset views!',
+      timeline: [
+        'Breakfast at hotel and check-out',
+        '08:00 AM: Private 1-SUV pickup from Krabi hotel',
+        'Scenic overland journey from Krabi through Phang Nga province and across iconic Sarasin Bridge',
+        'Enroute Phuket City Tour in private 1-SUV — explore historic Old Phuket Town, vibrant Sino-Portuguese architecture, street murals, and island viewpoints',
+        'Arrive at your Phuket hotel and check-in',
+        '03:30 PM: Private 1-SUV pickup from hotel to Yona Beach Club pier (Patong Area)',
+        'Board shuttle boat to Yona Beach Club — Thailand\'s premier luxury floating oasis',
+        'Enjoy Yona Beach Club Afternoon Pass (2 Male Passes + 2 Lady Passes included for 4 Adults)',
+        'Soak in the 22-meter infinity pool, 360-degree ocean views, curated DJ lounge music, and sunset atmosphere',
+        'Evening: Boat & private transfer back to hotel',
+        'Overnight stay in Phuket [1N]'
+      ],
+      sections: [
+        {
+          title: 'Highlights Included Today:',
+          items: [
+            'Private 1-SUV for Krabi to Phuket overland transfer with Enroute Phuket City Tour (08:00 AM Pick up)',
+            'Private 1-SUV transfer from Phuket Hotel to Yona Beach Club pier (Patong Area, 03:30 PM Pick up)',
+            'Yona Beach Club Afternoon Pass (MALE): 2 Adults included',
+            'Yona Beach Club Afternoon Pass (LADY): 2 Adults included',
+            'Access to multi-level floating beach club, pools, and sunset entertainment'
+          ]
+        }
+      ],
+      stayLocation: 'Phuket (Self-Booked)',
+      image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: 'Fri, 11 Dec',
+      title: 'Day 6 | Phuket to Phi Phi Islands Excursion by Speed Boat with Lunch',
+      route: 'Phuket Boat Pier 🚤 Maya Bay, Viking Cave, Pileh Lagoon, Monkey Beach & Phi Phi Don',
+      durationNote: '08:00 AM Full Day Speedboat Excursion (SIC Transfer)',
+      intro: 'Discover the world-famous Phi Phi Islands on an exhilarating high-speed speedboat tour! Cruise into world-famous Maya Bay, swim in the turquoise waters of Pileh Lagoon, see Viking Cave and Monkey Beach, and snorkel with exotic marine life before enjoying a buffet lunch on Phi Phi Don.',
+      timeline: [
+        'Early breakfast at hotel',
+        '08:00 AM: SIC transfer pickup from hotel to the Phuket boat pier',
+        'Board high-speed Speed Boat for full day Phi Phi Island Tour (4 Adults)',
+        'Cruise into world-famous Maya Bay (featured in the movie "The Beach")',
+        'Sightseeing at Viking Cave, emerald Pileh Lagoon, and Monkey Beach',
+        'Snorkeling in crystal-clear waters amongst colorful coral reefs and exotic fish',
+        'Delicious buffet lunch included at a beachside restaurant on Phi Phi Don',
+        'Relax on white powdery sands and capture unforgettable tropical photos',
+        'Afternoon speedboat cruise back to Phuket pier',
+        'SIC transfer back to your hotel',
+        'Overnight stay in Phuket [2N]'
+      ],
+      sections: [
+        {
+          title: 'Phi Phi Tour Inclusions:',
+          items: [
+            'Speed Boat excursion to Phi Phi Islands with life jackets & snorkeling gear (4 Adults)',
+            'Buffet lunch on the island included',
+            'Roundtrip hotel-pier SIC transfers included (08:00 AM Pick up)',
+            'Note: National Park Fee (NPF) payable directly on spot as per government rules'
+          ]
+        }
+      ],
+      stayLocation: 'Phuket (Self-Booked)',
+      image: 'https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast & Island Lunch'
+    },
+    {
+      day: 7,
+      date: 'Sat, 12 Dec',
+      title: 'Day 7 | Leisure Day in Phuket & Private 1-SUV Departure Airport Transfer',
+      route: 'Phuket Hotel → Phuket International Airport (HKT) → New Delhi (DEL)',
+      durationNote: 'Leisure Day & Departure Transfer in Private 1-SUV',
+      intro: 'Enjoy your final day at leisure in Phuket for beachside relaxation, last-minute shopping at Jungceylon or Central Phuket, and indulging in Thai street food before your private 1-SUV evening transfer to Phuket International Airport for your flight home to New Delhi.',
+      timeline: [
+        'Breakfast at hotel and check-out (luggage stored safely at hotel reception)',
+        'Full day at leisure for beach activities, Thai massage, and souvenir shopping',
+        '07:30 PM: Private 1-SUV pickup from Phuket hotel',
+        'Smooth private transfer to Phuket International Airport (HKT)',
+        '10:40 PM: Board IndiGo flight back to New Delhi',
+        '02:00 AM (+1 day, 13 Dec): Land safely at New Delhi (DEL) with wonderful, lifelong memories of your Thailand vacation!'
+      ],
+      sections: [
+        {
+          title: 'Transfer Included Today:',
+          items: [
+            'Private 1-SUV transfer: Phuket Hotel to Phuket Airport (07:30 PM Pick up)'
+          ]
+        }
+      ],
+      stayLocation: 'Onward Flight to New Delhi — Tour Concludes',
+      image: 'https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast',
+      signOff: 'Wishing Ms. Dimple a magical and unforgettable Thailand holiday with Wanderphilia! 🌴✈️'
+    }
+  ],
+  inclusions: [
+    'Hotels / Accommodations: Self-Booked',
+    'Bangkok Airport to Bangkok Hotel Private Transfer (1-Sedan + 1-Sedan)',
+    'Bangkok Grand Palace & Emerald Buddha + Wat Arun + Wat Pho (Reclining Buddha) Tour + Gems Gallery in Private 1-SUV (10:00 AM Pick up)',
+    'All Temple & Palace Admission Tickets: Grand Palace (Emerald Buddha), Wat Arun & Wat Pho for 4 Adults',
+    'Chao Phraya River Dinner Cruise with Indian Buffet & Roundtrip SIC Transfers (5:00 PM Pick up, 4 Adults)',
+    'Bangkok Hotel to Bangkok Airport Private Transfer (1-SUV)',
+    'Krabi Airport to Krabi Hotel Private Transfer (1-SUV)',
+    'Krabi 4 Island Tour by Long Tail Boat with Lunch & SIC Tuk-Tuk Transfers (8:00 AM Pick up, 4 Adults)',
+    'Krabi Hotel to Phuket Hotel Private Transfer with Enroute Phuket City Tour (8:00 AM Pick up, 1-SUV)',
+    'Phuket Hotel to Yona Beach Club Private Transfer (3:30 PM Pick up, 1-SUV, Patong Area)',
+    'Yona Beach Club Afternoon Admission Passes (2 Male Passes + 2 Lady Passes for 4 Adults)',
+    'Phuket Phi Phi Islands Tour by Speed Boat with Lunch & Roundtrip SIC Transfers (8:00 AM Pick up, 4 Adults)',
+    'Phuket Hotel to Phuket Airport Private Transfer (1-SUV)',
+    'All driver allowances, fuel, tolls, and inter-city vehicle charges',
+    'On-ground 24x7 Wanderphilia customer support throughout the trip'
+  ],
+  exclusions: [
+    'Hotels / Resort Accommodations (Self-Booked)',
+    'Flights (Self-Booked - Details shown for travel schedule reference)',
+    'National Park Fees (NPF) for Krabi 4 Island Tour & Phi Phi Island Tour (payable directly on spot)',
+    'Food, beverage credits or cabana minimum spend at Yona Beach Club beyond admission passes',
+    'Personal expenses, tips, porterage, telephone calls, laundry, room mini-bar',
+    'Meals and drinks not mentioned under package inclusions',
+    'Any early check-in or late check-out charges',
+    'Travel insurance or anything not mentioned under package inclusions'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity from return date',
+    'Printout of return flight tickets and hotel vouchers',
+    'Lightweight cotton clothes and swimwear for beaches and islands',
+    'Modest attire covering shoulders and knees for Bangkok Temples & Grand Palace',
+    'Comfortable walking shoes & flip-flops for beach excursions',
+    'High SPF sunscreen, UV sunglasses, and sun hat',
+    'Waterproof pouch for mobile phone and electronics during boat tours',
+    'Universal travel adapter (Thailand plugs Type A, B, C & O)',
+    'Forex card / Thai Baht currency for local shopping & personal expenses'
+  ],
+  flightQuotations: [
+    {
+      optionId: 'thailand-dimple-revised-3-flights',
+      optionTitle: 'Confirmed Flight Schedule (Air India + Vietjet + IndiGo)',
+      totalPrice: 0,
+      paxDetails: '4 Adults (New Delhi - Bangkok - Krabi - Phuket - New Delhi)',
+      isExcludedFromPackage: false,
+      note: 'Flights as per traveler schedule: Air India (DEL-BKK 08:20-14:10), Vietjet Air (BKK-KBV 07:00-08:30), IndiGo (HKT-DEL 22:40-02:00+1).',
+      sectors: [
+        {
+          fromCity: 'New Delhi (DEL)',
+          toCity: 'Bangkok (BKK)',
+          fromAirport: 'Indira Gandhi International Airport (DEL)',
+          toAirport: 'Suvarnabhumi Airport (BKK)',
+          fromCode: 'DEL',
+          toCode: 'BKK',
+          airline: 'Air India',
+          flightNumber: 'Air India',
+          journeyType: 'Onward International',
+          departureDate: 'Sun, 06 Dec',
+          departureTime: '08:20',
+          arrivalDate: 'Sun, 06 Dec',
+          arrivalTime: '14:10',
+          duration: '4 h 20 m',
+          stops: 'Non Stop',
+          cabinClass: 'Economy',
+          baggage: 'Cabin 7 KG | Check-in 20 KG'
+        },
+        {
+          fromCity: 'Bangkok (BKK)',
+          toCity: 'Krabi (KBV)',
+          fromAirport: 'Suvarnabhumi Airport (BKK)',
+          toAirport: 'Krabi International Airport (KBV)',
+          fromCode: 'BKK',
+          toCode: 'KBV',
+          airline: 'Vietjet Air (Aero V.I.P. Ltd)',
+          flightNumber: 'Vietjet Air',
+          journeyType: 'Domestic Transfer',
+          departureDate: 'Tue, 08 Dec',
+          departureTime: '07:00',
+          arrivalDate: 'Tue, 08 Dec',
+          arrivalTime: '08:30',
+          duration: '1 h 30 m',
+          stops: 'Non Stop',
+          cabinClass: 'Economy',
+          baggage: 'Standard Baggage'
+        },
+        {
+          fromCity: 'Phuket (HKT)',
+          toCity: 'New Delhi (DEL)',
+          fromAirport: 'Phuket International Airport (HKT)',
+          toAirport: 'Indira Gandhi International Airport (DEL)',
+          fromCode: 'HKT',
+          toCode: 'DEL',
+          airline: 'IndiGo',
+          flightNumber: 'IndiGo',
+          journeyType: 'Return International',
+          departureDate: 'Sat, 12 Dec',
+          departureTime: '22:40',
+          arrivalDate: 'Sun, 13 Dec',
+          arrivalTime: '02:00',
+          duration: '4 h 50 m',
+          stops: 'Non Stop',
+          cabinClass: 'Economy',
+          baggage: 'Cabin 7 KG | Check-in 15 KG'
+        }
+      ]
+    }
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 0,
+  perAdultPrice: 31800,
+  baseAmount: 127200,
+  gstPercentage: 5,
+  gstAmount: 6360,
+  tcsPercentage: 2,
+  tcsAmount: 2544,
+  finalQuotationAmount: 136104,
+  childPricingNote: '₹31,800/- per adult for 4 Adults (Total Land Package: ₹1,27,200/-; 5% GST & 2% TCS applicable extra). Includes 2 Sedans arrival transfer, Bangkok Grand Palace & Emerald Buddha Tour with Wat Arun, Wat Pho & Gems Gallery in Private 1-SUV with all temple admission tickets, Chao Phraya Indian Dinner Cruise with SIC transfers, 1-SUV Bangkok & Krabi airport transfers, Krabi 4-Island Tour by Long Tail Boat with Lunch, 1-SUV Krabi to Phuket transfer with enroute City Tour, Private 1-SUV transfer & Afternoon Passes to Yona Beach Club (2 Male + 2 Lady passes), Phi Phi Island Speedboat Tour with Lunch & 1-SUV Phuket departure transfer. Note: Accommodations & Flights are Self-Booked.',
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamSunilVermaManualItinerary: ManualItinerary = {
   id: 'vietnam-sunil-verma',
   slug: 'vietnam-sunil-verma',
@@ -8216,6 +8592,16 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'dimple-thailand-revised-2': thailandDimpleRevised2ManualItinerary,
   'wp-thailand-dimple-revised-2': thailandDimpleRevised2ManualItinerary,
   'thailand-dimple-new-2': thailandDimpleRevised2ManualItinerary,
+
+  // Thailand Dimple (Revised 3 Itinerary: Grand Palace, Wat Arun, Wat Pho, Yona Beach Club, Krabi 4-Island, Phi Phi Island)
+  'thailand-dimple-revised-3': thailandDimpleRevised3ManualItinerary,
+  'thailand-dimple-v4': thailandDimpleRevised3ManualItinerary,
+  'dimple-revised-3': thailandDimpleRevised3ManualItinerary,
+  'dimple-thailand-revised-3': thailandDimpleRevised3ManualItinerary,
+  'wp-thailand-dimple-revised-3': thailandDimpleRevised3ManualItinerary,
+  'thailand-dimple-new-3': thailandDimpleRevised3ManualItinerary,
+  'dimple-yona': thailandDimpleRevised3ManualItinerary,
+  'thailand-dimple-yona': thailandDimpleRevised3ManualItinerary,
   // Vietnam Sunil Verma (6N / 7D, 09 Jan - 15 Jan 2027, 10 Senior Citizens)
   'vietnam-sunil-verma': vietnamSunilVermaManualItinerary,
   'sunil-verma-vietnam': vietnamSunilVermaManualItinerary,
@@ -8238,6 +8624,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    thailandDimpleRevised3ManualItinerary,
     thailandDimpleRevised2ManualItinerary,
     singaporeDeepakRevised2ManualItinerary,
     singaporeDeepakRevisedManualItinerary,
