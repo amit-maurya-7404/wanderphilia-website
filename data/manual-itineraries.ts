@@ -3928,6 +3928,223 @@ export const kpmgAlibaugManualItinerary: ManualItinerary = {
   showPricingInOptionHeader: true
 };
 
+export const kpmgPawnaManualItinerary: ManualItinerary = {
+  id: 'kpmg-pawna-lake-camping-event',
+  slug: 'kpmg-pawna-lake-camping-event',
+  title: 'KPMG Pawna Lake Pool Camping Event',
+  subtitle: 'Lakeside Pool, Music, Bonfire & Lakefront Camping · 1 Night / 2 Days (18th Dec Fri / 19th Dec Sat)',
+  duration: '1 Night / 2 Days | 18th December Friday or 19th December Saturday',
+  numNights: 1,
+  numDays: 2,
+  dates: '18th December Friday or 19th December Saturday',
+  route: 'Lakeside Pool Campsite, Pawna Lake, Maharashtra',
+  routeSummary: '1N Lakeside Pool Camping at Pawna Lake, Lonavala',
+  destination: 'Pawna Lake, Maharashtra',
+  travelStyle: 'Corporate Offsite & Team Bonding Escape',
+  tripType: 'Curated Corporate Experience',
+  leadName: 'KPMG Team',
+  vehicleType: 'Self-Drive / AC Coach Available on Request',
+  mealPlan: 'Evening Snacks, Barbecue Starters, Unlimited Buffet Dinner & Morning Breakfast',
+  heroImage: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1600&q=85',
+  galleryImages: [
+    'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80'
+  ],
+  moments: [
+    'Lakeside Swimming Pool relaxation overlooking scenic Pawna Lake waters',
+    'Lakefront weather-proof camping tents under open starry skies',
+    'Evening sunset tea & snacks session with Misal Pav / Pav Bhaji',
+    'Freshly grilled Barbecue starters (Veg & Non-Veg) around the camp',
+    'High-energy DJ and music session with dedicated sound setup',
+    'Delicious unlimited buffet dinner under the stars',
+    'Warm lakefront bonfire gathering with music & group conversations',
+    'Outdoor and indoor sports: Cricket, Volleyball, Badminton, Carrom & Chess',
+    'Fresh morning lakeside breakfast with hot Poha, tea & coffee'
+  ],
+  highlights: [
+    'Lakeside Swimming Pool relaxation overlooking scenic Pawna Lake waters',
+    'Lakefront weather-proof camping tents under open starry skies',
+    'Evening sunset tea & snacks session with Misal Pav / Pav Bhaji',
+    'Freshly grilled Barbecue starters (Veg & Non-Veg) around the camp',
+    'High-energy DJ and music session with dedicated sound setup',
+    'Delicious unlimited buffet dinner under the stars',
+    'Warm lakefront bonfire gathering with music & group conversations',
+    'Outdoor and indoor sports: Cricket, Volleyball, Badminton, Carrom & Chess',
+    'Fresh morning lakeside breakfast with hot Poha, tea & coffee'
+  ],
+  accommodations: [
+    {
+      city: 'Pawna Lake (Lonavala)',
+      nights: 1,
+      hotelName: 'Lakeside Pool Campsite',
+      roomCategory: 'Lakeside Camping Tents with Foam Mattress, Bedding & Blankets'
+    }
+  ],
+  childPricingNote: '100% full payment is required to confirm booking. Boating and kayaking are available on spot at extra cost.',
+  dayPlans: [
+    {
+      day: 1,
+      date: '18 Dec (Fri) / 19 Dec (Sat)',
+      title: 'Day 1 | Check-in, Pool Session, Sunset Snacks, DJ Night & Bonfire',
+      route: 'Arrival at Lakeside Pool Campsite, Pawna Lake',
+      durationNote: 'Check-in from 04:00 PM',
+      intro: 'Escape the city rush and arrive at Pawna Lake for an unforgettable corporate offsite. Unwind in the lakeside pool, indulge in outdoor team games, savor hot snacks at sunset, dance through the DJ night, and bond around a warm campfire under a canopy of stars.',
+      timeline: [
+        '**04:00 PM | Welcome to Pawna Lake**: Arrive at the campsite and complete quick check-in formalities. Tents are allotted on lakefront grounds equipped with comfortable foam mattresses, clean bedsheets, and warm blankets.',
+        '**04:30 PM | Lakeside Pool & Team Play**: Take a refreshing swim in the lakeside swimming pool or engage in fun team sports including Cricket, Badminton, Volleyball, Football, Carrom, and Chess.',
+        '**05:30 PM | Sunset High-Tea & Snacks**: Gather at the lakefront for hot tea or coffee accompanied by freshly made Misal Pav or Pav Bhaji as the sun dips below the Western Ghats horizon.',
+        '**07:30 PM | Fresh Barbecue Starters**: Savor delicious piping hot barbecue starters (Vegetarian & Non-Vegetarian selections) served camp-side.',
+        '**08:30 PM | DJ Beats & Open Dance Floor**: Turn up the energy with high-octane music and DJ beats. Celebrate with the team, dance under the open night sky, and let loose in a lively outdoor setting.',
+        '**09:30 PM | Unlimited Buffet Dinner**: Relish a sumptuous buffet dinner featuring Matar Paneer, Jeera Aloo, Chicken Masala / Curry, Dal Tadka, Jeera Rice, Chapatis, Papad, Salad, and Dessert.',
+        '**10:30 PM | Lakefront Bonfire Circle**: Gather around a crackling campfire beside the lake. Relax with acoustic tracks, team bonding chats, and stargazing.',
+        '**11:30 PM | Peaceful Night Stay**: Retire to your cozy lakeside tents with the soothing sound of gentle lake waves.'
+      ],
+      sections: [
+        {
+          title: 'Day 1 Experiences & Inclusions:',
+          items: [
+            'Lakeside swimming pool access & sun deck',
+            'Evening sunset tea/coffee with hot Misal Pav / Pav Bhaji',
+            'Piping hot Veg & Non-Veg Barbecue starters',
+            'Dedicated DJ music session & dance floor',
+            'Full unlimited dinner buffet (Veg & Non-Veg)',
+            'Lakefront bonfire circle under starry skies'
+          ]
+        }
+      ],
+      stayLocation: 'Pawna Lake (Lakeside Pool Campsite)',
+      image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Evening Snacks, Barbecue Starters & Buffet Dinner'
+    },
+    {
+      day: 2,
+      date: '19 Dec (Sat) / 20 Dec (Sun)',
+      title: 'Day 2 | Sunrise by the Lake, Morning Swim, Breakfast & Farewell',
+      route: 'Pawna Lake Campsite → Departure',
+      durationNote: 'Check-out by 11:00 AM',
+      intro: 'Wake up to crisp morning lake air and panoramic mist-covered hills. Enjoy a peaceful morning swim, savor a hearty breakfast, capture group photographs, and check out refreshed.',
+      timeline: [
+        '**07:00 AM | Crisp Morning Lake Views**: Wake up early to catch a glorious sunrise over Pawna Lake waters with scenic mountain backdrops.',
+        '**07:30 AM | Morning Pool Dip & Lake Access**: Enjoy an early morning swim in the pool or take a calm shoreline walk along Pawna Lake.',
+        '**08:30 AM | Fresh Breakfast**: Savor warm homestyle Poha served with hot Tea or Coffee to start the day energized.',
+        '**10:00 AM | Group Photography & Leisure**: Capture memorable group photos with the entire KPMG team by the lakefront.',
+        '**11:00 AM | Check-out & Return Journey**: Check out from the campsite and embark on your return journey with lasting memories of team camaraderie.'
+      ],
+      sections: [
+        {
+          title: 'Day 2 Inclusions:',
+          items: [
+            'Direct morning lake shoreline access',
+            'Lakeside swimming pool morning session',
+            'Fresh hot breakfast (Poha with Tea / Coffee)',
+            'Group photography spots by the lake'
+          ]
+        }
+      ],
+      stayLocation: 'Departure',
+      image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80',
+      meals: 'Breakfast'
+    }
+  ],
+  inclusions: [
+    '1 Night stay in weatherproof lakeside camping tents with foam mattresses, clean bedsheets, pillows & blankets',
+    'Lakeside swimming pool access during stay',
+    'Direct Pawna Lake waterfront access for sunrise and sunset views',
+    'Evening Snacks (05:30 PM - 06:00 PM): Hot Tea / Coffee with Misal Pav or Pav Bhaji',
+    'Barbecue Starters (07:30 PM - 08:30 PM): Freshly grilled Vegetarian & Non-Vegetarian starters',
+    'Unlimited Buffet Dinner (09:30 PM - 11:00 PM): Veg (Matar Paneer, Jeera Aloo, Dal, Rice, Chapati, Salad, Sweet) & Non-Veg (Chicken Masala / Curry)',
+    'Morning Breakfast (08:30 AM - 09:30 AM): Warm Poha with Hot Tea or Coffee',
+    'High-energy DJ sound setup & open dance area (music till 10:00 PM)',
+    'Lakefront Bonfire / Campfire gathering under the stars',
+    'Outdoor & Indoor games: Cricket, Volleyball, Badminton, Football, Carrom, Chess, Ludo & Playing Cards',
+    'Clean common Western & Indian washroom facilities with running water',
+    'Free on-site parking area for personal vehicles / coaches',
+    'Dedicated campsite manager & 24x7 Wanderphilia customer support'
+  ],
+  exclusions: [
+    'Transportation to and from Pawna Lake (can be arranged on request for bus / tempo traveller)',
+    'Water sports: Speed Boating & Kayaking (available directly on spot at nominal extra charge)',
+    'Extra food orders outside the fixed menu (Maggi, Omelettes, soft drinks, mineral water bottles)',
+    '5% Goods and Services Tax (GST) extra'
+  ],
+  thingsToCarry: [
+    'Valid Government Photo ID proof (Aadhaar / Driving License / Passport) for each guest',
+    'Swimwear / nylon clothing for swimming pool and lake fun',
+    'Extra pair of dry clothes and personal towel',
+    'Comfortable footwear / sneakers & flip-flops',
+    'Light jacket or sweater (Pawna lake breeze gets pleasantly chilly at night)',
+    'Personal toiletries and regular medications',
+    'Power bank and mobile phone chargers',
+    'Mosquito repellent cream or spray'
+  ],
+  options: [
+    {
+      id: 'friday-event-18-dec',
+      title: 'Option 1: Friday Event (18th Dec)',
+      subtitle: 'Lakeside Pool Camping · 18th December Friday Check-in',
+      badge: 'Friday (18 Dec)',
+      isDefault: true,
+      perAdultPrice: 1500,
+      adults: 1,
+      kids: 0,
+      baseAmount: 1500,
+      gstPercentage: 5,
+      gstAmount: 75,
+      finalQuotationAmount: 1575,
+      childPricingNote: 'Friday Pool Camping @ ₹1,500/- per person (+ 5% GST ₹75 = ₹1,575/- pp). 100% full payment is required to confirm booking.',
+      accommodations: [
+        {
+          city: 'Pawna Lake (Lonavala)',
+          nights: 1,
+          hotelName: 'Lakeside Pool Campsite',
+          roomCategory: 'Lakeside Camping Tents with Mattress, Bedding & Blankets'
+        }
+      ]
+    },
+    {
+      id: 'saturday-event-19-dec',
+      title: 'Option 2: Saturday Event (19th Dec)',
+      subtitle: 'Lakeside Pool Camping · 19th December Saturday Check-in',
+      badge: 'Saturday (19 Dec)',
+      isDefault: false,
+      perAdultPrice: 1350,
+      adults: 1,
+      kids: 0,
+      baseAmount: 1350,
+      gstPercentage: 5,
+      gstAmount: 68,
+      finalQuotationAmount: 1418,
+      childPricingNote: 'Saturday Pool Camping @ ₹1,350/- per person (+ 5% GST ₹68 = ₹1,418/- pp). 100% full payment is required to confirm booking.',
+      accommodations: [
+        {
+          city: 'Pawna Lake (Lonavala)',
+          nights: 1,
+          hotelName: 'Lakeside Pool Campsite',
+          roomCategory: 'Lakeside Camping Tents with Mattress, Bedding & Blankets'
+        }
+      ]
+    }
+  ],
+  perAdultPrice: 1500,
+  baseAmount: 1500,
+  finalQuotationAmount: 1575,
+  gstPercentage: 5,
+  gstAmount: 75,
+  adults: 1,
+  kids: 0,
+  advanceAmountPaid: 0,
+  balancePendingAmount: 1575,
+  paymentStage: 'unpaid',
+  enableOnlineBooking: false,
+  fullPaymentOnly: true,
+  hideCostingSection: true,
+  showPricingInOptionHeader: true
+};
+
 
 export const lakshadweepParekhManualItinerary: ManualItinerary = {
   id: 'lakshadweep-parekh',
@@ -8517,6 +8734,17 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'kpmg-alibaug-camping': kpmgAlibaugManualItinerary,
   'alibaug-kpmg': kpmgAlibaugManualItinerary,
 
+  // KPMG Pawna Lake Pool Camping Event
+  'kpmg-pawna-lake-camping-event': kpmgPawnaManualItinerary,
+  'kpmg-pawna': kpmgPawnaManualItinerary,
+  'pawna-kpmg': kpmgPawnaManualItinerary,
+  'kpmg-pawna-camping': kpmgPawnaManualItinerary,
+  'pawna-camping-kpmg': kpmgPawnaManualItinerary,
+  'wp-kpmg-pawna': kpmgPawnaManualItinerary,
+  'kpmg-pool-camp': kpmgPawnaManualItinerary,
+  'kpmg-pawna-lake': kpmgPawnaManualItinerary,
+  'pawna-pool-camp-kpmg': kpmgPawnaManualItinerary,
+
   'singapore-deepak': singaporeDeepakManualItinerary,
   'singapore-deepak-family': singaporeDeepakManualItinerary,
   'mr-deepak-singapore': singaporeDeepakManualItinerary,
@@ -8623,6 +8851,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    kpmgPawnaManualItinerary,
     thailandDimpleRevised3ManualItinerary,
     thailandDimpleRevised2ManualItinerary,
     singaporeDeepakRevised2ManualItinerary,
