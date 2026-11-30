@@ -114,6 +114,7 @@ export interface ItineraryDocument {
   hotelName?: string;
   roomCategory?: string;
   mealPlan?: string;
+  hideMealPlan?: boolean;
   finalQuotationAmount?: number;
   baseQuotationAmount?: number;
   marginPercentage?: number;

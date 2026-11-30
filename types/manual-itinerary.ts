@@ -180,6 +180,7 @@ export interface ManualItinerary {
   enableTokenPayment?: boolean;
   enableAdvancePayment?: boolean;
   enableFullPayment?: boolean;
+  hideMealPlan?: boolean;
   hideCostingSection?: boolean;
   showPricingInOptionHeader?: boolean;
   showWithoutTaxesInProposal?: boolean;

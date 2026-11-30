@@ -7635,6 +7635,7 @@ export const thailandDimpleRevised3ManualItinerary: ManualItinerary = {
   tripType: 'Customised Private Holiday',
   leadName: 'Ms. Dimple',
   vehicleType: 'Private 1-SUV for Airport, Sightseeing & Inter-City Transfers + 2 Private Sedans Bangkok Airport Arrival',
+  hideMealPlan: true,
   mealPlan: 'Self-Booked (Chao Phraya Indian Dinner Cruise, Krabi 4-Island Lunch & Phi Phi Island Lunch Included)',
   heroImage: 'https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1600&q=85',
   galleryImages: [
@@ -7810,20 +7811,18 @@ export const thailandDimpleRevised3ManualItinerary: ManualItinerary = {
     {
       day: 6,
       date: 'Fri, 11 Dec',
-      title: 'Day 6 | Phuket to Phi Phi Islands Excursion by Speed Boat with Lunch',
-      route: 'Phuket Boat Pier 🚤 Maya Bay, Viking Cave, Pileh Lagoon, Monkey Beach & Phi Phi Don',
+      title: 'Day 6 | Phuket — Excursion to Phi Phi Island & Monkey Beach with Lunch on Phi Phi Don',
+      route: 'Phuket Boat Pier 🚤 Excursion to Phi Phi Island, Monkey Beach & Phi Phi Don',
       durationNote: '08:00 AM Full Day Speedboat Excursion (SIC Transfer)',
-      intro: 'Discover the world-famous Phi Phi Islands on an exhilarating high-speed speedboat tour! Cruise into world-famous Maya Bay, swim in the turquoise waters of Pileh Lagoon, see Viking Cave and Monkey Beach, and snorkel with exotic marine life before enjoying a buffet lunch on Phi Phi Don.',
+      intro: 'Experience an exciting excursion to the famous Phi Phi Islands aboard a speed boat! Head out across the turquoise Andaman waters to explore Monkey Beach, admire scenic island vistas, and enjoy a delicious buffet lunch on Phi Phi Don.',
       timeline: [
         'Early breakfast at hotel',
         '08:00 AM: SIC transfer pickup from hotel to the Phuket boat pier',
-        'Board high-speed Speed Boat for full day Phi Phi Island Tour (4 Adults)',
-        'Cruise into world-famous Maya Bay (featured in the movie "The Beach")',
-        'Sightseeing at Viking Cave, emerald Pileh Lagoon, and Monkey Beach',
-        'Snorkeling in crystal-clear waters amongst colorful coral reefs and exotic fish',
+        'Board Speed Boat for excursion to Phi Phi Island (4 Adults)',
+        'Visit and explore Monkey Beach with opportunities for sightseeing and photography',
         'Delicious buffet lunch included at a beachside restaurant on Phi Phi Don',
-        'Relax on white powdery sands and capture unforgettable tropical photos',
-        'Afternoon speedboat cruise back to Phuket pier',
+        'Free time to relax, take photos, and explore Phi Phi Don island at leisure',
+        'Afternoon speed boat cruise back to Phuket pier',
         'SIC transfer back to your hotel',
         'Overnight stay in Phuket [2N]'
       ],
@@ -7831,8 +7830,8 @@ export const thailandDimpleRevised3ManualItinerary: ManualItinerary = {
         {
           title: 'Phi Phi Tour Inclusions:',
           items: [
-            'Speed Boat excursion to Phi Phi Islands with life jackets & snorkeling gear (4 Adults)',
-            'Buffet lunch on the island included',
+            'Speed Boat excursion to Phi Phi Island & Monkey Beach (4 Adults)',
+            'Buffet lunch on Phi Phi Don included',
             'Roundtrip hotel-pier SIC transfers included (08:00 AM Pick up)',
             'Note: National Park Fee (NPF) payable directly on spot as per government rules'
           ]
@@ -8802,6 +8801,7 @@ export function manualItineraryToDocument(manual: ManualItinerary): ItineraryDoc
     packingTips: manual.thingsToCarry,
     heroImage: manual.heroImage,
     galleryImages: manual.galleryImages,
+    hideMealPlan: manual.hideMealPlan,
     status: 'active',
     enableOnlineBooking: Boolean(manual.enableOnlineBooking),
     createdAt: new Date().toISOString(),
