@@ -4147,6 +4147,157 @@ export const kpmgPawnaManualItinerary: ManualItinerary = {
   showPricingInOptionHeader: true
 };
 
+export const poojaAlibaugManualItinerary: ManualItinerary = {
+  id: 'alibaug-pooja-beach-camping',
+  slug: 'alibaug-pooja-beach-camping',
+  title: 'Alibaug Beach Camping Specially Curated for Ms. Pooja',
+  subtitle: 'Sunsets, bonfires and a movie under the stars · 1 Night / 2 Days (5th – 6th Dec)',
+  duration: '1 Night / 2 Days | 05 Dec – 06 Dec 2026',
+  numNights: 1,
+  numDays: 2,
+  dates: '05 Dec – 06 Dec 2026',
+  route: 'Private Revdanda Beach, Alibaug, Maharashtra',
+  routeSummary: '1N Beachfront Camping at Revdanda Beach, Alibaug',
+  destination: 'Alibaug, Maharashtra',
+  travelStyle: 'Coastal Beach Camping & Outdoor Movie Escape',
+  tripType: 'Curated Private Experience',
+  leadName: 'Ms. Pooja',
+  vehicleType: 'Self-Drive / Private Transport Available on Request',
+  mealPlan: 'Evening Snacks, Barbecue, Dinner Under the Sky, Morning Breakfast & Satisfying Lunch',
+  heroImage: '/images/alibaug/hero.jpg',
+  galleryImages: [
+    '/images/alibaug/hero.jpg',
+    '/images/alibaug/beach-tents.jpg',
+    '/images/alibaug/beach-camping-sunset.jpg',
+    '/images/alibaug/beach-cinema-night.jpg',
+    '/images/alibaug/dj-night.jpg',
+    '/images/alibaug/bonfire-music.jpg'
+  ],
+  moments: [
+    'Beachfront Camping Tents under coastal palms right on Revdanda Beach',
+    'Golden Hour on the Beach: walk on soft sand with fire-orange sunset views',
+    'Games That Break the Ice: high-energy group activities & friendly rivalry',
+    'DJ Night and Barbecue: open dance floor under the stars with sizzling BBQ',
+    'Dinner Under the Sky: satisfying campsite buffet dinner with local flavours',
+    'Live Music by the Bonfire: acoustic sing-alongs by crackling flames',
+    'A Movie Beneath the Stars: open-air midnight movie screening with ocean waves'
+  ],
+  highlights: [
+    'Beachfront Camping Tents under coastal palms right on Revdanda Beach',
+    'Golden Hour on the Beach: walk on soft sand with fire-orange sunset views',
+    'Games That Break the Ice: high-energy group activities & friendly rivalry',
+    'DJ Night and Barbecue: open dance floor under the stars with sizzling BBQ',
+    'Dinner Under the Sky: satisfying campsite buffet dinner with local flavours',
+    'Live Music by the Bonfire: acoustic sing-alongs by crackling flames',
+    'A Movie Beneath the Stars: open-air midnight movie screening with ocean waves'
+  ],
+  accommodations: [
+    {
+      city: 'Alibaug (Revdanda Beach)',
+      nights: 1,
+      hotelName: 'Beachfront Camping Tents',
+      roomCategory: 'Comfortable Tents with Foam Mattress, Bedding & Blankets'
+    }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: 'Sat, 05 Dec',
+      title: 'Day 1 | Arrival, Sunset, Music and Stars',
+      route: 'Arrival at Revdanda Beach Campsite, Alibaug',
+      durationNote: 'Check-in from 3:00 - 4:00 PM',
+      intro: 'One night. One beach. Zero reasons to check your inbox. Pitch your tent by the sea, dance till late, sing around the fire and drift off to the sound of waves. Here is exactly how your Alibaug beach camping experience unfolds, hour by hour.',
+      timeline: [
+        '**3:00 - 4:00 PM | Arrive. Unpack. Exhale.** — Roll into the campsite, claim your tent and let the city fall off your shoulders. Evening snacks are waiting, the sea breeze is already doing its work, and the weekend has officially begun.',
+        '**Around Sunset | Golden Hour on the Beach** — Kick off your shoes and walk straight onto the sand. As the sun sinks into the Arabian Sea and the sky turns gold, pink and fire-orange, this is the moment everyone reaches for their phones, then puts them down.',
+        '**6:30 - 7:00 PM | Games That Break the Ice** — Strangers become teammates in our group activities and games. Expect loud laughter, friendly rivalry and the kind of fun that makes the whole group feel like old friends by the end of the hour.',
+        '**8:00 - 8:30 PM | DJ Night and Barbecue** — The dance floor opens under the night sky. The DJ turns up the beats while the barbecue sizzles, so you can dance, eat, refuel and dance again with sand still between your toes.',
+        '**10:00 PM | Dinner Under the Sky** — Slow down and sit together for a satisfying campsite dinner. Good food, tired feet, happy faces.',
+        '**11:00 PM | Live Music by the Bonfire** — Gather close as the flames rise. Live music drifts into the night, voices join in, and the warmth of the fire and the company is what you will remember long after the trip.',
+        '**1:00 AM | A Movie Beneath the Stars** — The grand finale. Settle in for a live movie screening in the open air, with the waves for a soundtrack and a sky full of stars as your ceiling. This is camping the way it should be.'
+      ],
+      sections: [
+        {
+          title: 'Experiences Included Today:',
+          items: [
+            'Beachfront tent allocation with cozy bedding & pillows',
+            'Golden hour sunset walk on the Revdanda sand',
+            'Interactive group icebreaker activities & beach games',
+            'Sizzling barbecue starters & high-energy DJ night',
+            'Full campsite dinner buffet under the open night sky',
+            'Warm bonfire gathering with acoustic live music',
+            'Outdoor open-air midnight movie screening with projector'
+          ]
+        }
+      ],
+      stayLocation: 'Alibaug (Beachfront Tents)',
+      image: '/images/alibaug/beach-cinema-night.jpg',
+      meals: 'Evening Snacks, Barbecue & Dinner Under the Sky'
+    },
+    {
+      day: 2,
+      date: 'Sun, 06 Dec',
+      title: 'Day 2 | Sunrise, Sand and Goodbye',
+      route: 'Revdanda Beach, Alibaug → Departure',
+      durationNote: 'Relaxed Morning & Farewell Lunch',
+      intro: 'Wake up to salt air and soft morning light. Enjoy a relaxed breakfast, then spend the morning on the beach: play in the surf, join the beach activities or simply sit and watch the tide.',
+      timeline: [
+        '**Morning | Wake Up to the Waves** — Open your tent to salt air and soft morning light. Enjoy a relaxed breakfast, then spend the morning on the beach: play in the surf, join the beach activities or simply sit and watch the tide.',
+        '**Afternoon | Last Bite, Last Look** — Share a satisfying lunch, one more round of photos and one more walk along the shore. Then check out with a full camera roll, sandy shoes and a head full of stories.'
+      ],
+      sections: [
+        {
+          title: 'Day 2 Inclusions:',
+          items: [
+            'Morning wake-up to Arabian Sea waves & salt breeze',
+            'Fresh hot breakfast served camp-side',
+            'Beachside strolls, photography & relaxing in the surf',
+            'Delicious satisfying farewell lunch before checkout'
+          ]
+        }
+      ],
+      stayLocation: 'Departure',
+      image: '/images/alibaug/beach-camping-sunset.jpg',
+      meals: 'Morning Breakfast & Satisfying Lunch'
+    }
+  ],
+  inclusions: [
+    '1 Night stay in beachfront camping tents with mattress, clean bedding, pillows & fleece blankets',
+    'Welcome evening snacks & tea on arrival (3:00 - 4:00 PM)',
+    'Golden hour sundowner access on Revdanda beach',
+    'Organized beach games & icebreaker group activities (6:30 - 7:00 PM)',
+    'Live DJ night session with open dance area (8:00 - 8:30 PM)',
+    'Sizzling barbecue starters (Veg & Non-Veg options)',
+    'Dinner Under the Sky: Full campsite buffet dinner (10:00 PM)',
+    'Live acoustic music circle by the crackling bonfire (11:00 PM)',
+    'Cinema Beneath the Stars: Open-air midnight movie screening with projector (1:00 AM)',
+    'Morning breakfast with hot tea & coffee',
+    'Satisfying farewell lunch on Day 2 before check-out',
+    'Clean common Western & Indian washroom facilities with running water',
+    'Dedicated Wanderphilia camp hosts & 24x7 on-ground assistance'
+  ],
+  exclusions: [
+    'Transportation to and from Alibaug campsite (can be arranged on request)',
+    'Water sports & personal activities outside the itinerary schedule',
+    'Extra food orders, packaged drinking water, or soft drinks outside the fixed menu',
+    'Personal expenses, tips, and anything not specifically mentioned under inclusions'
+  ],
+  thingsToCarry: [
+    'Comfortable clothes',
+    'A light jacket for the night breeze',
+    'Swimwear and a towel',
+    'Sunscreen and sunglasses',
+    'A power bank and mobile charger',
+    'Personal medicines'
+  ],
+  enableOnlineBooking: false,
+  hideCostingSection: true,
+  fullPaymentOnly: false,
+  enableTokenPayment: false,
+  enableAdvancePayment: false,
+  enableFullPayment: false
+};
+
 
 export const lakshadweepParekhManualItinerary: ManualItinerary = {
   id: 'lakshadweep-parekh',
@@ -8747,6 +8898,16 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'kpmg-pawna-lake': kpmgPawnaManualItinerary,
   'pawna-pool-camp-kpmg': kpmgPawnaManualItinerary,
 
+  // Alibaug Beach Camping Specially Curated for Ms. Pooja
+  'alibaug-pooja-beach-camping': poojaAlibaugManualItinerary,
+  'alibaug-pooja': poojaAlibaugManualItinerary,
+  'pooja-alibaug': poojaAlibaugManualItinerary,
+  'pooja-camping': poojaAlibaugManualItinerary,
+  'alibaug-camping-pooja': poojaAlibaugManualItinerary,
+  'wp-alibaug-pooja': poojaAlibaugManualItinerary,
+  'pooja-beach-camping': poojaAlibaugManualItinerary,
+  'pooja': poojaAlibaugManualItinerary,
+
   'singapore-deepak': singaporeDeepakManualItinerary,
   'singapore-deepak-family': singaporeDeepakManualItinerary,
   'mr-deepak-singapore': singaporeDeepakManualItinerary,
@@ -8853,6 +9014,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    poojaAlibaugManualItinerary,
     kpmgPawnaManualItinerary,
     thailandDimpleRevised3ManualItinerary,
     thailandDimpleRevised2ManualItinerary,
