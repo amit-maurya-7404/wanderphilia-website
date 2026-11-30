@@ -22,6 +22,7 @@ export async function getAllBlogs(): Promise<DbBlog[]> {
       return rawBlogs.map((b) => ({
         id: b.id || b._id?.toString() || b.slug,
         title: b.title,
+        seoTitle: b.seoTitle,
         slug: b.slug,
         image: b.image,
         excerpt: b.excerpt,
@@ -95,6 +96,7 @@ export async function getAllAdminBlogs(): Promise<DbBlog[]> {
       return rawBlogs.map((b) => ({
         id: b.id || b._id?.toString() || b.slug,
         title: b.title,
+        seoTitle: b.seoTitle,
         slug: b.slug,
         image: b.image,
         excerpt: b.excerpt,

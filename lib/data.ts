@@ -864,6 +864,7 @@ export interface Testimonial {
 export interface Blog {
   id: string
   title: string
+  seoTitle?: string
   slug: string
   image: string
   excerpt: string
@@ -10826,7 +10827,6 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
     highlights: [
       'Krabi',
       '4 Island',
-      'Phuket',
       'Phi Phi Island',
       'Phuket City Tour'
     ],
@@ -18321,8 +18321,10 @@ export const testimonials: Testimonial[] = [
 
 import { rajasthanGuideBlog } from './rajasthan-guide-blog'
 import { rajasthanBestTimeBlog } from './rajasthan-best-time-blog'
+import { rajasthanReachGuideBlog } from './rajasthan-reach-guide-blog'
 
 export const blogs: Blog[] = [
+  rajasthanReachGuideBlog,
   rajasthanBestTimeBlog,
   rajasthanGuideBlog,
   {

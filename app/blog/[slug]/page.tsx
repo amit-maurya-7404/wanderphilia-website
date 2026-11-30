@@ -29,15 +29,17 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
   }
 
   const imageUrl = blog.image.startsWith('http') ? blog.image : `https://wanderphilia.com${blog.image}`
+  const pageTitle = blog.seoTitle ? `${blog.seoTitle} | Wanderphilia` : `${blog.title} | Wanderphilia Blog`
+  const ogTitle = blog.seoTitle || blog.title
 
   return {
-    title: `${blog.title} | Wanderphilia Blog`,
+    title: pageTitle,
     description: blog.excerpt,
     alternates: {
       canonical: `https://wanderphilia.com/blog/${slug}`,
     },
     openGraph: {
-      title: blog.title,
+      title: ogTitle,
       description: blog.excerpt,
       url: `https://wanderphilia.com/blog/${slug}`,
       type: 'article',
@@ -47,7 +49,7 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
     },
     twitter: {
       card: 'summary_large_image',
-      title: blog.title,
+      title: ogTitle,
       description: blog.excerpt,
       images: [imageUrl],
     }
