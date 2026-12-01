@@ -18322,8 +18322,10 @@ export const testimonials: Testimonial[] = [
 import { rajasthanGuideBlog } from './rajasthan-guide-blog'
 import { rajasthanBestTimeBlog } from './rajasthan-best-time-blog'
 import { rajasthanReachGuideBlog } from './rajasthan-reach-guide-blog'
+import { rajasthanCitiesBlog } from './rajasthan-cities-blog'
 
 export const blogs: Blog[] = [
+  rajasthanCitiesBlog,
   rajasthanReachGuideBlog,
   rajasthanBestTimeBlog,
   rajasthanGuideBlog,
