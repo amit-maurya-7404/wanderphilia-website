@@ -9109,4 +9109,1338 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'sri-lanka-7n8d': srilankaShravyaManualItinerary,
   'srilanka-shravya-30nov': srilankaShravyaManualItinerary,
   'shravya-srilanka': srilankaShravyaManualItinerary,
-      ...[truncated for diff preview]
+  'shravya': srilankaShravyaManualItinerary,
+  'best-of-srilanka-shravya': srilankaShravyaManualItinerary,
+
+  'lakshadweep-parekh-with-flights': lakshadweepParekhWithFlightsManualItinerary,
+  'parekh-with-flights': lakshadweepParekhWithFlightsManualItinerary,
+  'lakshadweep-parekh': lakshadweepParekhManualItinerary,
+  'lakshadweep-parekh-family': lakshadweepParekhManualItinerary,
+  'parekh-lakshadweep': lakshadweepParekhManualItinerary,
+  'parekh-family-lakshadweep': lakshadweepParekhManualItinerary,
+  'parekh': lakshadweepParekhManualItinerary,
+  'parekh-family': lakshadweepParekhManualItinerary,
+  'lakshadweep-coral-luxe-xl-parekh-family': lakshadweepParekhManualItinerary,
+  'lakshadweep-coral-luxe': lakshadweepParekhManualItinerary,
+  'lakshadweep': lakshadweepParekhManualItinerary,
+  'wp-lakshadweep-parekh': lakshadweepParekhManualItinerary,
+
+  'wp-041c1bdc': rajasthanSachinManualItinerary,
+  '041c1bdc': rajasthanSachinManualItinerary,
+  'rajasthan-sachin': rajasthanSachinManualItinerary,
+  'rajasthan-sachin-yadav': rajasthanSachinManualItinerary,
+  'sachin-rajasthan': rajasthanSachinManualItinerary,
+  'sachin': rajasthanSachinManualItinerary,
+  'mr-sachin': rajasthanSachinManualItinerary,
+  'mr-sachin-sir': rajasthanSachinManualItinerary,
+  'sachin-yadav': rajasthanSachinManualItinerary,
+  'sachin-sir': rajasthanSachinManualItinerary,
+  'wp-rajasthan-sachin': rajasthanSachinManualItinerary,
+
+  'rajasthan-jigna-new': rajasthanJignaNewManualItinerary,
+  'royal-rajasthan-jigna-new': rajasthanJignaNewManualItinerary,
+  'jigna-new': rajasthanJignaNewManualItinerary,
+  'jigna-rajasthan': rajasthanJignaNewManualItinerary,
+  'wp-rajasthan-jigna-new': rajasthanJignaNewManualItinerary,
+  'wp-jigna-new': rajasthanJignaNewManualItinerary,
+  'royal-rajasthan-jigna-11d': rajasthanJignaNewManualItinerary,
+  'rajasthan-jigna-11d': rajasthanJignaNewManualItinerary,
+  'jigna-3adults': rajasthanJignaNewManualItinerary,
+  'jigna-latest': rajasthanJignaNewManualItinerary,
+
+  'rajasthan-jigna-updated': rajasthanJignaUpdatedManualItinerary,
+  'royal-rajasthan-jigna-updated': rajasthanJignaUpdatedManualItinerary,
+  'jigna-updated': rajasthanJignaUpdatedManualItinerary,
+
+  'rajasthan-jigna': rajasthanJignaManualItinerary,
+  'royal-rajasthan-jigna': rajasthanJignaManualItinerary,
+  'jigna': rajasthanJignaManualItinerary,
+  'mrs-jigna': rajasthanJignaManualItinerary,
+  'mrs-jigna-mam': rajasthanJignaManualItinerary,
+  'jigna-mam': rajasthanJignaManualItinerary,
+  'rajasthan-jigna-mam': rajasthanJignaManualItinerary,
+  'wp-rajasthan-jigna': rajasthanJignaManualItinerary,
+  'royal-rajasthan-escape-jigna': rajasthanJignaManualItinerary,
+
+  'spiti-yatin': winterSpitiYatinManualItinerary,
+  'winter-spiti-kinnaur-yatin': winterSpitiYatinManualItinerary,
+  'winter-spiti-yatin': winterSpitiYatinManualItinerary,
+  'yatin': winterSpitiYatinManualItinerary,
+  'mr-yatin': winterSpitiYatinManualItinerary,
+  'mr-yatin-sir': winterSpitiYatinManualItinerary,
+  'mr-yatin-sir-family': winterSpitiYatinManualItinerary,
+  'wanderphilia-signature-winter-spiti-yatin': winterSpitiYatinManualItinerary,
+  'wp-winter-spiti-yatin': winterSpitiYatinManualItinerary,
+  'wp-spiti-yatin': winterSpitiYatinManualItinerary,
+  'himachal-explorer': himachalExplorerManualItinerary,
+  'wanderphilia-signature-himachal-explorer': himachalExplorerManualItinerary,
+  'wp-himachal-explorer': himachalExplorerManualItinerary,
+  'vietnam-aneesh': vietnamAneeshManualItinerary,
+  'vietnam-signature-luxury-expedition': vietnamAneeshManualItinerary,
+  'mr-aneesh-vietnam': vietnamAneeshManualItinerary,
+  'mr-aneesh-vietnam-trip': vietnamAneeshManualItinerary,
+  'mr-aneesh-x4-vietnam-trip': vietnamAneeshManualItinerary,
+  'mr-aneesh-x5-vietnam-trip': vietnamAneeshManualItinerary,
+  'vietnam-aneesh-x4': vietnamAneeshManualItinerary,
+  'vietnam-aneesh-x5': vietnamAneeshManualItinerary,
+  'wp-vietnam-aneesh': vietnamAneeshManualItinerary,
+  'vietnam-yash': vietnamYashManualItinerary,
+  'vietnam-honeymoon': vietnamYashManualItinerary,
+  'vietnam-luxury-honeymoon': vietnamYashManualItinerary,
+  'vietnam-luxury-honeymoon-expedition': vietnamYashManualItinerary,
+  'vietnam-honeymoon-yash': vietnamYashManualItinerary,
+  'mr-yash-vietnam': vietnamYashManualItinerary,
+  'mr-yash-x2-vietnam-trip': vietnamYashManualItinerary,
+  'mr-yash-x2-vietnam-honeymoon-trip': vietnamYashManualItinerary,
+  'mr-yash-x2-vietnam-honeymoon-trip-8-days': vietnamYashManualItinerary,
+  'vietnam-yash-honeymoon': vietnamYashManualItinerary,
+  'wp-vietnam-yash': vietnamYashManualItinerary,
+  'vietnam-naushad': vietnamNaushadManualItinerary,
+  'vietnam-danang-phuquoc-luxury-family-holiday': vietnamNaushadManualItinerary,
+  'vietnam-family-naushad': vietnamNaushadManualItinerary,
+  'mr-naushad-chaudhary-vietnam': vietnamNaushadManualItinerary,
+  'mr-naushad-chaudhary-x4-vietnam-trip': vietnamNaushadManualItinerary,
+  'mr-naushad-vietnam': vietnamNaushadManualItinerary,
+  'naushad-vietnam': vietnamNaushadManualItinerary,
+  'naushad': vietnamNaushadManualItinerary,
+  'mr-naushad': vietnamNaushadManualItinerary,
+  'naushad-chaudhary': vietnamNaushadManualItinerary,
+  'naushad-family': vietnamNaushadManualItinerary,
+  'mr-naushad-family': vietnamNaushadManualItinerary,
+  'wp-naushad': vietnamNaushadManualItinerary,
+  'vietnam-family-tour': vietnamNaushadManualItinerary,
+  'wp-vietnam-naushad': vietnamNaushadManualItinerary,
+
+  'vietnam-naushad-updated': vietnamNaushadUpdatedManualItinerary,
+  'wp-vietnam-naushad-updated': vietnamNaushadUpdatedManualItinerary,
+  'naushad-updated': vietnamNaushadUpdatedManualItinerary,
+  'mr-naushad-updated': vietnamNaushadUpdatedManualItinerary,
+  'mr-naushad-chaudhary-vietnam-updated': vietnamNaushadUpdatedManualItinerary,
+  'vietnam-naushad-new': vietnamNaushadUpdatedManualItinerary,
+  'vietnam-danang-phuquoc-luxury-family-holiday-updated': vietnamNaushadUpdatedManualItinerary,
+  'wp-4002b3f4': rajasthanRoyalEscapeManualItinerary,
+  'royal-rajasthan-experience': rajasthanRoyalEscapeManualItinerary,
+  'royal-rajasthan-experience-9n-10d': rajasthanRoyalEscapeManualItinerary,
+  'royal-rajasthan': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-royal-experience': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-royal-experience-9n-10d': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-royal-family-tour': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-family-tour': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-royal-escape': rajasthanRoyalEscapeManualItinerary,
+  'wp-rajasthan-royal-escape': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-10-days': rajasthanRoyalEscapeManualItinerary,
+  'rajasthan-10d9n': rajasthanRoyalEscapeManualItinerary,
+
+  'alibaug-corporate-escape': alibaugCorporateEscapeManualItinerary,
+  'the-coastal-unplug-corporate-camping-escape': alibaugCorporateEscapeManualItinerary,
+  'the-coastal-unplug': alibaugCorporateEscapeManualItinerary,
+  'coastal-unplug': alibaugCorporateEscapeManualItinerary,
+  'coastal-unplug-alibaug': alibaugCorporateEscapeManualItinerary,
+  'alibaug-corporate-camping-escape': alibaugCorporateEscapeManualItinerary,
+  'alibaug-corporate': alibaugCorporateEscapeManualItinerary,
+  'alibaug-camping': alibaugCorporateEscapeManualItinerary,
+  'private-revdanda-beach': alibaugCorporateEscapeManualItinerary,
+  'revdanda-beach-camping': alibaugCorporateEscapeManualItinerary,
+  'alibaug': alibaugCorporateEscapeManualItinerary,
+  'wp-alibaug': alibaugCorporateEscapeManualItinerary,
+  'wp-alibaug-corporate': alibaugCorporateEscapeManualItinerary,
+  'alibaug-escape': alibaugCorporateEscapeManualItinerary,
+
+  'kpmg': kpmgAlibaugManualItinerary,
+  'kpmg-alibaug': kpmgAlibaugManualItinerary,
+  'kpmg-alibaug-beach-camping-event': kpmgAlibaugManualItinerary,
+  'kpmg-alibaug-camping': kpmgAlibaugManualItinerary,
+  'alibaug-kpmg': kpmgAlibaugManualItinerary,
+
+  // KPMG Pawna Lake Pool Camping Event
+  'kpmg-pawna-lake-camping-event': kpmgPawnaManualItinerary,
+  'kpmg-pawna': kpmgPawnaManualItinerary,
+  'pawna-kpmg': kpmgPawnaManualItinerary,
+  'kpmg-pawna-camping': kpmgPawnaManualItinerary,
+  'pawna-camping-kpmg': kpmgPawnaManualItinerary,
+  'wp-kpmg-pawna': kpmgPawnaManualItinerary,
+  'kpmg-pool-camp': kpmgPawnaManualItinerary,
+  'kpmg-pawna-lake': kpmgPawnaManualItinerary,
+  'pawna-pool-camp-kpmg': kpmgPawnaManualItinerary,
+
+  // Alibaug Beach Camping Specially Curated for Ms. Pooja
+  'alibaug-pooja-beach-camping': poojaAlibaugManualItinerary,
+  'alibaug-pooja': poojaAlibaugManualItinerary,
+  'pooja-alibaug': poojaAlibaugManualItinerary,
+  'pooja-camping': poojaAlibaugManualItinerary,
+  'alibaug-camping-pooja': poojaAlibaugManualItinerary,
+  'wp-alibaug-pooja': poojaAlibaugManualItinerary,
+  'pooja-beach-camping': poojaAlibaugManualItinerary,
+  'pooja': poojaAlibaugManualItinerary,
+
+  'singapore-deepak': singaporeDeepakManualItinerary,
+  'singapore-deepak-family': singaporeDeepakManualItinerary,
+  'mr-deepak-singapore': singaporeDeepakManualItinerary,
+  'deepak-singapore': singaporeDeepakManualItinerary,
+  'deepak-family': singaporeDeepakManualItinerary,
+  'deepak': singaporeDeepakManualItinerary,
+  'wp-singapore-deepak': singaporeDeepakManualItinerary,
+
+  // Singapore Deepak Revised (4N / 5D, 06 Dec - 10 Dec 2026)
+  'singapore-deepak-revised': singaporeDeepakRevisedManualItinerary,
+  'singapore-deepak-revised-family': singaporeDeepakRevisedManualItinerary,
+  'singapore-deepak-revised-itinerary': singaporeDeepakRevisedManualItinerary,
+  'deepak-revised': singaporeDeepakRevisedManualItinerary,
+  'deepak-singapore-revised': singaporeDeepakRevisedManualItinerary,
+  'mr-deepak-singapore-revised': singaporeDeepakRevisedManualItinerary,
+  'wp-singapore-deepak-revised': singaporeDeepakRevisedManualItinerary,
+
+  // Singapore Deepak Revised 2 (5N / 6D, 06 Dec - 11 Dec 2026, Shangri-La Rasa Sentosa)
+  'singapore-deepak-revised-2': singaporeDeepakRevised2ManualItinerary,
+  'singapore-deepak-revised-2-family': singaporeDeepakRevised2ManualItinerary,
+  'singapore-deepak-revised-2-itinerary': singaporeDeepakRevised2ManualItinerary,
+  'deepak-revised-2': singaporeDeepakRevised2ManualItinerary,
+  'deepak-singapore-revised-2': singaporeDeepakRevised2ManualItinerary,
+  'mr-deepak-singapore-revised-2': singaporeDeepakRevised2ManualItinerary,
+  'wp-singapore-deepak-revised-2': singaporeDeepakRevised2ManualItinerary,
+
+  // Thailand Dimple (6N / 7D, 06 Dec - 12 Dec 2026)
+  'thailand-dimple': thailandDimpleManualItinerary,
+  'thailand-dimple-4adults': thailandDimpleManualItinerary,
+  'thailand-dimple-trip': thailandDimpleManualItinerary,
+  'thailand-ms-dimple': thailandDimpleManualItinerary,
+  'ms-dimple': thailandDimpleManualItinerary,
+  'ms-dimple-thailand': thailandDimpleManualItinerary,
+  'dimple-thailand': thailandDimpleManualItinerary,
+  'dimple': thailandDimpleManualItinerary,
+  'wp-thailand-dimple': thailandDimpleManualItinerary,
+
+  // Heer Spiti Valley (7N / 8D, 21 Dec - 28 Dec 2026, 3 Adults, Trans-Himalayan Road Trip)
+  'heer-spiti': winterSpitiHeerManualItinerary,
+  'spiti-heer': winterSpitiHeerManualItinerary,
+  'winter-spiti-heer': winterSpitiHeerManualItinerary,
+  'heer-winter-spiti': winterSpitiHeerManualItinerary,
+  'heer-spiti-winter': winterSpitiHeerManualItinerary,
+  'spiti-winter-heer': winterSpitiHeerManualItinerary,
+  'heer-spiti-7d': winterSpitiHeerManualItinerary,
+  'heer-spiti-8d': winterSpitiHeerManualItinerary,
+  'heer-spiti-7n8d': winterSpitiHeerManualItinerary,
+  'spiti-road-trip-heer': winterSpitiHeerManualItinerary,
+
+  // Bhutan Heer (6N / 7D, 22 Dec - 28 Dec 2026, 5 Adults + 2 Kids Girls Trip)
+  'bhutan-heer': bhutanHeerManualItinerary,
+  'bhutan-heer-girls-trip': bhutanHeerManualItinerary,
+  'bhutan-heer-6n7d': bhutanHeerManualItinerary,
+  'wonderful-bhutan-heer': bhutanHeerManualItinerary,
+  'ms-heer-bhutan': bhutanHeerManualItinerary,
+  'heer-bhutan': bhutanHeerManualItinerary,
+  'bhutan-ms-heer': bhutanHeerManualItinerary,
+  'wp-bhutan-heer': bhutanHeerManualItinerary,
+
+  // Thailand Dimple (Revised Itinerary: Grand Palace, Wat Arun, Krabi 4-Island, Phi Phi Island)
+  'thailand-dimple-revised': thailandDimpleRevisedManualItinerary,
+  'thailand-dimple-new': thailandDimpleRevisedManualItinerary,
+  'thailand-dimple-v2': thailandDimpleRevisedManualItinerary,
+  'dimple-revised': thailandDimpleRevisedManualItinerary,
+  'dimple-thailand-revised': thailandDimpleRevisedManualItinerary,
+  'wp-thailand-dimple-revised': thailandDimpleRevisedManualItinerary,
+
+  // Thailand Dimple (Revised 2 Itinerary: Golden Buddha, Gems Gallery, Krabi 4-Island, Enroute Phuket City Tour, Phi Phi Island)
+  'thailand-dimple-revised-2': thailandDimpleRevised2ManualItinerary,
+  'thailand-dimple-v3': thailandDimpleRevised2ManualItinerary,
+  'dimple-revised-2': thailandDimpleRevised2ManualItinerary,
+  'dimple-thailand-revised-2': thailandDimpleRevised2ManualItinerary,
+  'wp-thailand-dimple-revised-2': thailandDimpleRevised2ManualItinerary,
+  'thailand-dimple-new-2': thailandDimpleRevised2ManualItinerary,
+
+  // Thailand Dimple (Revised 3 Itinerary: Grand Palace, Wat Arun, Wat Pho, Yona Beach Club, Krabi 4-Island, Phi Phi Island)
+  'thailand-dimple-revised-3': thailandDimpleRevised3ManualItinerary,
+  'thailand-dimple-v4': thailandDimpleRevised3ManualItinerary,
+  'dimple-revised-3': thailandDimpleRevised3ManualItinerary,
+  'dimple-thailand-revised-3': thailandDimpleRevised3ManualItinerary,
+  'wp-thailand-dimple-revised-3': thailandDimpleRevised3ManualItinerary,
+  'thailand-dimple-new-3': thailandDimpleRevised3ManualItinerary,
+  'dimple-yona': thailandDimpleRevised3ManualItinerary,
+  'thailand-dimple-yona': thailandDimpleRevised3ManualItinerary,
+
+  // Thailand Dimple (Revised 4 Itinerary: Grand Palace, Wat Arun, Wat Pho, Krabi 4-Island, Phi Phi Island — No Yona Beach Club)
+  'thailand-dimple-revised-4': thailandDimpleRevised4ManualItinerary,
+  'thailand-dimple-v5': thailandDimpleRevised4ManualItinerary,
+  'dimple-revised-4': thailandDimpleRevised4ManualItinerary,
+  'dimple-thailand-revised-4': thailandDimpleRevised4ManualItinerary,
+  'wp-thailand-dimple-revised-4': thailandDimpleRevised4ManualItinerary,
+  'thailand-dimple-new-4': thailandDimpleRevised4ManualItinerary,
+  // Vietnam Sunil Verma (6N / 7D, 09 Jan - 15 Jan 2027, 10 Senior Citizens)
+  'vietnam-sunil-verma': vietnamSunilVermaManualItinerary,
+  'sunil-verma-vietnam': vietnamSunilVermaManualItinerary,
+  'sunil-verma': vietnamSunilVermaManualItinerary,
+  'mr-sunil-verma': vietnamSunilVermaManualItinerary,
+  'mr-sunil-verma-vietnam': vietnamSunilVermaManualItinerary,
+  'vietnam-sunil': vietnamSunilVermaManualItinerary,
+  'wp-vietnam-sunil-verma': vietnamSunilVermaManualItinerary,
+  'vietnam-10pax-senior-citizen': vietnamSunilVermaManualItinerary,
+  'vietnam-senior-citizen': vietnamSunilVermaManualItinerary,
+};
+
+export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
+  if (!idOrSlug) return null;
+  const key = idOrSlug.toLowerCase().trim();
+  return manualItinerariesRegistry[key] || Object.values(manualItinerariesRegistry).find(
+    it => it.id.toLowerCase() === key || it.slug.toLowerCase() === key
+  ) || null;
+}
+
+export function getAllManualItineraries(): ManualItinerary[] {
+  return [
+    thailandDimpleRevised4ManualItinerary,
+    poojaAlibaugManualItinerary,
+    kpmgPawnaManualItinerary,
+    thailandDimpleRevised3ManualItinerary,
+    thailandDimpleRevised2ManualItinerary,
+    singaporeDeepakRevised2ManualItinerary,
+    singaporeDeepakRevisedManualItinerary,
+    singaporeDeepakManualItinerary,
+    vietnamSunilVermaManualItinerary,
+    thailandDimpleRevisedManualItinerary,
+    bhutanHeerManualItinerary,
+    thailandDimpleManualItinerary,
+    meghalayaShravyaManualItinerary,
+    vietnamShravyaManualItinerary,
+    srilankaShravyaManualItinerary,
+    lakshadweepParekhWithFlightsManualItinerary,
+    lakshadweepParekhManualItinerary,
+    himachalExplorerManualItinerary,
+    winterSpitiYatinManualItinerary,
+    vietnamAneeshManualItinerary,
+    vietnamYashManualItinerary,
+    vietnamNaushadManualItinerary,
+    vietnamNaushadUpdatedManualItinerary,
+    rajasthanRoyalEscapeManualItinerary,
+    rajasthanJignaManualItinerary,
+    rajasthanJignaNewManualItinerary,
+    rajasthanJignaUpdatedManualItinerary,
+    rajasthanSachinManualItinerary,
+    alibaugCorporateEscapeManualItinerary,
+    kpmgAlibaugManualItinerary
+  ];
+}
+
+/**
+ * Helper to convert a ManualItinerary into an ItineraryDocument format
+ */
+export function manualItineraryToDocument(manual: ManualItinerary): ItineraryDocument {
+  const isThailand = manual.destination.toLowerCase().includes('thailand') || manual.id.includes('thailand');
+  const isVietnam = manual.destination.toLowerCase().includes('vietnam');
+  const isSriLanka = manual.destination.toLowerCase().includes('sri lanka') || manual.destination.toLowerCase().includes('srilanka');
+  const isRajasthan = manual.destination.toLowerCase().includes('rajasthan') || manual.id.includes('4002b3f4');
+  const isSpiti = manual.destination.toLowerCase().includes('spiti') || manual.id.includes('spiti') || manual.destination.toLowerCase().includes('kinnaur');
+  const isAlibaug = manual.destination.toLowerCase().includes('alibaug') || manual.id.includes('alibaug');
+  const isMeghalaya = manual.destination.toLowerCase().includes('meghalaya') || manual.destination.toLowerCase().includes('kaziranga') || manual.destination.toLowerCase().includes('assam');
+  const defaultHighlights = isThailand ? [
+    'Evening Chao Phraya Princess Dinner Cruise with Live Music & Indian Buffet',
+    'Bangkok Iconic Temples: Golden Buddha (Wat Traimit) & Mini Reclining Buddha',
+    'King Power Mahanakhon SkyWalk 360° Glass Floor Sunset Experience',
+    'Scenic Domestic Flight to Krabi Tropical Paradise',
+    'Full Day Krabi Hong Island Tour by Long Tail Boat & Emerald Lagoon Snorkeling',
+    'Scenic Private Overland Transfer through Krabi & Phang Nga Karsts to Phuket',
+    'Exclusive Yona Floating Beach Club Afternoon VIP Experience in Patong',
+    'Phuket Island City Heritage Tour & 30-Min All-Terrain Vehicle (ATV) Jungle Safari'
+  ] : (isVietnam ? [
+    'Ho Chi Minh City Highlights & Cu Chi Underground Tunnels',
+    'Phu Quoc Island: 3 Islands Speedboat, VinWonders & Vinpearl Safari',
+    'Hon Thom World’s Longest Over-Sea Cable Car & Sunset Town Kiss Bridge',
+    'Ba Na Hills French Village & Iconic Giant Hands Golden Bridge',
+    'Cam Thanh Coconut Forest Basket Boat & Hoi An Lantern River Cruise',
+    'Hanoi 1000-Year Heritage & Ninh Binh Tam Coc Karst Caves',
+    'Sapa Valley H’mong Cat Cat Village & Fansipan Legend Peak (3,143m)',
+    '2D1N Ha Long Bay 5-Star Luxury Overnight Cruise (Ambassador Cruise)'
+  ] : (isRajasthan ? [
+    'Pink City Heritage: Amber Fort, Hawa Mahal & City Palace',
+    'Thar Desert Camping, Camel Safari & Rajasthani Folk Dance in Jaisalmer',
+    'Colossal Mehrangarh Fort & White Marble Jaswant Thada in Jodhpur',
+    'Exciting 4x4 Wildlife & Leopard Safari in Jawai Granite Hills',
+    'Dilwara Marble Temples & Nakki Lake Sunset Boat Ride in Mount Abu',
+    'UNESCO Kumbhalgarh Fort Wall & Lake Pichola Sunset Boating in Udaipur',
+    'Grand Udaipur City Palace, Saheliyon Ki Bari & Sajjangarh Monsoon Palace'
+  ] : (isSpiti ? [
+    'Forest mornings in Narkanda surrounded by cedar valleys',
+    'A slow afternoon in Chitkul – The Last Inhabited Village of Kinnaur',
+    'Ancient 1000-year-old UNESCO Tabo & Cliffside Dhankar Monasteries',
+    'High-altitude villages of Kibber, Chicham, Langza & Komic',
+    'World’s Highest Post Office at Hikkim & Highest Suspension Bridge at Chicham',
+    'Golden sunsets in Kalpa overlooking sacred Kinner Kailash range',
+    'Warm local Kinnauri & Spitian traditional food experiences',
+    'Cosy bonfires under the mountains & Himalayan Stargazing in Spiti'
+  ] : (isAlibaug ? [
+    'Beachfront Camping Tents under coastal coconut palms at Revdanda Beach',
+    'Golden Hour Sundowner Social with curated music & chilled coastal vibes',
+    'Energetic Corporate Team Challenges, Icebreakers & Group Games',
+    'Lively Coastal DJ Night Session & Open Dance Floor',
+    'Hearty Dinner Buffet Under the Stars with Barbecue & Local Flavours',
+    'Intimate Beach Bonfire & Acoustic Live Music Sing-Alongs',
+    'Cinema Beneath the Stars: Open-air movie screening with cozy setup',
+    'Optional Morning Surfing: 90-Min Guided Surfing with Certified Instructors (₹1,500/person)',
+    'Relaxed Morning Breakfast with Ocean Breeze & Team Memories'
+  ] : [
+    'Scenic drive through Kangra Valley & McLeod Ganj',
+    'Dalai Lama Temple & Bhagsu Waterfall',
+    'Colonial Charm & Cafés of Dalhousie',
+    'Khajjiar - The Mini Switzerland of Himachal',
+    'Bir Tibetan Colony & Sunset Paragliding',
+    'Snow Activities in Solang Valley & New Year Party in Manali',
+    'River Rafting Experience in Manali',
+    'Kasol & Parvati Valley Exploration'
+  ]))));
+
+  return {
+    id: manual.id,
+    slug: manual.slug,
+    title: manual.title,
+    subTitle: manual.subtitle || `${manual.numNights} Nights / ${manual.numDays} Days Signature Experience`,
+    description: `Custom ${manual.duration} expedition exploring ${manual.route}`,
+    destination: manual.destination,
+    stateOrCountry: isThailand ? 'Thailand' : (isSriLanka ? 'Sri Lanka' : (isVietnam ? 'Vietnam' : (isRajasthan ? 'Rajasthan, India' : (isSpiti ? 'Himachal Pradesh (Spiti & Kinnaur), India' : (isAlibaug ? 'Maharashtra, India' : (isMeghalaya ? 'Meghalaya & Assam, India' : 'Himachal Pradesh, India')))))),
+    travelStyle: manual.travelStyle || 'Signature Tour',
+    tripType: manual.tripType || 'Customised Trip',
+    vehicleType: manual.vehicleType || 'Private AC Van with Dedicated Driver',
+    noOfDays: manual.numDays,
+    noOfNights: manual.numNights,
+    leadDetails: {
+      name: manual.leadName || 'Valued Traveler',
+      firstName: (manual.leadName || 'Valued Traveler').split(' ')[0],
+      duration: manual.duration,
+      startDate: manual.dates ? manual.dates.split('–')[0]?.trim() : '25 Oct 2026',
+      endDate: manual.dates ? manual.dates.split('–')[1]?.trim() : '08 Nov 2026',
+      guests: (manual.adults || 4) + (manual.kids || 0),
+      noOfDays: manual.numDays,
+      noOfNights: manual.numNights,
+      travelStyle: manual.travelStyle,
+      tripType: manual.tripType,
+      vehicleType: manual.vehicleType,
+      mealPlan: manual.mealPlan
+    },
+    stay: {
+      hotelName: manual.accommodations?.[0]?.hotelName || '5-Star Deluxe Property',
+      roomCategory: manual.accommodations?.[0]?.roomCategory || 'Deluxe Room',
+      mealPlan: manual.mealPlan
+    },
+    hotelName: manual.accommodations?.[0]?.hotelName || '5-Star Deluxe Property',
+    roomCategory: manual.accommodations?.[0]?.roomCategory || 'Deluxe Room',
+    mealPlan: manual.mealPlan,
+    finalQuotationAmount: manual.finalQuotationAmount,
+    perAdultPrice: manual.perAdultPrice,
+    perKidPrice: manual.perKidPrice,
+    adults: manual.adults || 4,
+    kids: manual.kids || 0,
+    baseAmount: manual.baseAmount,
+    gstPercentage: manual.gstPercentage,
+    gstAmount: manual.gstAmount,
+    tcsPercentage: manual.tcsPercentage,
+    tcsAmount: manual.tcsAmount,
+    hotelCostDetails: manual.hotelCostDetails,
+    hotelQuotations: manual.hotelQuotations,
+    flightQuotations: manual.flightQuotations,
+    dayPlans: manual.dayPlans.map(dp => {
+      // Flatten all bullet points for backward compatibility while preserving details
+      const allBullets: string[] = [...(dp.timeline || [])];
+      if (dp.sections) {
+        dp.sections.forEach(sec => {
+          if (sec.title) {
+            allBullets.push(`**${sec.title.replace(/:$/, '')}**`);
+          }
+          if (sec.note) {
+            allBullets.push(sec.note);
+          }
+          if (sec.items) {
+            allBullets.push(...sec.items);
+          }
+        });
+      }
+      return {
+        day: dp.day,
+        title: dp.title,
+        description: dp.intro || dp.title,
+        stayLocation: dp.stayLocation,
+        activities: allBullets,
+        timeline: allBullets,
+        image: dp.image,
+        meals: dp.meals
+      };
+    }),
+    highlights: defaultHighlights,
+    inclusions: manual.inclusions,
+    exclusions: manual.exclusions,
+    packingTips: manual.thingsToCarry,
+    heroImage: manual.heroImage,
+    galleryImages: manual.galleryImages,
+    hideMealPlan: manual.hideMealPlan,
+    status: 'active',
+    enableOnlineBooking: Boolean(manual.enableOnlineBooking),
+    createdAt: new Date().toISOString(),
+    updatedAt: new Date().toISOString()
+  };
+}
+
+function parseAnyDate(str: any): Date | null {
+  if (!str) return null;
+  const s = String(str).trim();
+  if (/^\d{4}-\d{1,2}-\d{1,2}$/.test(s)) {
+    const [y, m, d] = s.split('-').map(Number);
+    return new Date(y, m - 1, d);
+  }
+  if (/^\d{1,2}[-\/]\d{1,2}[-\/]\d{4}$/.test(s)) {
+    const [d, m, y] = s.split(/[-\/]/).map(Number);
+    return new Date(y, m - 1, d);
+  }
+  const parsed = new Date(s);
+  return isNaN(parsed.getTime()) ? null : parsed;
+}
+
+function getOrdinal(n: number): string {
+  const s = ['th', 'st', 'nd', 'rd'];
+  const v = n % 100;
+  return n + (s[(v - 20) % 10] || s[v] || s[0]);
+}
+
+const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+export function formatDateRange(rawStart: any, rawEnd: any, numDays: number = 5): string {
+  const startDate = parseAnyDate(rawStart);
+  if (!startDate) return rawStart ? String(rawStart) : '';
+
+  let endDate = parseAnyDate(rawEnd);
+  if (!endDate && numDays > 0) {
+    endDate = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate() + (numDays - 1));
+  }
+
+  const startStr = `${getOrdinal(startDate.getDate())} ${MONTH_NAMES[startDate.getMonth()]}`;
+  if (!endDate) return `${startStr} ${startDate.getFullYear()}`;
+
+  const endStr = `${getOrdinal(endDate.getDate())} ${MONTH_NAMES[endDate.getMonth()]}`;
+  const endYear = endDate.getFullYear();
+
+  if (startDate.getFullYear() !== endDate.getFullYear()) {
+    return `${startStr} ${startDate.getFullYear()} to ${endStr} ${endYear}`;
+  }
+  return `${startStr} to ${endStr} ${endYear}`;
+}
+
+export function formatDayDate(rawStart: any, dayIndex: number): string | undefined {
+  const startDate = parseAnyDate(rawStart);
+  if (!startDate) return undefined;
+  const current = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate() + (dayIndex - 1));
+  return `${getOrdinal(current.getDate())} ${MONTH_NAMES[current.getMonth()]}`;
+}
+
+export function extractDayOptionalNotes(
+  timeline: string[],
+  existingOptionalNote?: string
+): { cleanedTimeline: string[]; optionalNote?: string } {
+  let optionalNote = existingOptionalNote ? existingOptionalNote.trim().replace(/\s*\(on your own\)/gi, '').replace(/\s*on your own/gi, '') : '';
+  const optionalItems: string[] = [];
+
+  const cleanedTimeline = timeline.map(item => {
+    let cur = item.replace(/\*\*([^*()]+)\s*\([^)]*\)\*\*/g, '**$1**');
+
+    if (/\((?:optional|recommended on your own|on your own)\)/i.test(cur) || /\[(?:optional|on your own)\]/i.test(cur)) {
+      const clauseMatch = cur.match(/(?:&|and|also|\+)\s*(?:enjoy|experience|explore|visit|try)?\s*([^.&,;()]+(?:\s*(?:&|and|\+)\s*[^.&,;()]+)*)\s*\((?:optional|on your own)\)/i);
+
+      if (clauseMatch) {
+        let rawOptClause = clauseMatch[1].trim()
+          .replace(/^(?:enjoy|experience|explore|visit|try|the|also)\s+/i, '')
+          .replace(/\s+(?:also\s+)?(?:enjoy|visit|explore|try|experience)\s+(?:the\s+)?/gi, ' ')
+          .replace(/\s{2,}/g, ' ')
+          .trim();
+
+        rawOptClause = rawOptClause.replace(/^(?:also|the)\s+/i, '').trim();
+
+        if (rawOptClause && rawOptClause.length > 2) {
+          optionalItems.push(rawOptClause);
+        }
+
+        let cleanedSentence = cur.replace(clauseMatch[0], '').replace(/\s{2,}/g, ' ').trim();
+        cleanedSentence = cleanedSentence.replace(/[,;&]\s*([.!?]?)$/, '$1').trim();
+        if (cleanedSentence && !/[.!?]$/.test(cleanedSentence)) {
+          cleanedSentence += '.';
+        }
+        return cleanedSentence;
+      } else {
+        const optClean = cur
+          .replace(/^\*\*(.*?)\*\*:\s*/, '$1 — ')
+          .replace(/\((?:optional|on your own)\)/gi, '')
+          .replace(/\[(?:optional|on your own)\]/gi, '')
+          .replace(/\s{2,}/g, ' ')
+          .trim()
+          .replace(/[.,;]$/, '');
+
+        if (optClean && optClean.length > 3) {
+          optionalItems.push(optClean);
+        }
+
+        let cleaned = cur.replace(/\((?:optional|on your own)\)/gi, '').replace(/\[(?:optional|on your own)\]/gi, '').replace(/\s{2,}/g, ' ').trim();
+        if (cleaned && !/[.!?]$/.test(cleaned)) {
+          cleaned += '.';
+        }
+        return cleaned;
+      }
+    }
+    return cur;
+  });
+
+  if (!optionalNote && optionalItems.length > 0) {
+    const combined = optionalItems.join(' & ');
+    optionalNote = `NOTE: ${combined} is optional.`;
+  }
+
+  return { cleanedTimeline, optionalNote: optionalNote || undefined };
+}
+
+function toSafeString(val: any, fallback = ''): string {
+  if (val === null || val === undefined) return fallback;
+  if (typeof val === 'string') return val.trim();
+  if (typeof val === 'object') {
+    if (Array.isArray(val)) {
+      return val.map(v => toSafeString(v)).filter(Boolean).join(', ') || fallback;
+    }
+    const extracted = val.name || val.value || val.label || val.display_value || val.title;
+    if (extracted) return String(extracted).trim();
+  }
+  return String(val).trim() || fallback;
+}
+
+export function itineraryDocumentToManualItinerary(itinerary: ItineraryDocument): ManualItinerary {
+  const leadName = toSafeString(
+    itinerary.leadDetails?.name || itinerary.rawZohoData?.Full_Name || (itinerary.rawZohoData?.First_Name ? `${itinerary.rawZohoData.First_Name} ${itinerary.rawZohoData.Last_Name || ''}`.trim() : ''),
+    'Valued Traveler'
+  );
+  const destination = toSafeString(
+    itinerary.destination || itinerary.rawZohoData?.Destinations || itinerary.rawZohoData?.Destination,
+    'Rajasthan'
+  );
+  const numDays = itinerary.noOfDays || (itinerary.rawZohoData?.No_of_Days ? Number(itinerary.rawZohoData.No_of_Days) : (itinerary.dayPlans?.length || 5));
+  const numNights = itinerary.noOfNights || (itinerary.rawZohoData?.No_of_Nights ? Number(itinerary.rawZohoData.No_of_Nights) : (numDays > 1 ? numDays - 1 : 1));
+  const travelStyle = toSafeString(
+    itinerary.travelStyle || itinerary.leadDetails?.travelStyle || itinerary.rawZohoData?.Travel_Style,
+    'Family Trip'
+  );
+  const tripType = toSafeString(
+    itinerary.tripType || itinerary.leadDetails?.tripType || itinerary.rawZohoData?.Trip_Type,
+    'Customised Trip'
+  );
+  const guests = itinerary.leadDetails?.guests || itinerary.rawZohoData?.Number_Of_Guest || itinerary.rawZohoData?.Number_Of_Guests || 2;
+  const isTadobaDest = destination.toLowerCase().includes('tadoba') || (itinerary.id && itinerary.id.toLowerCase().includes('tadoba'));
+  const heroImage = itinerary.heroImage || itinerary.rawZohoData?.heroImage || (isTadobaDest ? '/images/tadoba/tadoba_hero.jpg' : '/images/about_hero4.jpg');
+
+  const rawStartDate = toSafeString(itinerary.leadDetails?.startDate || itinerary.rawZohoData?.Preferred_Start_date || itinerary.startDate, '');
+  const rawEndDate = toSafeString(itinerary.leadDetails?.endDate || itinerary.rawZohoData?.Travel_End_Date || itinerary.endDate, '');
+  const dates = formatDateRange(rawStartDate, rawEndDate, numDays);
+  const duration = dates ? `${numNights} Nights / ${numDays} Days | ${dates}` : `${numNights} Nights / ${numDays} Days`;
+
+  const rawVehicle = itinerary.vehicleType || itinerary.leadDetails?.vehicleType || itinerary.rawZohoData?.Vehicle_Type || itinerary.rawZohoData?.rawLeadData?.Vehicle_Type;
+  const rawVehicleStr = toSafeString(rawVehicle, 'AC Vehicle');
+  const cleanVehicle = rawVehicleStr.replace(/^Private\s+/i, '').trim() || 'AC Vehicle';
+  const vehicleType = cleanVehicle;
+
+  const roomCategory = toSafeString(
+    itinerary.roomCategory || itinerary.leadDetails?.preferredRoomCategory || itinerary.rawZohoData?.Preferred_Room_Category,
+    'Luxury'
+  );
+  const mealPlan = toSafeString(
+    itinerary.mealPlan || itinerary.leadDetails?.mealPlan || itinerary.rawZohoData?.Meal_Plan,
+    'Breakfast & Dinner'
+  );
+
+  // 6 Collage images
+  const isRajasthanDest = destination.toLowerCase().includes('rajasthan') || (itinerary.id && itinerary.id.toLowerCase().includes('rajasthan')) || (itinerary.id && itinerary.id.toLowerCase().includes('4002b3f4'));
+  const isVietnamDest = destination.toLowerCase().includes('vietnam') || (itinerary.id && itinerary.id.toLowerCase().includes('vietnam'));
+  const isAlibaugDest = destination.toLowerCase().includes('alibaug') || (itinerary.id && itinerary.id.toLowerCase().includes('alibaug'));
+
+  const defaultCollagePool = isTadobaDest ? [
+    '/images/tadoba/tadoba_safari.jpg',
+    '/images/tadoba/tadoba_lake.jpg',
+    '/images/tadoba/tadoba_resort.jpg',
+    '/images/tadoba/tadoba_deer.jpg',
+    '/images/tadoba/tadoba_leopard.jpg',
+    '/images/tadoba/tadoba_sunset.jpg'
+  ] : (isRajasthanDest ? [
+    '/images/Rajasthan/rajasthan1.jpeg',
+    '/images/Rajasthan/rajasthan2.jpeg',
+    '/images/Rajasthan/rajasthan3.jpeg',
+    '/images/Rajasthan/rajasthan4.jpeg',
+    '/images/Rajasthan/rajasthan5.jpg',
+    '/images/Rajasthan/rajasthan6.jpg'
+  ] : (isVietnamDest ? [
+    '/images/vietnam-beauty.png',
+    '/images/vietnam-best.png',
+    '/images/vietnam-couple.png',
+    '/images/vietnam-dreamy.png',
+    '/images/vietnam-exotic.png',
+    '/images/vietnam-highlights.png'
+  ] : (isAlibaugDest ? [
+    '/images/alibaug/hero.jpg',
+    '/images/alibaug/beach-tents.jpg',
+    '/images/alibaug/beach-camping-sunset.jpg',
+    '/images/alibaug/beach-cinema-night.jpg',
+    '/images/alibaug/dj-night.jpg',
+    '/images/alibaug/surfing-lesson.jpg'
+  ] : [
+    heroImage,
+    '/images/himachal.jpg',
+    '/images/himachal2.jpg',
+    '/images/himachal3.jpg',
+    '/images/himachal4.jpg',
+    '/images/himachal5.jpg'
+  ])));
+
+  const collageImages = (itinerary.galleryImages && itinerary.galleryImages.length >= 6)
+    ? itinerary.galleryImages.slice(0, 6)
+    : (itinerary.rawZohoData?.galleryImages && itinerary.rawZohoData.galleryImages.length >= 6)
+      ? itinerary.rawZohoData.galleryImages.slice(0, 6)
+      : defaultCollagePool;
+
+  // Route & Route Summary
+  const routeCities: string[] = [];
+  const cityStaysMap: { [city: string]: number } = {};
+
+  const cleanCityName = (c: string): string => {
+    if (!c || typeof c !== 'string') return '';
+    let clean = c.trim();
+    clean = clean.replace(/^(?:Arrival\s+(?:in|at)\s+|Departure\s+(?:from\s+)?|Trip\s+Ends\s*:\s*|Stay\s*:\s*)/i, '');
+    clean = clean.replace(/\s+(?:Airport|Railway Station|Station|Hotel|Resort|Heritage)$/i, '');
+    clean = clean.replace(/\s*\([^)]*\)/g, '');
+    clean = clean.replace(/\b\d+\s*(?:N|Nights?|D|Days?)\b/gi, '');
+    clean = clean.replace(/\s+(?:City|District|Town)$/i, '');
+    clean = clean.replace(/\s*\/\s*Similar$/i, '');
+    clean = clean.replace(/\s{2,}/g, ' ').trim();
+    return clean;
+  };
+
+  const addRouteCity = (city: string) => {
+    const clean = cleanCityName(city);
+    if (!clean || clean.length < 2) return;
+    if (routeCities.length === 0 || routeCities[routeCities.length - 1].toLowerCase() !== clean.toLowerCase()) {
+      routeCities.push(clean);
+    }
+  };
+
+  // A. Check Zoho Subform rows (Activities_and_Experiences_1)
+  const rawSubform = itinerary.rawZohoData?.rawLeadData?.Activities_and_Experiences_1 || itinerary.rawZohoData?.Activities_and_Experiences_1;
+  if (Array.isArray(rawSubform) && rawSubform.length > 0) {
+    rawSubform.forEach(row => {
+      const rawC1 = typeof row.City === 'object' && row.City !== null ? row.City.name : String(row.City || '');
+      const rawC2 = row.City_2 ?? row.City2 ?? row.Transit_City ?? row.Transit_city ?? '';
+      const c2 = typeof rawC2 === 'object' && rawC2 !== null ? rawC2.name : String(rawC2 || '');
+      const c1 = String(rawC1 || '').trim();
+
+      if (c1) addRouteCity(c1);
+      if (c2 && c2.toLowerCase() !== c1.toLowerCase()) addRouteCity(c2);
+    });
+  }
+
+  // B. Check dayActivities from rawZohoData
+  if (routeCities.length <= 1 && Array.isArray(itinerary.rawZohoData?.dayActivities) && itinerary.rawZohoData.dayActivities.length > 0) {
+    itinerary.rawZohoData.dayActivities.forEach((da: any) => {
+      const c1 = String(da.city || '').trim();
+      const c2 = String(da.city2 || '').trim();
+      if (c1) addRouteCity(c1);
+      if (c2 && c2.toLowerCase() !== c1.toLowerCase()) addRouteCity(c2);
+    });
+  }
+
+  // C. Check dayPlans activities and titles
+  if (routeCities.length <= 1 && Array.isArray(itinerary.dayPlans) && itinerary.dayPlans.length > 0) {
+    itinerary.dayPlans.forEach((dp) => {
+      (dp.activities || []).forEach(act => {
+        const transferMatch = act.match(/Transfer\s+from\s+([A-Za-z\s]+?)\s+to\s+([A-Za-z\s]+?)(?:\s*\(|$)/i);
+        if (transferMatch) {
+          addRouteCity(transferMatch[1]);
+          addRouteCity(transferMatch[2]);
+        }
+        const arrivalMatch = act.match(/Arrival\s+(?:in|at)\s+([A-Za-z\s]+?)(?:\s*&|$)/i);
+        if (arrivalMatch) {
+          addRouteCity(arrivalMatch[1]);
+        }
+      });
+      if (dp.title) {
+        const arrowMatch = dp.title.match(/(?:Journey|Drive|Transfer)\s+from\s+([A-Za-z\s]+?)\s+to\s+([A-Za-z\s]+?)(?:\s+with|\s*[|—–-]|$)/i);
+        if (arrowMatch) {
+          addRouteCity(arrowMatch[1]);
+          addRouteCity(arrowMatch[2]);
+        }
+      }
+      if (dp.stayLocation) {
+        const parts = dp.stayLocation.split(',');
+        const cityCandidate = cleanCityName(parts[parts.length - 1]);
+        if (cityCandidate) addRouteCity(cityCandidate);
+      }
+    });
+  }
+
+  // D. Check rawHotels for night stays (supports up to 10 hotels from Zoho CRM)
+  let rawHotels = itinerary.rawZohoData?.hotels || (Array.isArray(itinerary.stay) ? itinerary.stay : []);
+  if (!Array.isArray(rawHotels)) rawHotels = [];
+
+  // If rawZohoData or rawLeadData contains additional hotels (e.g. Hotel_5, th_Hotel, th_Hotel1, etc.), extract all up to 10
+  const rawLeadSource = itinerary.rawZohoData?.rawLeadData || itinerary.rawZohoData;
+  if (rawLeadSource && typeof rawLeadSource === 'object') {
+    const extractedFromFields: any[] = [];
+    for (let i = 1; i <= 10; i++) {
+      const altKey = i === 5 ? 'th_Hotel' : (i > 5 ? `th_Hotel${i - 5}` : '');
+      const hObj = rawLeadSource[`Hotel_${i}`] || (altKey ? rawLeadSource[altKey] : undefined) || rawLeadSource[`${i}th_Hotel`] || rawLeadSource[`X${i}th_Hotel`];
+      const hCity = rawLeadSource[`Hotel_${i}_City`] || rawLeadSource[`${i}th_Hotel_City`] || (altKey ? rawLeadSource[`${altKey}_City`] : undefined) || '';
+      const hNights = rawLeadSource[`Hotel_${i}_Nights`] || rawLeadSource[`${i}th_Hotel_Nights`] || (altKey ? rawLeadSource[`${altKey}_Nights`] : undefined);
+      const hStayDates = rawLeadSource[`Hotel_${i}_Stay_Dates`] || rawLeadSource[`${i}th_Hotel_Stay_Dates`] || (altKey ? rawLeadSource[`${altKey}_Stay_Dates`] : undefined) || '';
+
+      const rawHName = typeof hObj === 'object' && hObj !== null ? hObj.name : (typeof hObj === 'string' ? hObj : '');
+      let cleanHName = (rawHName || '').trim();
+      if (/^(?:Standard|Deluxe|Selected|3[- ]?Star|4[- ]?Star|5[- ]?Star|Luxury|Budget|Premium)\s*(?:Hotel|Property|Resort)?$/i.test(cleanHName) || cleanHName.toLowerCase() === 'standard' || cleanHName.toLowerCase() === 'deluxe') {
+        cleanHName = 'Hotel';
+      }
+      if (cleanHName || hCity) {
+        extractedFromFields.push({
+          index: i,
+          hotelName: cleanHName || 'Hotel',
+          city: hCity,
+          nights: Number(hNights) || 1,
+          stayDates: hStayDates
+        });
+      }
+    }
+    if (extractedFromFields.length > rawHotels.length) {
+      rawHotels = extractedFromFields;
+    }
+  }
+  if (Array.isArray(rawHotels) && rawHotels.length > 0) {
+    rawHotels.forEach((h: any) => {
+      const c = cleanCityName(h.city || destination);
+      const n = Number(h.nights) || 1;
+      if (c) {
+        if (routeCities.length <= 1) addRouteCity(c);
+        cityStaysMap[c] = (cityStaysMap[c] || 0) + n;
+      }
+    });
+  }
+
+  if (routeCities.length === 0) {
+    routeCities.push(destination);
+  }
+
+  const routeDisplay = routeCities.join(' → ');
+  const routeSummary = Object.keys(cityStaysMap).length > 0
+    ? Object.entries(cityStaysMap).map(([city, nights]) => `${nights}N ${city}`).join(' | ')
+    : `${numNights}N ${destination}`;
+
+  // Accommodations Table
+  let accommodations: ManualAccommodation[] = [];
+  if (Array.isArray(rawHotels) && rawHotels.length > 0) {
+    accommodations = rawHotels.map((h: any) => {
+      const hName = (h.hotelName || '').toLowerCase();
+      let hRoomCat = (h.roomCategory || h.room || '').trim();
+
+      if (!hRoomCat || hRoomCat === roomCategory || hRoomCat.includes('/')) {
+        if (hName.includes('camp') || hName.includes('tent') || hName.includes('desert') || hName.includes('lakhmana')) {
+          hRoomCat = 'Luxury Tent';
+        } else if (roomCategory && !roomCategory.includes('/') && !roomCategory.includes('+')) {
+          hRoomCat = roomCategory;
+        } else {
+          hRoomCat = 'Deluxe Room';
+        }
+      } else if (hRoomCat.toLowerCase().includes('luxury swiss tent') || hRoomCat.toLowerCase().includes('swiss tent')) {
+        hRoomCat = 'Luxury Tent';
+      }
+
+      let cleanHName = (h.hotelName || '').trim();
+      if (!cleanHName || /^(?:Standard|Deluxe|Selected|3[- ]?Star|4[- ]?Star|5[- ]?Star|Luxury|Budget|Premium)\s*(?:Hotel|Property|Resort)?$/i.test(cleanHName) || cleanHName.toLowerCase() === 'standard' || cleanHName.toLowerCase() === 'deluxe') {
+        cleanHName = 'Hotel';
+      }
+
+      return {
+        city: h.city || destination,
+        nights: Number(h.nights) || 1,
+        hotelName: cleanHName,
+        roomCategory: hRoomCat || 'Deluxe Room'
+      };
+    });
+  } else if (itinerary.hotelName || itinerary.stay?.hotelName) {
+    const rawHName = itinerary.hotelName || itinerary.stay?.hotelName || '';
+    const hName = rawHName.toLowerCase();
+    const defaultCat = (hName.includes('camp') || hName.includes('tent') || hName.includes('desert')) ? 'Luxury Tent' : (roomCategory && !roomCategory.includes('/') ? roomCategory : 'Deluxe Room');
+    let cleanHName = rawHName.trim();
+    if (!cleanHName || /^(?:Standard|Deluxe|Selected|3[- ]?Star|4[- ]?Star|5[- ]?Star|Luxury|Budget|Premium)\s*(?:Hotel|Property|Resort)?$/i.test(cleanHName) || cleanHName.toLowerCase() === 'standard' || cleanHName.toLowerCase() === 'deluxe') {
+      cleanHName = 'Hotel';
+    }
+    accommodations = [{
+      city: destination,
+      nights: numNights,
+      hotelName: cleanHName,
+      roomCategory: defaultCat
+    }];
+  } else {
+    accommodations = [{
+      city: destination,
+      nights: numNights,
+      hotelName: 'Hotel',
+      roomCategory: roomCategory || 'Deluxe Room'
+    }];
+  }
+
+  // Dynamic experiences for inclusions
+  const dynamicExperiences: string[] = [];
+  const seenExp = new Set<string>();
+
+  if (Array.isArray(rawSubform)) {
+    rawSubform.forEach(row => {
+      const isDayGuided = row.Guided_Tour === true || String(row.Guided_Tour).toLowerCase() === 'true' || row.guided_tour === true;
+
+      const rawEnRoute = row.En_route_Experiences ?? row.En_route_experiences ?? row.En_Route_Experiences ?? row.En_route ?? row.Enroute ?? row.en_route_experiences;
+      const enRouteName = (typeof rawEnRoute === 'object' && rawEnRoute !== null ? rawEnRoute.name : (typeof rawEnRoute === 'string' ? rawEnRoute : '')).trim();
+      if (enRouteName && !seenExp.has(enRouteName.toLowerCase())) {
+        seenExp.add(enRouteName.toLowerCase());
+        const hasGuidedTag = /\(\s*guided\s*tour\s*\)/i.test(enRouteName);
+        const prefix = enRouteName.toLowerCase().startsWith('en-route') ? enRouteName : `En-route Experience: ${enRouteName}`;
+        dynamicExperiences.push(isDayGuided && !hasGuidedTag ? `${prefix} (Guided Tour)` : prefix);
+      }
+
+      for (let e = 1; e <= 10; e++) {
+        const expKey = e === 1 ? (row.Experiences_and_activities || row.Experiences_1) : row[`Experiences_${e}`];
+        if (!expKey) continue;
+        const expName = (typeof expKey === 'object' && expKey !== null ? expKey.name : (typeof expKey === 'string' ? expKey : '')).trim();
+        if (expName && !seenExp.has(expName.toLowerCase())) {
+          seenExp.add(expName.toLowerCase());
+          const hasGuidedTag = /\(\s*guided\s*tour\s*\)/i.test(expName);
+          dynamicExperiences.push(isDayGuided && !hasGuidedTag ? `${expName} (Guided Tour)` : expName);
+        }
+      }
+    });
+  }
+
+  if (dynamicExperiences.length === 0 && itinerary.rawZohoData?.dayActivities && Array.isArray(itinerary.rawZohoData.dayActivities)) {
+    itinerary.rawZohoData.dayActivities.forEach((da: any) => {
+      const isDayGuided = Boolean(da.guidedTour);
+
+      if (da.enRouteExperiences) {
+        const er = String(da.enRouteExperiences).trim();
+        if (er && !seenExp.has(er.toLowerCase())) {
+          seenExp.add(er.toLowerCase());
+          const hasGuidedTag = /\(\s*guided\s*tour\s*\)/i.test(er);
+          const prefix = er.toLowerCase().startsWith('en-route') ? er : `En-route Experience: ${er}`;
+          dynamicExperiences.push(isDayGuided && !hasGuidedTag ? `${prefix} (Guided Tour)` : prefix);
+        }
+      }
+      (da.experiences || []).forEach((exp: any) => {
+        const name = (exp.name || '').trim();
+        if (name && !seenExp.has(name.toLowerCase())) {
+          seenExp.add(name.toLowerCase());
+          const isGuided = isDayGuided || Boolean(exp.guidedTour);
+          const hasGuidedTag = /\(\s*guided\s*tour\s*\)/i.test(name);
+          dynamicExperiences.push(isGuided && !hasGuidedTag ? `${name} (Guided Tour)` : name);
+        }
+      });
+    });
+  }
+
+  if (dynamicExperiences.length === 0 && Array.isArray(itinerary.dayPlans)) {
+    const isLogistical = (text: string) => {
+      const lower = text.toLowerCase();
+      return (
+        lower.includes('arrive in') || lower.includes('arrival') ||
+        lower.includes('check into') || lower.includes('check in') || lower.includes('check out') || lower.includes('checkout') ||
+        lower.includes('relax and enjoy') || lower.includes('have lunch') || lower.includes('have dinner') ||
+        lower.includes('breakfast at') || lower.includes('dinner at') || lower.includes('lunch at') ||
+        lower.includes('overnight in') || lower.includes('overnight at') ||
+        lower.includes('drive to') || lower.includes('drive towards') || lower.includes('transfer to') ||
+        lower.includes('head towards') || lower.includes('continue towards') ||
+        lower.includes('keep this day') || lower.includes('return journey to')
+      );
+    };
+
+    itinerary.dayPlans.forEach((dp) => {
+      (dp.activities || []).forEach(act => {
+        let clean = act.replace(/^Transfer from.*$/i, '').replace(/^Arrival.*$/i, '').trim();
+        if (clean && clean.length > 5 && !isLogistical(clean) && !seenExp.has(clean.toLowerCase())) {
+          seenExp.add(clean.toLowerCase());
+          dynamicExperiences.push(clean);
+        }
+      });
+    });
+  }
+
+  const rawLead = itinerary.rawZohoData?.rawLeadData || {};
+  const hotelCategory = toSafeString(
+    rawLead.Hotel_Category || rawLead.Preferred_Room_Category || itinerary.rawZohoData?.Hotel_Category || itinerary.rawZohoData?.Preferred_Room_Category || roomCategory,
+    'Deluxe'
+  );
+
+  const displayInclusions: string[] = (Array.isArray(itinerary.inclusions) && itinerary.inclusions.length > 0)
+    ? itinerary.inclusions.map((s: any) => String(s).trim()).filter(Boolean)
+    : (Array.isArray(itinerary.rawZohoData?.inclusions) && itinerary.rawZohoData.inclusions.length > 0)
+      ? itinerary.rawZohoData.inclusions.map((s: any) => String(s).trim()).filter(Boolean)
+      : [
+        `Private ${cleanVehicle} for the complete ${destination} itinerary and Airport Transfers.`,
+        `Accomodation in ${hotelCategory} Properties For ${numNights} Nights.`,
+        `Meals ${mealPlan} ( Breakfast Except 1st Day , Dinner Last Day )`,
+        `Driver allowance, fuel, toll taxes, parking charges and applicable road taxes.`,
+        `All transfers and sightseeing as per the day-wise itinerary. Entry fees are excluded unless specifically mentioned.`,
+        ...dynamicExperiences,
+        `Assistance during hotel check-in and check-out.`,
+        `Applicable taxes included in the quoted package, wherever applicable.`
+      ];
+
+  const displayExclusions: string[] = (Array.isArray(itinerary.exclusions) && itinerary.exclusions.length > 0)
+    ? itinerary.exclusions.map((s: any) => String(s).trim()).filter(Boolean)
+    : (Array.isArray(itinerary.rawZohoData?.exclusions) && itinerary.rawZohoData.exclusions.length > 0)
+      ? itinerary.rawZohoData.exclusions.map((s: any) => String(s).trim()).filter(Boolean)
+      : [
+        `5% GST.`,
+        `Early check-in (Before 1:00 PM) & Late Check-out (After 11:00 AM) at the hotel.`,
+        `Any additional expenses of personal nature.`,
+        `Additional accommodation/food costs incurred due to any delayed travel.`,
+        `Any lunch and other meals not mentioned in Package Inclusions.`,
+        `Any Airfare / Rail fare other than what is mentioned in "Inclusions" or any type of transportation.`,
+        `Monument entry fees during Sightseeing.`
+      ];
+
+  const thingsToCarry = (itinerary.packingTips && itinerary.packingTips.length > 0)
+    ? itinerary.packingTips
+    : [
+      'Original Government ID Proof (Aadhaar / Passport / Voter ID)',
+      'Comfortable walking shoes & sunscreen / sunglasses',
+      'Personal medications and first-aid essentials',
+      'Camera / Mobile charger & Power Bank',
+      'Warm layer / light jacket for travel & air-conditioning',
+      'Rain jacket / Umbrella (as per season & terrain)'
+    ];
+
+  // Pricing
+  const finalQuotationAmount = itinerary.finalQuotationAmount ?? itinerary.rawZohoData?.finalQuotationAmount ?? (itinerary.rawZohoData?.Final_Quotation_Amount ? Number(itinerary.rawZohoData.Final_Quotation_Amount) : (itinerary.rawZohoData?.Total_Package_Cost ? Number(itinerary.rawZohoData.Total_Package_Cost) : (itinerary.rawZohoData?.Quotation_Amount ? Number(itinerary.rawZohoData.Quotation_Amount) : (itinerary.rawZohoData?.Expected_Revenue ? Number(itinerary.rawZohoData.Expected_Revenue) : undefined))));
+
+  const adults = Number(itinerary.adults ?? itinerary.rawZohoData?.adults ?? itinerary.rawZohoData?.Adults ?? guests) || 2;
+  const kids = Number(
+    itinerary.kids !== undefined && itinerary.kids !== null
+      ? itinerary.kids
+      : (itinerary.rawZohoData?.kids !== undefined && itinerary.rawZohoData?.kids !== null
+        ? itinerary.rawZohoData.kids
+        : (itinerary.rawZohoData?.Kids ?? itinerary.rawZohoData?.Children ?? (itinerary.rawZohoData?.Kids_Age && !isNaN(Number(itinerary.rawZohoData.Kids_Age)) ? Number(itinerary.rawZohoData.Kids_Age) : 0)))
+  );
+
+  const perAdultPrice = itinerary.perAdultPrice ?? itinerary.rawZohoData?.perAdultPrice ?? (itinerary.rawZohoData?.Per_Adult_Cost ? Number(itinerary.rawZohoData.Per_Adult_Cost) : (itinerary.rawZohoData?.Per_Adult_Price ? Number(itinerary.rawZohoData.Per_Adult_Price) : (finalQuotationAmount && adults > 0 && (!kids || kids === 0) ? Math.round(finalQuotationAmount / adults) : undefined)));
+  const perKidPrice = itinerary.perKidPrice ?? itinerary.rawZohoData?.perKidPrice ?? (itinerary.rawZohoData?.Per_Child_Cost ? Number(itinerary.rawZohoData.Per_Child_Cost) : (itinerary.rawZohoData?.Per_Child_Price ? Number(itinerary.rawZohoData.Per_Child_Price) : (itinerary.rawZohoData?.Per_Kid_Price ? Number(itinerary.rawZohoData.Per_Kid_Price) : undefined)));
+
+  const advanceAmountPaid = Number(
+    itinerary.advanceAmountPaid ??
+    itinerary.leadDetails?.advanceAmountPaid ??
+    itinerary.rawZohoData?.Advance_Amount_Paid ??
+    itinerary.rawZohoData?.advanceAmountPaid ??
+    0
+  );
+
+  const balancePendingAmount = Number(
+    itinerary.balancePendingAmount ??
+    itinerary.leadDetails?.balancePendingAmount ??
+    itinerary.rawZohoData?.Balance_Pending_Amount ??
+    (finalQuotationAmount ? Math.max(0, finalQuotationAmount - advanceAmountPaid) : undefined)
+  );
+
+  const isIntl = isInternationalTrip(destination, itinerary.destinationType || itinerary.rawZohoData?.Destination_Type || '');
+  const gstPercentage = itinerary.gstPercentage !== undefined ? itinerary.gstPercentage : 5;
+  const tcsPercentage = isIntl ? (itinerary.tcsPercentage !== undefined ? itinerary.tcsPercentage : 2) : 0;
+
+  let baseAmount = itinerary.baseAmount ?? itinerary.rawZohoData?.Base_Amount ?? itinerary.rawZohoData?.baseAmount;
+  if (baseAmount === undefined && finalQuotationAmount) {
+    const taxMultiplier = 1 + (gstPercentage + tcsPercentage) / 100;
+    baseAmount = Math.round(finalQuotationAmount / taxMultiplier);
+  }
+
+  let gstAmount = itinerary.gstAmount ?? itinerary.rawZohoData?.GST_Amount ?? itinerary.rawZohoData?.gstAmount;
+  if (gstAmount === undefined && baseAmount) {
+    gstAmount = Math.round(baseAmount * (gstPercentage / 100));
+  }
+
+  let tcsAmount = itinerary.tcsAmount ?? itinerary.rawZohoData?.TCS_Amount;
+  if (tcsAmount === undefined && baseAmount && tcsPercentage > 0) {
+    tcsAmount = Math.round(baseAmount * (tcsPercentage / 100));
+  } else if (tcsPercentage === 0) {
+    tcsAmount = 0;
+  }
+
+  const manualDayPlans: ManualDayPlan[] = (itinerary.dayPlans || []).map((dp, idx) => {
+    let cleanTitle = dp.title || '';
+    cleanTitle = cleanTitle.replace(/^Day\s*\d+\s*[|:–-]\s*/i, '');
+    let prev = '';
+    while (cleanTitle !== prev) {
+      prev = cleanTitle;
+      cleanTitle = cleanTitle.replace(/\([^()]*\)/g, '').replace(/\[[^[\]]*\]/g, '').trim();
+    }
+    cleanTitle = cleanTitle.replace(/\s{2,}/g, ' ').replace(/[.,:;–—\s]+$/g, '').trim();
+
+    let dayRoute = '';
+    let durationNote: string | undefined = dp.durationNote || undefined;
+
+    // 1. Try from rawSubform
+    const subRow = Array.isArray(rawSubform) ? rawSubform[idx] : null;
+    if (subRow) {
+      const rawC1 = typeof subRow.City === 'object' && subRow.City !== null ? subRow.City.name : String(subRow.City || '');
+      const rawC2 = subRow.City_2 ?? subRow.City2 ?? subRow.Transit_City ?? subRow.Transit_city ?? '';
+      const c1 = cleanCityName(String(rawC1 || ''));
+      const c2 = cleanCityName(typeof rawC2 === 'object' && rawC2 !== null ? rawC2.name : String(rawC2 || ''));
+
+      if (c2 && c1 && c2.toLowerCase() !== c1.toLowerCase()) {
+        dayRoute = `${c1} → ${c2}`;
+        const tInfo = getRouteTransitInfo(c1, c2);
+        if (tInfo) {
+          durationNote = `Approx. ${tInfo.distanceKm} KM | ${tInfo.duration} ${tInfo.mode}`;
+        }
+      } else if (c1) {
+        dayRoute = c1;
+      }
+    }
+
+    // 2. Try from rawZohoData.dayActivities
+    if (!dayRoute && Array.isArray(itinerary.rawZohoData?.dayActivities) && itinerary.rawZohoData.dayActivities[idx]) {
+      const da = itinerary.rawZohoData.dayActivities[idx];
+      const c1 = cleanCityName(da.city || '');
+      const c2 = cleanCityName(da.city2 || '');
+      if (c2 && c1 && c2.toLowerCase() !== c1.toLowerCase()) {
+        dayRoute = `${c1} → ${c2}`;
+        const tInfo = getRouteTransitInfo(c1, c2);
+        if (tInfo) {
+          durationNote = `Approx. ${tInfo.distanceKm} KM | ${tInfo.duration} ${tInfo.mode}`;
+        }
+      } else if (c1) {
+        dayRoute = c1;
+      }
+    }
+
+    // 3. Try from activities / title
+    if (!dayRoute) {
+      for (const act of dp.activities || []) {
+        const transferMatch = act.match(/Transfer\s+from\s+([A-Za-z\s]+?)\s+to\s+([A-Za-z\s]+?)(?:\s*\(|$)/i);
+        if (transferMatch) {
+          const from = cleanCityName(transferMatch[1]);
+          const to = cleanCityName(transferMatch[2]);
+          dayRoute = `${from} → ${to}`;
+          const tInfo = getRouteTransitInfo(from, to);
+          if (tInfo) {
+            durationNote = `Approx. ${tInfo.distanceKm} KM | ${tInfo.duration} ${tInfo.mode}`;
+          }
+          break;
+        }
+      }
+    }
+
+    if (!dayRoute && dp.title) {
+      const titleMatch = dp.title.match(/(?:Journey|Drive|Transfer)\s+from\s+([A-Za-z\s]+?)\s+to\s+([A-Za-z\s]+?)(?:\s+with|\s*[|—–-]|$)/i);
+      if (titleMatch) {
+        const from = cleanCityName(titleMatch[1]);
+        const to = cleanCityName(titleMatch[2]);
+        dayRoute = `${from} → ${to}`;
+        const tInfo = getRouteTransitInfo(from, to);
+        if (tInfo) {
+          durationNote = `Approx. ${tInfo.distanceKm} KM | ${tInfo.duration} ${tInfo.mode}`;
+        }
+      }
+    }
+
+    // 4. Fallback for non-transit day: extract city from stayLocation or destination
+    if (!dayRoute) {
+      if (dp.stayLocation) {
+        const parts = dp.stayLocation.split(',');
+        dayRoute = cleanCityName(parts[parts.length - 1]);
+      } else {
+        dayRoute = destination;
+      }
+    }
+
+    // Ensure durationNote is only present if there is inter-city travel (contains → or ->)
+    if (!dayRoute.includes('→') && !dayRoute.includes('->')) {
+      durationNote = undefined;
+    }
+
+    const rawTimeline = (dp.timeline && dp.timeline.length > 0) ? dp.timeline : (dp.activities && dp.activities.length > 0 ? dp.activities : []);
+
+    // 1. Deduplicate check-ins (if smooth check-in exists, remove redundant 'Arrive in ... and complete check-in')
+    const hasSmoothCheckIn = rawTimeline.some(item => /complete smooth (?:hotel )?check-in/i.test(item));
+    let dedupedTimeline = rawTimeline;
+    if (hasSmoothCheckIn) {
+      dedupedTimeline = rawTimeline.filter(item => !/arrive in .*? and complete check-in/i.test(item));
+    }
+
+    // 2. Clean 'Standard Hotel', 'Deluxe Hotel', etc. to just 'Hotel'
+    dedupedTimeline = dedupedTimeline.map(item =>
+      item
+        .replace(/\bStandard Hotel\b/g, 'Hotel')
+        .replace(/\bstandard hotel\b/g, 'hotel')
+        .replace(/\bDeluxe Hotel\b/g, 'Hotel')
+        .replace(/\bdeluxe hotel\b/g, 'hotel')
+        .replace(/\bSelected Hotel\b/g, 'Hotel')
+        .replace(/\bselected hotel\b/g, 'hotel')
+        .replace(/\b3[- ]?Star Hotel\b/gi, 'Hotel')
+        .replace(/\b4[- ]?Star Hotel\b/gi, 'Hotel')
+        .replace(/\b5[- ]?Star Hotel\b/gi, 'Hotel')
+        .replace(/\bLuxury Hotel\b/gi, 'Hotel')
+    );
+
+    const { cleanedTimeline, optionalNote } = extractDayOptionalNotes(dedupedTimeline, dp.optionalNote);
+
+    let cleanStayLocation = dp.stayLocation;
+    if (cleanStayLocation) {
+      cleanStayLocation = cleanStayLocation
+        .replace(/\bStandard Hotel\b/g, 'Hotel')
+        .replace(/\bstandard hotel\b/g, 'hotel')
+        .replace(/\bDeluxe Hotel\b/g, 'Hotel')
+        .replace(/\bdeluxe hotel\b/g, 'hotel')
+        .replace(/\bSelected Hotel\b/g, 'Hotel')
+        .replace(/\bselected hotel\b/g, 'hotel')
+        .replace(/\b3[- ]?Star Hotel\b/gi, 'Hotel')
+        .replace(/\b4[- ]?Star Hotel\b/gi, 'Hotel')
+        .replace(/\b5[- ]?Star Hotel\b/gi, 'Hotel')
+        .replace(/\bLuxury Hotel\b/gi, 'Hotel');
+    }
+
+    return {
+      day: dp.day || idx + 1,
+      date: dp.date || formatDayDate(rawStartDate, dp.day || idx + 1),
+      title: cleanTitle || `Day ${dp.day || idx + 1} Highlights`,
+      route: dayRoute || destination,
+      durationNote,
+      intro: undefined,
+      timeline: cleanedTimeline,
+      optionalNote,
+      stayLocation: cleanStayLocation,
+      image: dp.image || collageImages[idx % collageImages.length],
+      meals: (dp.meals !== undefined && dp.meals !== null)
+        ? dp.meals
+        : (/lunch|all\s*meals|apai/i.test(mealPlan)
+          ? (idx === 0 ? 'Lunch & Dinner' : (idx === numDays - 1 ? 'Breakfast & Lunch' : 'Breakfast, Lunch & Dinner'))
+          : (/breakfast\s*only|cp\b/i.test(mealPlan)
+            ? (idx === 0 ? 'No Meals Included' : 'Breakfast Only')
+            : (idx === 0 ? 'Dinner' : (idx === numDays - 1 ? 'Breakfast' : 'Breakfast & Dinner'))))
+    };
+  });
+
+  const rawTitle = itinerary.title || `${numNights} Nights / ${numDays} Days ${destination} Tour Itinerary`;
+  const cleanTitle = rawTitle
+    .replace(/\b5[- ]?Star\b/gi, '')
+    .replace(/\bLuxury\b/gi, '')
+    .replace(/\bRoyal\s+/gi, '')
+    .replace(/\bEscape\b/gi, 'Tour')
+    .replace(/\bExclusive\b/gi, '')
+    .replace(/\bCurated\b/gi, '')
+    .replace(/\bPrivate Tour Quotation\b/gi, 'Tour Quotation')
+    .replace(/\bPrivate Expedition\b/gi, 'Tour')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  const finalTitle = cleanTitle && cleanTitle.toLowerCase() !== 'tour' && cleanTitle.toLowerCase() !== 'tour itinerary'
+    ? cleanTitle
+    : `${numNights} Nights / ${numDays} Days ${destination} Tour Itinerary`;
+
+  const rawSubtitle = itinerary.subTitle || itinerary.travelStyle || `${destination.toUpperCase()} TOUR ITINERARY`;
+  const cleanSub = rawSubtitle
+    .replace(/—\s*EXCLUSIVE CURATED PRIVATE EXPEDITION/gi, 'TOUR ITINERARY')
+    .replace(/EXCLUSIVE CURATED PRIVATE EXPEDITION/gi, 'TOUR ITINERARY')
+    .replace(/\b5[- ]?Star\b/gi, '')
+    .replace(/\bLuxury\b/gi, '')
+    .replace(/\bRoyal\b/gi, '')
+    .replace(/\bExclusive\b/gi, '')
+    .replace(/\bCurated\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  const finalSubtitle = cleanSub && cleanSub.length > 0 ? cleanSub : `${destination.toUpperCase()} TOUR ITINERARY`;
+
+  const rawTravelStyle = toSafeString(itinerary.travelStyle || rawLead.Travel_Style, 'Customised Trip');
+  const cleanTravelStyle = rawTravelStyle
+    .replace(/\b5[- ]?Star\b/gi, '')
+    .replace(/\bLuxury\b/gi, '')
+    .replace(/\bExclusive\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim() || 'Customised Trip';
+
+  const rawTripType = toSafeString(itinerary.tripType || rawLead.Trip_Type, 'Customised Tour');
+  const cleanTripType = rawTripType
+    .replace(/\b5[- ]?Star\b/gi, '')
+    .replace(/\bLuxury\b/gi, '')
+    .replace(/\bExclusive\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim() || 'Customised Tour';
+
+  const rawMoments = (itinerary.moments && itinerary.moments.length > 0)
+    ? itinerary.moments
+    : (dynamicExperiences.length > 0
+      ? dynamicExperiences.map(e => e.replace(/^En-route Experience:\s*/i, ''))
+      : (itinerary.highlights || []));
+
+  return {
+    id: itinerary.id,
+    slug: itinerary.slug || itinerary.id,
+    title: finalTitle,
+    subtitle: finalSubtitle,
+    duration,
+    numNights,
+    numDays,
+    dates,
+    route: routeDisplay,
+    routeSummary,
+    destination,
+    travelStyle: cleanTravelStyle,
+    tripType: cleanTripType,
+    leadName,
+    vehicleType,
+    mealPlan,
+    heroImage,
+    galleryImages: collageImages,
+    moments: rawMoments,
+    highlights: itinerary.highlights || rawMoments,
+    dayPlans: manualDayPlans,
+    accommodations,
+    flightQuotations: itinerary.flightQuotations || (itinerary as any).rawZohoData?.flightQuotations,
+    hotelCostDetails: (itinerary as any).hotelCostDetails || (itinerary as any).rawZohoData?.hotelCostDetails,
+    hotelQuotations: (itinerary as any).hotelQuotations || (itinerary as any).rawZohoData?.hotelQuotations,
+    inclusions: displayInclusions,
+    exclusions: displayExclusions,
+    thingsToCarry,
+    finalQuotationAmount,
+    baseQuotationAmount: itinerary.baseQuotationAmount ?? itinerary.rawZohoData?.baseQuotationAmount,
+    marginPercentage: itinerary.marginPercentage ?? itinerary.rawZohoData?.marginPercentage,
+    perAdultPrice,
+    perKidPrice,
+    adults,
+    kids,
+    baseAmount,
+    gstPercentage,
+    tcsPercentage,
+    gstAmount,
+    tcsAmount,
+    advanceAmountPaid,
+    balancePendingAmount,
+    paymentStage: itinerary.paymentStage || (advanceAmountPaid >= (finalQuotationAmount || 1) ? 'fully_paid' : (advanceAmountPaid > 0 ? 'token_paid' : 'unpaid')),
+    payments: itinerary.payments || [],
+    email: itinerary.leadDetails?.email || rawLead.Email || undefined,
+    mobile: itinerary.leadDetails?.mobile || rawLead.Mobile || rawLead.Phone || undefined,
+    zohoLeadId: rawLead.id ? String(rawLead.id) : (itinerary.rawZohoData?.id ? String(itinerary.rawZohoData.id) : undefined),
+    inquiryId: itinerary.inquiryId || rawLead.Inquiry_ID || undefined,
+    enableOnlineBooking: (() => {
+      // Existing itineraries created before this feature rollout were already sent to clients without online booking.
+      // Therefore, existing/legacy itineraries must NOT have Book Now or online payment.
+      // All existing 40 itineraries in DB were created on or before 2026-10-11T12:40:32Z.
+      const FEATURE_ROLLOUT_TIMESTAMP = new Date('2026-10-11T21:00:00.000Z').getTime();
+      const docCreatedAt = itinerary.createdAt ? new Date(itinerary.createdAt).getTime() : 0;
+      const isCreatedBeforeRollout = docCreatedAt > 0 && docCreatedAt < FEATURE_ROLLOUT_TIMESTAMP;
+
+      if (typeof itinerary.enableOnlineBooking === 'boolean') {
+        return itinerary.enableOnlineBooking;
+      }
+      if (rawLead.Enable_Online_Booking !== undefined || itinerary.rawZohoData?.Enable_Online_Booking !== undefined) {
+        const val = String(rawLead.Enable_Online_Booking ?? itinerary.rawZohoData?.Enable_Online_Booking).toLowerCase().trim();
+        return val === 'true' || val === 'yes' || val === '1';
+      }
+      if (rawLead.Online_Booking !== undefined || itinerary.rawZohoData?.Online_Booking !== undefined) {
+        const val = String(rawLead.Online_Booking ?? itinerary.rawZohoData?.Online_Booking).toLowerCase().trim();
+        return val === 'true' || val === 'yes' || val === '1';
+      }
+      // If not explicitly set:
+      // If created before cutoff (legacy/already sent to clients), strictly false.
+      // If created on or after cutoff (fresh itinerary), true.
+      return !isCreatedBeforeRollout && docCreatedAt >= FEATURE_ROLLOUT_TIMESTAMP;
+    })(),
+    enableTokenPayment: itinerary.enableTokenPayment !== undefined ? Boolean(itinerary.enableTokenPayment) : undefined,
+    enableAdvancePayment: itinerary.enableAdvancePayment !== undefined ? Boolean(itinerary.enableAdvancePayment) : undefined,
+    enableFullPayment: itinerary.enableFullPayment !== undefined ? Boolean(itinerary.enableFullPayment) : undefined
+  };
+}
