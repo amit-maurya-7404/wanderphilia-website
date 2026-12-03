@@ -4147,6 +4147,176 @@ export const kpmgPawnaManualItinerary: ManualItinerary = {
   showPricingInOptionHeader: true
 };
 
+
+export const kpmgPawna200ManualItinerary: ManualItinerary = {
+  id: 'kpmg-pawna-lake-corporate-camp',
+  slug: 'kpmg-pawna-lake-corporate-camp',
+  title: 'KPMG Pawna Lake Corporate Camping Retreat (200 Pax)',
+  subtitle: 'Lakeside Pool, Host Games, Live Music, DJ Party & Bonfire · 1 Night / 2 Days (18th – 19th Dec 2026)',
+  duration: '1 Night / 2 Days | 18 Dec – 19 Dec 2026',
+  numNights: 1,
+  numDays: 2,
+  dates: '18 Dec – 19 Dec 2026',
+  route: 'Lakeside Pool & AC Rooms Campsite, Pawna Lake, Maharashtra',
+  routeSummary: '1N Lakeside Camping + 14 AC Rooms at Pawna Lake (200 Pax)',
+  destination: 'Pawna Lake, Maharashtra',
+  travelStyle: 'Corporate Offsite & Large Group Team Bonding',
+  tripType: 'Curated Corporate Experience (200 Pax)',
+  leadName: 'KPMG Team',
+  vehicleType: 'Self-Drive / AC Coach Available on Request',
+  mealPlan: 'Evening Hi-Tea & Snacks, Limited Starters, Unlimited Veg & Non-Veg Dinner & Morning Breakfast',
+  heroImage: '/images/pawna/pool-camp-04.avif',
+  galleryImages: [
+    '/images/pawna/pool-camp-04.avif',
+    '/images/pawna/pool-camp-01.avif',
+    '/images/pawna/pool-camp-05.avif',
+    '/images/pawna/pool-camp-07.avif',
+    '/images/pawna/pool-camp-09.avif',
+    '/images/pawna/pool-camp-13.avif',
+    '/images/pawna/pool-camp-15.avif',
+    '/images/pawna/pool-camp-17.avif'
+  ],
+  moments: [
+    'Exclusive 200-Pax Corporate Setup at Scenic Pawna Lake Waterfront',
+    '14 Dedicated AC Rooms (4 AC Rooms for Senior Management + 10 AC Rooms for Washroom & Shower)',
+    'Dedicated Game Activities Host for Interactive Team Icebreakers & Group Games (6:00 PM – 7:30 PM)',
+    'Swimming Pool Access (8:00 AM – 7:00 PM) Overlooking Pawna Lake',
+    'Live Acoustic Music (7:30 PM – 9:00 PM) & High-Energy DJ Party (9:00 PM – 10:30 PM)',
+    'Common Lakeside Bonfire Gathering (11:00 PM – 12:30 AM) Under the Stars',
+    'Evening Hi-Tea, Sizzling Starters (Paneer Pakoda & Chicken 65), Unlimited Buffet Dinner & Morning Breakfast'
+  ],
+  highlights: [
+    'Exclusive 200-Pax Corporate Setup at Scenic Pawna Lake Waterfront',
+    '14 Dedicated AC Rooms (4 AC Rooms for Senior Management + 10 AC Rooms for Washroom & Shower)',
+    'Dedicated Game Activities Host for Interactive Team Icebreakers & Group Games (6:00 PM – 7:30 PM)',
+    'Swimming Pool Access (8:00 AM – 7:00 PM) Overlooking Pawna Lake',
+    'Live Acoustic Music (7:30 PM – 9:00 PM) & High-Energy DJ Party (9:00 PM – 10:30 PM)',
+    'Common Lakeside Bonfire Gathering (11:00 PM – 12:30 AM) Under the Stars',
+    'Evening Hi-Tea, Sizzling Starters (Paneer Pakoda & Chicken 65), Unlimited Buffet Dinner & Morning Breakfast'
+  ],
+  accommodations: [
+    {
+      city: 'Pawna Lake (Campsite)',
+      nights: 1,
+      hotelName: 'Lakeside Camping Tents (200 Pax)',
+      roomCategory: 'Weatherproof Tents with Mattress, Bedding & Blankets'
+    },
+    {
+      city: 'Pawna Lake (AC Rooms)',
+      nights: 1,
+      hotelName: '4 AC Rooms (Reserved for Senior Team)',
+      roomCategory: 'Air-Conditioned Rooms with Attached Washroom'
+    },
+    {
+      city: 'Pawna Lake (Facilities)',
+      nights: 1,
+      hotelName: '10 AC Rooms (Washroom & Shower Access)',
+      roomCategory: 'Dedicated AC Changing, Washroom & Shower Rooms for Group'
+    }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: 'Fri, 18 Dec 2026',
+      title: 'Day 1 | Check-in, Pool, Host Games, Live Music, Starters, DJ Party & Bonfire',
+      route: 'Arrival at Lakeside Pool Campsite, Pawna Lake',
+      durationNote: 'Check-in 3:00 PM · Full Evening & Night Line-up',
+      intro: 'Escape the city, soak in the lakeside vibes, and make unforgettable team memories by Pawna Lake! Enjoy swimming pool time, a dedicated Game Activities Host, live music, sizzling starters, DJ party, unlimited dinner, and a midnight bonfire.',
+      timeline: [
+        '**03:00 PM | Check-in & Camp Allocation** — Arrive at Pawna Lake campsite. Tent allocation along with 4 AC Rooms for seniors and 10 AC Rooms dedicated for washroom & shower access.',
+        '**03:30 PM – 07:00 PM | Swimming Pool & Outdoor Games** — Dip into the lakeside swimming pool (open till 7:00 PM) or enjoy Cricket, Volleyball, Badminton, Archery, Darts, UNO, Chess & Ludo.',
+        '**05:00 PM | Evening Hi-Tea & Snacks** — Hot Tea & Coffee served with freshly prepared Misal Pav or Pav Bhaji.',
+        '**06:00 PM – 07:30 PM | Host Games & Team Activities** — Interactive group icebreakers, team challenges, and fun games led by our dedicated Game Activities Host.',
+        '**07:30 PM – 09:00 PM | Live Music Session** — Unwind to soulful live acoustic music by the lake as evening settles in.',
+        '**08:00 PM – 09:00 PM | Starters (Limited)** — Freshly prepared Paneer Pakoda (Veg) & Chicken 65 (Non-Veg) served hot.',
+        '**09:00 PM – 10:30 PM | DJ Party** — High-energy DJ music and open dance floor under the night sky.',
+        '**10:00 PM – 11:30 PM | Unlimited Veg & Non-Veg Dinner** — Veg: Matar Paneer, Aloo Jeera, Dal Fry, Jeera Rice, Salad & Sweet | Non-Veg: Chicken Sukka, Chicken Rassa, Jeera Rice, Salad & Sweet.',
+        '**11:00 PM – 12:30 AM | Common Bonfire** — Gather around the warm lakeside bonfire for conversations, music, and stargazing before retiring to your tents/rooms.'
+      ],
+      sections: [
+        {
+          title: 'Day 1 Highlights & Inclusions:',
+          items: [
+            '14 AC Rooms included (4 AC Rooms for Senior Team + 10 AC Rooms for Washroom & Shower)',
+            'Dedicated Game Activities Host (6:00 PM – 7:30 PM)',
+            'Swimming Pool (till 7:00 PM) + Indoor & Outdoor Games (UNO, Chess, Ludo, Cricket, Volleyball, Badminton, Darts, Archery)',
+            'Evening Hi-Tea (Misal Pav / Pav Bhaji + Tea/Coffee), Starters (Paneer Pakoda & Chicken 65) & Unlimited Buffet Dinner',
+            'Live Music (7:30 PM – 9:00 PM), DJ Party (9:00 PM – 10:30 PM) & Common Bonfire (11:00 PM – 12:30 AM)'
+          ]
+        }
+      ],
+      stayLocation: 'Pawna Lake (Tents + 14 AC Rooms)',
+      image: '/images/pawna/pool-camp-04.avif',
+      meals: 'Evening Hi-Tea, Starters & Unlimited Dinner'
+    },
+    {
+      day: 2,
+      date: 'Sat, 19 Dec 2026',
+      title: 'Day 2 | Morning Pool Access, Breakfast & 11:00 AM Check-out',
+      route: 'Pawna Lake Campsite → Departure',
+      durationNote: 'Breakfast 9:00 AM – 10:30 AM · Check-out 11:00 AM',
+      intro: 'Wake up to misty mountain views and calm lake breezes. Enjoy morning swimming pool access from 8:00 AM, savor a hearty breakfast of Poha, Bhurji Pav, Tea & Coffee, and check out at 11:00 AM.',
+      timeline: [
+        '**08:00 AM onwards | Morning Lake Vibes & Swimming Pool** — Enjoy crisp morning views of Pawna Lake and morning swimming pool access (open 8:00 AM to 7:00 PM).',
+        '**09:00 AM – 10:30 AM | Morning Breakfast** — Freshly served hot Poha, Bhurji Pav, and Tea / Coffee.',
+        '**11:00 AM | Check-out** — Check out from the campsite with team memories from Pawna Lake.'
+      ],
+      sections: [
+        {
+          title: 'Day 2 Inclusions:',
+          items: [
+            'Morning Swimming Pool access (from 8:00 AM)',
+            'Breakfast (9:00 AM – 10:30 AM): Poha, Bhurji Pav, Tea & Coffee',
+            'Access to 10 AC Washroom & Shower Rooms for fresh check-out'
+          ]
+        }
+      ],
+      stayLocation: 'Departure',
+      image: '/images/pawna/pool-camp-07.avif',
+      meals: 'Breakfast'
+    }
+  ],
+  inclusions: [
+    '1 Night lakeside camping stay for 200 Pax (18th – 19th Dec 2026)',
+    '14 AC Rooms included: 4 AC Rooms for Senior Management + 10 AC Rooms dedicated for Washroom & Shower convenience',
+    'Dedicated Game Activities Host for curated team-building games (6:00 PM – 7:30 PM)',
+    'Evening Hi-Tea & Snacks (5:00 PM): Misal Pav or Pav Bhaji with Tea & Coffee',
+    'Starters (8:00 PM – 9:00 PM, Limited): Paneer Pakoda & Chicken 65',
+    'Unlimited Veg & Non-Veg Dinner (10:00 PM – 11:30 PM): Veg (Matar Paneer, Aloo Jeera, Dal Fry, Jeera Rice, Salad, Sweet) & Non-Veg (Chicken Sukka, Chicken Rassa, Jeera Rice, Salad, Sweet)',
+    'Morning Breakfast (9:00 AM – 10:30 AM): Poha, Bhurji Pav, Tea & Coffee',
+    'Swimming Pool access (8:00 AM to 7:00 PM)',
+    'Indoor & Outdoor Games: UNO, Chess, Ludo, Cricket, Volleyball, Badminton, Darts, Archery & more',
+    'Live Music (7:30 PM – 9:00 PM), DJ Party (9:00 PM – 10:30 PM) & Common Bonfire (11:00 PM – 12:30 AM)',
+    'On-ground event coordination & 24x7 Wanderphilia support'
+  ],
+  exclusions: [
+    'Transportation / AC Coach to and from Pawna Lake (can be arranged separately on request)',
+    'Extra food items, beverages, or mineral water outside the scheduled buffet menu',
+    '5% Goods and Services Tax (GST) extra as applicable',
+    'Anything not specifically mentioned under inclusions'
+  ],
+  thingsToCarry: [
+    'Valid Government Photo ID proof for all guests',
+    'Swimwear and extra dry clothes for the swimming pool',
+    'Comfortable sportswear and sneakers for outdoor & host games',
+    'Light jacket or hoodie for the breezy lakeside bonfire hours',
+    'Personal toiletries, towel, sunscreen, and regular medications',
+    'Power bank and mobile phone chargers'
+  ],
+  showTaxesIncludedInProposal: true,
+  adults: 200,
+  kids: 0,
+  perAdultPrice: 1550,
+  baseAmount: 310000,
+  gstPercentage: 5,
+  gstAmount: 15500,
+  finalQuotationAmount: 325500,
+  childPricingNote: '₹1,550/- + 5% GST (₹78/-) = ₹1,628/- per person | Total for 200 Pax: ₹3,10,000/- + 5% GST (₹15,500/-) = ₹3,25,500/-. Includes 14 AC Rooms (4 for seniors + 10 for washroom & shower), Game Activities Host, Hi-Tea, Starters, Unlimited Veg/Non-Veg Dinner, Breakfast, Swimming Pool, Live Music, DJ Party & Bonfire for 18th – 19th Dec 2026.',
+  enableOnlineBooking: true,
+  enableFullPayment: true,
+  fullPaymentOnly: true
+};
+
 export const poojaAlibaugManualItinerary: ManualItinerary = {
   id: 'alibaug-pooja-beach-camping',
   slug: 'alibaug-pooja-beach-camping',
@@ -9620,6 +9790,14 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'kpmg-pawna-lake': kpmgPawnaManualItinerary,
   'pawna-pool-camp-kpmg': kpmgPawnaManualItinerary,
 
+  // KPMG Pawna Lake Corporate Camping Retreat (200 Pax, 14 AC Rooms, Host Games, 1550 pp)
+  'kpmg-pawna-lake-corporate-camp': kpmgPawna200ManualItinerary,
+  'kpmg-pawna-200': kpmgPawna200ManualItinerary,
+  'kpmg-pawna-new': kpmgPawna200ManualItinerary,
+  'kpmg-pawna-v2': kpmgPawna200ManualItinerary,
+  'kpmg-pawna-1550': kpmgPawna200ManualItinerary,
+  'kpmg-pawna-corporate': kpmgPawna200ManualItinerary,
+
   // Alibaug Beach Camping Specially Curated for Ms. Pooja
   'alibaug-pooja-beach-camping': poojaAlibaugManualItinerary,
   'alibaug-pooja': poojaAlibaugManualItinerary,
@@ -9752,6 +9930,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    kpmgPawna200ManualItinerary,
     thailandDimpleRevised5ManualItinerary,
     thailandDimpleRevised4ManualItinerary,
     poojaAlibaugManualItinerary,
