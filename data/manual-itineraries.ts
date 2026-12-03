@@ -8876,15 +8876,19 @@ export const thailandDimpleRevised5ManualItinerary: ManualItinerary = {
     {
       day: 5,
       date: 'Thu, 10 Dec',
-      title: 'Day 5 | Scenic Drive to Phuket with Enroute Phuket City Tour & Evening at Leisure',
-      route: 'Krabi Hotel → Scenic Drive across Sarasin Bridge → Enroute Phuket City Tour → Phuket Hotel',
-      durationNote: '08:00 AM Overland Transfer & Enroute City Tour (Private 1-SUV)',
-      intro: 'After breakfast, depart Krabi in your private 1-SUV for a picturesque overland journey to Phuket Island. Along the way, enjoy an enroute Phuket City Tour discovering historic Sino-Portuguese heritage in Old Phuket Town and coastal viewpoints before checking into your Phuket hotel. Spend the evening relaxing at leisure.',
+      title: 'Day 5 | Scenic Drive to Phuket + Phuket City Tour (4 Hrs: Big Buddha, Wat Chalong, Old Town & Karon View Point)',
+      route: 'Krabi Hotel → Sarasin Bridge → Phuket City Tour (4 Hrs: Big Buddha, Wat Chalong, Old Town & Karon View Point) → Phuket Hotel',
+      durationNote: '08:00 AM Overland Transfer & 4 Hrs Phuket City Tour (Private 1-SUV)',
+      intro: 'After breakfast, depart Krabi in your private 1-SUV for a picturesque overland journey to Phuket Island. Enjoy a comprehensive 4-hour Phuket City Tour covering the iconic Big Buddha, sacred Wat Chalong Temple, charming Sino-Portuguese Old Phuket Town, and scenic Karon View Point before checking into your Phuket hotel. Spend the evening relaxing at leisure.',
       timeline: [
         'Breakfast at hotel and check-out',
         '08:00 AM: Private 1-SUV pickup from Krabi hotel',
         'Scenic overland journey from Krabi through Phang Nga province and across iconic Sarasin Bridge',
-        'Enroute Phuket City Tour in private 1-SUV — explore historic Old Phuket Town, vibrant Sino-Portuguese architecture, street murals, and island viewpoints',
+        'Phuket City Tour (4 Hrs) in private 1-SUV:',
+        'Visit Big Buddha — Phuket\'s iconic 45-meter hilltop marble statue with sweeping panoramic views',
+        'Visit Wat Chalong — Phuket\'s largest, most revered Buddhist temple complex',
+        'Explore Old Phuket Town — stroll past colorful Sino-Portuguese shophouses, heritage streets, and local cafés',
+        'Stop at Karon View Point — admire stunning three-bay views of Kata Noi, Kata, and Karon beaches',
         'Arrive at your Phuket hotel and check-in',
         'Evening at leisure to relax at the resort, stroll along Patong Beach, or explore local night markets and cafés',
         'Overnight stay in Phuket [1N]'
@@ -8893,8 +8897,8 @@ export const thailandDimpleRevised5ManualItinerary: ManualItinerary = {
         {
           title: 'Highlights Included Today:',
           items: [
-            'Private 1-SUV for Krabi to Phuket overland transfer with Enroute Phuket City Tour (08:00 AM Pick up)',
-            'Old Phuket Town heritage walk & coastal viewpoints'
+            'Private 1-SUV for Krabi to Phuket overland transfer (08:00 AM Pick up)',
+            'Phuket City Tour (4 Hrs) covering Big Buddha, Wat Chalong, Old Phuket Town & Karon View Point'
           ]
         }
       ],
@@ -8971,7 +8975,7 @@ export const thailandDimpleRevised5ManualItinerary: ManualItinerary = {
     'Bangkok Hotel to Bangkok Airport Private Transfer (1-SUV)',
     'Krabi Airport to Krabi Hotel Private Transfer (1-SUV)',
     'Krabi 4 Island Tour by Long Tail Boat with Lunch & SIC Tuk-Tuk Transfers (8:00 AM Pick up, 4 Adults)',
-    'Krabi Hotel to Phuket Hotel Private Transfer with Enroute Phuket City Tour (8:00 AM Pick up, 1-SUV)',
+    'Krabi Hotel to Phuket Hotel Private Transfer with Phuket City Tour (4 Hrs: Big Buddha, Wat Chalong, Old Town & Karon View Point) (8:00 AM Pick up, 1-SUV)',
     'Phuket Phi Phi Islands Tour by Speed Boat with Lunch & Roundtrip SIC Transfers (8:00 AM Pick up, 4 Adults)',
     'Phuket Hotel to Phuket Airport Private Transfer (1-SUV)',
     'All driver allowances, fuel, tolls, and inter-city vehicle charges',
