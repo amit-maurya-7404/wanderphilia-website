@@ -4303,7 +4303,7 @@ export const kpmgPawna200ManualItinerary: ManualItinerary = {
     'Personal toiletries, towel, sunscreen, and regular medications',
     'Power bank and mobile phone chargers'
   ],
-  showTaxesIncludedInProposal: true,
+  showWithoutTaxesInProposal: true,
   adults: 200,
   kids: 0,
   perAdultPrice: 1550,
@@ -4311,7 +4311,7 @@ export const kpmgPawna200ManualItinerary: ManualItinerary = {
   gstPercentage: 5,
   gstAmount: 15500,
   finalQuotationAmount: 325500,
-  childPricingNote: '₹1,550/- + 5% GST (₹78/-) = ₹1,628/- per person | Total for 200 Pax: ₹3,10,000/- + 5% GST (₹15,500/-) = ₹3,25,500/-. Includes 14 AC Rooms (4 for seniors + 10 for washroom & shower), Game Activities Host, Hi-Tea, Starters, Unlimited Veg/Non-Veg Dinner, Breakfast, Swimming Pool, Live Music, DJ Party & Bonfire for 18th – 19th Dec 2026.',
+  childPricingNote: '₹1,550/- per person × 200 Pax = ₹3,10,000/- (+ 5% GST extra). Includes 14 AC Rooms (4 for seniors + 10 for washroom & shower), Game Activities Host, Hi-Tea, Starters, Unlimited Veg/Non-Veg Dinner, Breakfast, Swimming Pool, Live Music, DJ Party & Bonfire for 18th – 19th Dec 2026.',
   enableOnlineBooking: true,
   enableFullPayment: true,
   fullPaymentOnly: true

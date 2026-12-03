@@ -519,26 +519,50 @@ export function ItineraryBookModal({
                 </div>
 
                 {/* Complete Pricing Breakdown Summary Strip */}
-                <div className="pt-2 border-t border-white/20 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
-                  <div className="text-amber-200/95 font-medium">
-                    Total (without GST): <strong className="text-white font-bold">₹{resolvedBaseAmount.toLocaleString('en-IN')}</strong>
-                  </div>
-                  <span className="text-white/40 hidden sm:inline">•</span>
-                  <div className="text-amber-200/95 font-medium">
-                    + {effectiveGstPct}% GST: <strong className="text-white font-bold">₹{resolvedGstAmount.toLocaleString('en-IN')}</strong>
-                  </div>
-                  {resolvedTcsAmount > 0 && (
-                    <>
-                      <span className="text-white/40 hidden sm:inline">•</span>
-                      <div className="text-amber-200/95 font-medium">
-                        + {effectiveTcsPct}% TCS: <strong className="text-white font-bold">₹{resolvedTcsAmount.toLocaleString('en-IN')}</strong>
+                <div className="pt-2 border-t border-white/20 space-y-1.5 text-xs">
+                  {perAdultPrice > 0 && (effectiveGstPct > 0 || effectiveTcsPct > 0) && (() => {
+                    const perPersonGst = Math.round(perAdultPrice * (effectiveGstPct / 100));
+                    const perPersonTcs = effectiveTcsPct > 0 ? Math.round(perAdultPrice * (effectiveTcsPct / 100)) : 0;
+                    const perPersonTotal = perAdultPrice + perPersonGst + perPersonTcs;
+                    return (
+                      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-amber-100/95 font-medium">
+                        <span>Per Person: <strong className="text-white font-bold">₹{perAdultPrice.toLocaleString('en-IN')}</strong></span>
+                        <span className="text-white/40">+</span>
+                        <span>{effectiveGstPct}% GST: <strong className="text-white font-bold">₹{perPersonGst.toLocaleString('en-IN')}</strong></span>
+                        {perPersonTcs > 0 && (
+                          <>
+                            <span className="text-white/40">+</span>
+                            <span>{effectiveTcsPct}% TCS: <strong className="text-white font-bold">₹{perPersonTcs.toLocaleString('en-IN')}</strong></span>
+                          </>
+                        )}
+                        <span className="text-white/40">=</span>
+                        <span className="inline-flex items-center gap-1 bg-white/15 text-amber-200 border border-white/25 px-2 py-0.5 rounded-full font-bold">
+                          ₹{perPersonTotal.toLocaleString('en-IN')}/- pp
+                        </span>
                       </div>
-                    </>
-                  )}
-                  <span className="text-white/40 hidden sm:inline">•</span>
-                  <div className="inline-flex items-center gap-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/40 px-2.5 py-0.5 rounded-full font-bold shadow-2xs">
-                    <span>Grand Total:</span>
-                    <strong className="text-white font-black text-xs sm:text-sm">₹{resolvedGrandTotal.toLocaleString('en-IN')}/-</strong>
+                    );
+                  })()}
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                    <div className="text-amber-200/95 font-medium">
+                      Total (without GST): <strong className="text-white font-bold">₹{resolvedBaseAmount.toLocaleString('en-IN')}</strong>
+                    </div>
+                    <span className="text-white/40 hidden sm:inline">•</span>
+                    <div className="text-amber-200/95 font-medium">
+                      + {effectiveGstPct}% GST: <strong className="text-white font-bold">₹{resolvedGstAmount.toLocaleString('en-IN')}</strong>
+                    </div>
+                    {resolvedTcsAmount > 0 && (
+                      <>
+                        <span className="text-white/40 hidden sm:inline">•</span>
+                        <div className="text-amber-200/95 font-medium">
+                          + {effectiveTcsPct}% TCS: <strong className="text-white font-bold">₹{resolvedTcsAmount.toLocaleString('en-IN')}</strong>
+                        </div>
+                      </>
+                    )}
+                    <span className="text-white/40 hidden sm:inline">•</span>
+                    <div className="inline-flex items-center gap-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/40 px-2.5 py-0.5 rounded-full font-bold shadow-2xs">
+                      <span>Grand Total:</span>
+                      <strong className="text-white font-black text-xs sm:text-sm">₹{resolvedGrandTotal.toLocaleString('en-IN')}/-</strong>
+                    </div>
                   </div>
                 </div>
               </div>
