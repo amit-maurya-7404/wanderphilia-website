@@ -9692,7 +9692,8 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
         'In the evening, return to Da Nang and enjoy the rest of the night at leisure. Overnight stay in Da Nang [3N].'
       ],
       stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
-      image:       meals: 'Breakfast & Local Dinner'
+      image: '/images/vietnam-best.png',
+      meals: 'Breakfast & Local Dinner'
     },
     {
       day: 7,
