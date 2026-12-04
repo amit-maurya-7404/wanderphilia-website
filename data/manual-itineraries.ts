@@ -9811,6 +9811,10 @@ export const vietnamAmritaOption2ManualItinerary: ManualItinerary = {
   tcsAmount: 2970,
   finalQuotationAmount: 158895,
   showWithoutTaxesInProposal: true,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true,
   highlights: [
     '4 Nights in Da Nang at Sepon Blue Hotel / Similar (3-Star, Deluxe Room)',
     '3 Nights in Phu Quoc at Nam Chau Stellar Hotel / Similar (3-Star, Deluxe Family Room)',
