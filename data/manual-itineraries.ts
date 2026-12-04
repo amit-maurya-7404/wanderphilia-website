@@ -9521,6 +9521,262 @@ export const thailandDimpleRevised5ManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+
+export const vietnamAmritaManualItinerary: ManualItinerary = {
+  id: 'vietnam-amrita',
+  slug: 'vietnam-amrita',
+  title: '8 Days Curated Vietnam Explorer Specially Curated for Mrs. Amrita',
+  subtitle: '8D7N Hanoi, Ha Long Bay Luxury Day Cruise, Ba Na Hills Golden Bridge, Da Nang & Hoi An',
+  duration: '7 Nights / 8 Days | 18 Dec – 26 Dec 2026',
+  numNights: 7,
+  numDays: 8,
+  dates: '18 Dec – 26 Dec 2026',
+  route: 'Hanoi (3N) → Ha Long Bay → Da Nang (4N) → Ba Na Hills → Hoi An → Da Nang',
+  routeSummary: '3N Hanoi | Ha Long Bay Day Cruise | 4N Da Nang',
+  destination: 'Vietnam',
+  travelStyle: '3-Star Curated Heritage & Scenic Escape',
+  tripType: 'Customised Holiday (3 Adults)',
+  leadName: 'Mrs. Amrita',
+  vehicleType: '7-Seater Private Car (Airport Transfers) + SIC Coach Tours',
+  mealPlan: 'Daily Breakfast (Except Day 1) + Ha Long Bay Indian Set Lunch + Hoi An Local Dinner',
+  heroImage: '/images/vietnam-wonders.png',
+  galleryImages: [
+    '/images/vietnam-wonders.png',
+    '/images/vietnam/bana-hills-bridge.jpg',
+    '/images/vietnam/hoi-an-lanterns.jpg',
+    '/images/vietnam/da-nang-coast.jpg',
+    '/images/vietnam-beauty.png',
+    '/images/vietnam-best.png',
+    '/images/vietnam-highlights.png'
+  ],
+  moments: [
+    'Hanoi Heritage City Tour: Hoa Lo Prison, Temple of Literature, Tran Quoc Pagoda & Egg Coffee',
+    'Aurora Halong Cruises Luxury Day Cruise with Indian Set Lunch & Sunset Party',
+    'Exploring Sung Sot (Surprise) Cave, Luon Cave Bamboo Boat / Kayaking & Titop Island',
+    'Ba Na Hills Scenic Cable Car Ride & Iconic Giant Hands Golden Bridge',
+    'Charming French Village & Thrilling Fantasy Park at Ba Na Hills',
+    'Son Tra Peninsula Linh Ung Pagoda & Towering Lady Buddha Statue',
+    'Coconut Forest Bamboo Basket Boat Ride & Lantern-Lit Hoi An Ancient Town Walk'
+  ],
+  highlights: [
+    'Hanoi Heritage City Tour: Hoa Lo Prison, Temple of Literature, Tran Quoc Pagoda & Egg Coffee',
+    'Aurora Halong Cruises Luxury Day Cruise with Indian Set Lunch & Sunset Party',
+    'Exploring Sung Sot (Surprise) Cave, Luon Cave Bamboo Boat / Kayaking & Titop Island',
+    'Ba Na Hills Scenic Cable Car Ride & Iconic Giant Hands Golden Bridge',
+    'Charming French Village & Thrilling Fantasy Park at Ba Na Hills',
+    'Son Tra Peninsula Linh Ung Pagoda & Towering Lady Buddha Statue',
+    'Coconut Forest Bamboo Basket Boat Ride & Lantern-Lit Hoi An Ancient Town Walk'
+  ],
+  accommodations: [
+    { city: 'Hanoi', nights: 3, hotelName: 'Moon View Hotel / Similar', roomCategory: 'Superior Room (3-Star)' },
+    { city: 'Da Nang', nights: 4, hotelName: 'Sepon Blue Hotel / Similar', roomCategory: 'Deluxe Room (3-Star)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: 'Fri, 18 Dec',
+      title: 'Day 1 | Hanoi Arrival — Free Day & Leisure',
+      route: 'Noi Bai International Airport (HAN) → Hanoi Hotel',
+      durationNote: 'Airport Transfer (Private Driver)',
+      intro: 'Upon arrival in Hanoi, meet our representative/driver and transfer to your hotel for check-in. Enjoy the rest of your evening at leisure exploring Hanoi\'s lively Old Quarter.',
+      timeline: [
+        'Upon arrival at Hanoi Airport, meet our driver and transfer to Moon View Hotel / Similar.',
+        'Proceed for hotel check-in (standard check-in time; early check-in not included).',
+        'Enjoy your evening at leisure exploring Hanoi\'s vibrant streets and cafés.',
+        'Overnight stay in Hanoi [1N].'
+      ],
+      stayLocation: 'Hanoi (Moon View Hotel / Similar)',
+      image: '/images/vietnam-beauty.png',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: 'Sat, 19 Dec',
+      title: 'Day 2 | Hanoi Half-Day City Tour (SIC) & Vietnamese Egg Coffee',
+      route: 'Hanoi Hotel → Hoa Lo Prison → Temple of Literature → Ho Chi Minh Mausoleum → Tran Quoc Pagoda',
+      durationNote: '12:15 PM – 05:30 PM (SIC Tour)',
+      intro: 'Discover Hanoi\'s rich history and culture on an afternoon SIC city tour covering Hoa Lo Prison, Temple of Literature, Ho Chi Minh Mausoleum (outside), Tran Quoc Pagoda, and an authentic Vietnamese egg coffee.',
+      timeline: [
+        'Morning breakfast at your hotel.',
+        '12:15 PM: SIC pick-up from hotel lobby.',
+        '12:30 PM: Visit historic Hoa Lo Prison.',
+        '01:30 PM: Visit the Temple of Literature — Vietnam\'s first national university.',
+        '02:30 PM: Visit and take photos outside Ho Chi Minh Mausoleum.',
+        '03:30 PM: Visit Tran Quoc Pagoda by West Lake.',
+        '04:30 PM: Enjoy authentic Vietnamese Egg Coffee.',
+        '05:30 PM: Drop-off back at your hotel. Overnight stay in Hanoi [2N].'
+      ],
+      stayLocation: 'Hanoi (Moon View Hotel / Similar)',
+      image: '/images/vietnam-best.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: 'Sun, 20 Dec',
+      title: 'Day 3 | Ha Long Bay Luxury Day Cruise (Aurora Halong Cruises)',
+      route: 'Hanoi → Halong International Port → Sung Sot Cave → Luon Cave → Titop Island → Hanoi',
+      durationNote: 'Full Day SIC Cruise Excursion (~3 Hrs Drive Each Way)',
+      intro: 'After breakfast, drive ~3 hours to Halong International Port and board Aurora Halong Cruises for an unforgettable day cruise across emerald waters, limestone peaks, Sung Sot Cave, Luon Cave, Titop Island, and a Sunset Party.',
+      timeline: [
+        'After breakfast, meet our guide and transfer to Ha Long (approx. 3-hour drive).',
+        '11:30 – 11:45 AM: Welcome aboard Aurora Halong Cruises at Halong International Port with a refreshing welcome drink & safety briefing.',
+        '12:00 – 01:15 PM: Enjoy an Indian Set Menu Lunch on boat while sailing past Bai Tho Mountain, Turtle Island, and Human Head Island.',
+        '01:15 – 02:15 PM: Visit Sung Sot Cave (Surprise Cave) — one of the most spectacular caves in Ha Long Bay.',
+        '02:30 – 03:15 PM: Discover Luon Cave lagoon by bamboo boat rowed by locals OR paddle your own kayak.',
+        '03:30 – 04:30 PM: Visit Titop Island (Ti Top Island) for panoramic bay views and relaxing on its sandy beach.',
+        '04:45 PM: Sunset Party with lively music & Happy Hours on the open sundeck as the cruise returns to Halong International Port.',
+        'Return transfer to Hanoi and relax at the hotel. Overnight stay in Hanoi [3N].'
+      ],
+      sections: [
+        {
+          title: 'Ha Long Bay Cruise Highlights:',
+          items: [
+            'Aurora Halong Cruises modern luxury day cruise',
+            'Indian Set Menu Lunch onboard included',
+            'Sung Sot Cave, Luon Cave (Bamboo Boat or Kayak) & Titop Island',
+            'Sunset Party with Music & Happy Hours on sundeck'
+          ]
+        }
+      ],
+      stayLocation: 'Hanoi (Moon View Hotel / Similar)',
+      image: '/images/vietnam-wonders.png',
+      meals: 'Breakfast & Boat Lunch'
+    },
+    {
+      day: 4,
+      date: 'Mon, 21 Dec',
+      title: 'Day 4 | Hanoi to Da Nang Arrival',
+      route: 'Hanoi Hotel → Hanoi Airport ✈ Da Nang Airport (DAD) → Da Nang Hotel',
+      durationNote: 'Private Driver Airport Transfers',
+      intro: 'After breakfast, transfer to Hanoi Airport for your flight to Da Nang. Upon arrival at Da Nang Airport, meet your driver and transfer to your hotel for check-in.',
+      timeline: [
+        'Morning breakfast at your hotel.',
+        'Private transfer to Hanoi Airport for your domestic flight to Da Nang (flight excluded).',
+        'Upon arrival at Da Nang International Airport, meet your driver and proceed to Sepon Blue Hotel / Similar for check-in (early check-in not included).',
+        'Evening at leisure in Da Nang. Overnight stay in Da Nang [1N].'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 5,
+      date: 'Tue, 22 Dec',
+      title: 'Day 5 | Ba Na Hills Full-Day Excursion — Golden Bridge & French Village (SIC)',
+      route: 'Da Nang Hotel → Ba Na Hills Cable Car → Golden Bridge → French Village → Da Nang',
+      durationNote: 'Full Day SIC Standard Tour (No Lunch)',
+      intro: 'Following breakfast, depart for Ba Na Hills and enjoy a scenic cable car ride offering breathtaking mountain views. Explore the iconic Golden Bridge held by giant hands, stroll through the French Village, and enjoy Fantasy Park.',
+      timeline: [
+        'Following breakfast, depart for Ba Na Hills on SIC basis.',
+        'Enjoy a scenic cable car ride offering breathtaking mountain views.',
+        'Explore the iconic Golden Bridge held by giant stone hands.',
+        'Stroll through the charming French Village and experience fun attractions at Fantasy Park.',
+        'Return to Da Nang hotel and enjoy your evening at leisure. Overnight stay in Da Nang [2N].'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam/bana-hills-bridge.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: 'Thu, 24 Dec',
+      title: 'Day 6 | Da Nang — Linh Ung Pagoda, Coconut Forest & Hoi An Ancient Town (SIC)',
+      route: 'Da Nang → Linh Ung Pagoda → Coconut Forest → Hoi An Ancient Town → Da Nang',
+      durationNote: 'Afternoon & Evening SIC Tour with Local Dinner',
+      intro: 'Enjoy morning leisure after breakfast, then visit Linh Ung Pagoda (Lady Buddha statue), take a bamboo basket boat ride at Coconut Forest, walk through lantern-lit Hoi An Ancient Town, and enjoy a local dinner.',
+      timeline: [
+        'After breakfast, enjoy your morning at leisure.',
+        'Begin the tour with a visit to Linh Ung Pagoda, home to the impressive Lady Buddha statue overlooking the sea.',
+        'Continue to Cam Thanh Coconut Forest for a fun bamboo basket boat ride.',
+        'Head to Hoi An Ancient Town for a walking tour through lantern-lit streets.',
+        'Enjoy a local dinner at a restaurant included on the SIC tour.',
+        'In the evening, return to Da Nang and enjoy the rest of the night at leisure. Overnight stay in Da Nang [3N].'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam/hoi-an-lanterns.jpg',
+      meals: 'Breakfast & Local Dinner'
+    },
+    {
+      day: 7,
+      date: 'Fri, 25 Dec',
+      title: 'Day 7 | Da Nang — Free Day at Leisure',
+      route: 'Da Nang (Free Day — No Guide or Driver)',
+      durationNote: 'Full Day at Leisure',
+      intro: 'Enjoy a completely relaxed free day in Da Nang to unwind at My Khe Beach, shop for souvenirs, or explore local cafés at your own pace.',
+      timeline: [
+        'Morning breakfast at your hotel.',
+        'Free day at leisure in Da Nang (no guide and driver service on this day).',
+        'Overnight stay in Da Nang [4N].'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam-highlights.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 8,
+      date: 'Sat, 26 Dec',
+      title: 'Day 8 | Departure from Da Nang',
+      route: 'Da Nang Hotel → Da Nang International Airport (DAD)',
+      durationNote: 'Airport Transfer (Private Driver)',
+      intro: 'After breakfast, check out from your hotel and transfer to Da Nang Airport for your departure flight home.',
+      timeline: [
+        'Morning breakfast at your hotel.',
+        'Check-out from hotel (late check-out not included).',
+        'Private transfer to Da Nang International Airport for your departure flight.',
+        'Tour concludes with wonderful memories of Vietnam!'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Mrs. Amrita & group an unforgettable Vietnam holiday with Wanderphilia! 🇻🇳✈️'
+    }
+  ],
+  inclusions: [
+    '3-Star Hotel Accommodation: 3N Moon View Hotel (Superior) in Hanoi + 4N Sepon Blue Hotel (Deluxe) in Da Nang',
+    'Airport transfers by 7-Seater Private Car',
+    'Daily breakfast at the hotel (except Day 1)',
+    'SIC Hanoi Half-Day City Tour with Vietnamese Egg Coffee',
+    'SIC Ha Long Bay Day Cruise (Aurora Halong Cruises) with Indian Set Menu Lunch',
+    'SIC Ba Na Hills Standard Tour with Cable Car & Golden Bridge (no lunch)',
+    'SIC Linh Ung Pagoda, Coconut Forest Basket Boat & Hoi An Ancient Town Tour with Local Dinner',
+    'Drinking water on tour (2 bottles/pax/day)',
+    'Government tax & service charge'
+  ],
+  exclusions: [
+    'All International & Domestic Flight Tickets',
+    'Meals NOT mentioned (Lunches on non-cruise days & Dinners except Hoi An SIC tour)',
+    'Optional Dinner with Transfer supplement: +17 USD / pax / dinner (available on request)',
+    'Tipping for driver and guide',
+    'Vietnam E-Visa fees & Travel Insurance',
+    'Early check-in or late check-out charges',
+    'Personal expenses & other items not mentioned in inclusions'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity & printed Vietnam E-Visa copy',
+    'Printout of flight tickets & hotel vouchers',
+    'Comfortable walking shoes for Hanoi, Ba Na Hills & Hoi An walking tours',
+    'Light cotton clothes & light jacket/hoodie for Ba Na Hills & evening cruise deck',
+    'Modest attire covering shoulders & knees for pagodas and temples',
+    'Sunscreen, sunglasses, sun hat & power bank',
+    'Universal travel adapter (Type A, C, G) & Vietnamese Dong (VND) / Forex card'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 3,
+  kids: 0,
+  perAdultPrice: 37500,
+  baseAmount: 112500,
+  gstPercentage: 5,
+  gstAmount: 5625,
+  tcsPercentage: 2,
+  tcsAmount: 2250,
+  finalQuotationAmount: 120375,
+  childPricingNote: '₹37,500/- per person × 3 Adults = ₹1,12,500/- (+ 5% GST & 2% TCS applicable extra). Includes 3-Star Hotels (Moon View Hotel Hanoi + Sepon Blue Hotel Da Nang), Daily Breakfast, Ha Long Bay Day Cruise with Indian Lunch, Hanoi City Tour, Ba Na Hills, Hoi An with Local Dinner & 7-Seater Transfers. Note: Optional Dinner with Transfer available at +17 USD / pax / dinner.',
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamSunilVermaManualItinerary: ManualItinerary = {
   id: 'vietnam-sunil-verma',
   slug: 'vietnam-sunil-verma',
@@ -10191,6 +10447,14 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'wp-vietnam-sunil-verma': vietnamSunilVermaManualItinerary,
   'vietnam-10pax-senior-citizen': vietnamSunilVermaManualItinerary,
   'vietnam-senior-citizen': vietnamSunilVermaManualItinerary,
+
+  // Vietnam Mrs. Amrita (8D7N, 18 Dec - 26 Dec 2026, 3 Adults)
+  'vietnam-amrita': vietnamAmritaManualItinerary,
+  'mrs-amrita-vietnam': vietnamAmritaManualItinerary,
+  'amrita-vietnam': vietnamAmritaManualItinerary,
+  'vietnam-amrita-8d7n': vietnamAmritaManualItinerary,
+  'wp-vietnam-amrita': vietnamAmritaManualItinerary,
+  'vietnam-mrs-amrita': vietnamAmritaManualItinerary,
 };
 
 export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
@@ -10203,6 +10467,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    vietnamAmritaManualItinerary,
     bhutanKunalManualItinerary,
     kpmgPawna200ManualItinerary,
     thailandDimpleRevised5ManualItinerary,
