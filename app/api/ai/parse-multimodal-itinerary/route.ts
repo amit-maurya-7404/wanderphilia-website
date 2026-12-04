@@ -126,17 +126,18 @@ export async function POST(req: NextRequest) {
 Your mission is to parse the user's uploaded travel documents, flight screenshots, rate vouchers, supplier write-ups, and natural language instructions into a 100% structured, production-ready Luxury Itinerary JSON.
 
 CRITICAL EXTRACTION REQUIREMENTS:
-1. SIGHTSEEING & DAY PLANS:
+1. SIGHTSEEING & DAY PLANS (STRICT VERBATIM PRESERVATION — NO SUMMARIZING OR SHORTENING):
    - Extract every day from Day 1 to Day N (do NOT skip or merge any days!).
+   - NEVER summarize, condense, shorten, paraphrase, or rewrite the user's day-by-day text!
    - For each day:
      - "day": integer (1, 2, ...)
-     - "title": Narrative day title (e.g. "Day 1 — Arrive in Manali | Mountains & Old Manali", "Day 4 — Kullu River Rafting | Kasol")
+     - "title": Preserve the EXACT day heading/title from the source text (e.g., if the input has "DAY 1\nArrival in Bagdogra. Transfer to Phuentsholing.", use "Day 1 — Arrival in Bagdogra. Transfer to Phuentsholing."). Do NOT invent a new title if one is already given.
      - "fromCity": starting city
      - "toCity": destination or night stay city
      - "enRouteStops": string array of stops en route
      - "meals": { "breakfast": boolean, "lunch": boolean, "dinner": boolean }
      - "guidedTour": boolean
-     - "sightseeingPoints": detailed array of string bullets describing the day's sightseeing and activities.
+     - "sightseeingPoints": array of strings containing the COMPLETE, WORD-FOR-WORD, VERBATIM sentences/lines/bullets from that day's write-up in the source text. Keep EVERY sentence and detail intact (including full narrative sentences, timings, hotel check-in, and overnight stay lines). Only split multi-sentence paragraphs into individual sentences/lines for clean bullet display—DO NOT omit, shorten, or reword anything!
 
 2. HOTEL STAYS (CRITICAL - EXTRACT EVERY PROPERTY AND NIGHTS):
    - Extract all accommodation properties into "hotelStays" array:
@@ -203,7 +204,7 @@ CRITICAL EXTRACTION REQUIREMENTS:
 
 Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap in markdown quotes if possible, or use standard JSON.`;
 
-    const userPrompt = `Process this multimodal travel booking data into full Luxury Itinerary JSON:\n\n${compiledInputText}`;
+    const userPrompt = `Process this multimodal travel booking data into full Luxury Itinerary JSON. IMPORTANT: Preserve all day titles and day-by-day sightseeingPoints/descriptions VERBATIM word-for-word from the input—do NOT shorten or summarize any day's text:\n\n${compiledInputText}`;
 
     let parsedResult: any = null;
     let lastError: string | null = null;

@@ -7520,7 +7520,7 @@ export const bhutanKunalManualItinerary: ManualItinerary = {
     { city: 'Thimphu', nights: 1, hotelName: 'Overland Thimphu Boutique Stay or Lemon Tree Hotel / Similar', roomCategory: 'Super Deluxe Stay (MAP: Breakfast & Dinner)' },
     { city: 'Punakha', nights: 2, hotelName: 'River Valley / Similar', roomCategory: 'Super Deluxe Stay (MAP: Breakfast & Dinner)' },
     { city: 'Paro', nights: 2, hotelName: 'Udhumara Resort or Rema Resort / Similar', roomCategory: 'Super Deluxe Stay (MAP: Breakfast & Dinner)' },
-    { city: 'Siliguri', nights: 1, hotelName: 'Hotel Cinderella / Similar', roomCategory: 'Super Deluxe Stay (MAP: Breakfast & Dinner)' }
+    { city: 'Siliguri', nights: 1, hotelName: 'Yashshree Imperial / Similar', roomCategory: 'Super Deluxe Stay (MAP: Breakfast & Dinner)' }
   ],
   dayPlans: [
     {
@@ -7550,7 +7550,7 @@ export const bhutanKunalManualItinerary: ManualItinerary = {
       intro: 'Post breakfast, complete the permit formalities at Jaigaon and start your drive to Thimphu. Pass through meandering mountain roads lined with broad-leaved forests, waterfalls, quaint villages, and stop at Chuzom Bridge before reaching Thimphu by evening.',
       timeline: [
         'Post breakfast, complete the permit formalities at Jaigaon and start your drive to Thimphu.',
-        'Today's road journey takes you through some of the most beautiful countryside landscapes of Bhutan — meandering mountain roads lined with broad-leaved forests, waterfalls, quaint villages, and towns.',
+        'Today\'s road journey takes you through some of the most beautiful countryside landscapes of Bhutan — meandering mountain roads lined with broad-leaved forests, waterfalls, quaint villages, and towns.',
         'En route, take a small stopover at Chuzom Bridge to witness the confluence of the Paro and Thimphu rivers, along with portraits of the King and Queen welcoming visitors to Bhutan.',
         'By evening, reach Thimphu and check in to your hotel (Overland Thimphu Boutique Stay or Lemon Tree Hotel / Similar).',
         'If time permits, explore Thimphu — the only capital city in the world without traffic lights — or stroll through local markets.',
@@ -7657,9 +7657,9 @@ export const bhutanKunalManualItinerary: ManualItinerary = {
         'After breakfast, check out from Paro and begin your scenic return drive towards Phuentsholing.',
         'Cross the border at Phuentsholing / Jaigaon back into Indian soil and board your Innova for the onward drive.',
         'Reach Siliguri by evening after a long, scenic mountain-to-plains drive (Approx. 300 km | 8–9 hrs).',
-        'Check in at Hotel Cinderella / Similar in Siliguri. Overnight stay in Siliguri.'
+        'Check in at Yashshree Imperial / Similar in Siliguri. Overnight stay in Siliguri.'
       ],
-      stayLocation: 'Siliguri (Hotel Cinderella / Similar)',
+      stayLocation: 'Siliguri (Yashshree Imperial / Similar)',
       image: '/images/bhutan7.PNG',
       meals: 'Breakfast & Dinner'
     },
@@ -7671,7 +7671,7 @@ export const bhutanKunalManualItinerary: ManualItinerary = {
       durationNote: 'Tour Concludes',
       intro: 'After breakfast in the morning, check out from your Siliguri hotel and proceed for your onward departure from Bagdogra Airport with lifelong memories of Bhutan.',
       timeline: [
-        'After breakfast in the morning, check out from Hotel Cinderella / Similar.',
+        'After breakfast in the morning, check out from Yashshree Imperial / Similar.',
         'Proceed to Bagdogra Airport (IXB) for your onward flight home.',
         'Take back a treasure of happy memories of Bhutan to cherish for a lifetime!'
       ],
@@ -7716,13 +7716,15 @@ export const bhutanKunalManualItinerary: ManualItinerary = {
   showWithoutTaxesInProposal: true,
   adults: 4,
   kids: 2,
-  perAdultPrice: 42840,
-  perKidPrice: 42840,
-  baseAmount: 257040,
+  perAdultPrice: 40840,
+  perKidPrice: 40840,
+  baseAmount: 245040,
   gstPercentage: 5,
-  gstAmount: 12852,
-  finalQuotationAmount: 269892,
-  childPricingNote: '₹42,840/- per person × 6 Guests (4 Adults + 2 Kids aged 11 & 12 Years) = ₹2,57,040/- (+ 5% GST applicable extra). Super Deluxe Premium Package with River Rafting in Punakha, Hot Stone Bath in Paro, Toyota Hiace/Tata Winger (Bhutan Sector), 1 Innova (Indian Sector), Professional English-Speaking Guide & Bhutan SDF included.',
+  gstAmount: 12252,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 257292,
+  childPricingNote: '₹40,840/- per person × 6 Guests (4 Adults + 2 Kids aged 11 & 12 Years) = ₹2,45,040/- (+ 5% GST applicable extra; No TCS). Super Deluxe Premium Package with River Rafting in Punakha, Hot Stone Bath in Paro, Toyota Hiace/Tata Winger (Bhutan Sector), 1 Innova (Indian Sector), Professional English-Speaking Guide & Bhutan SDF included.',
   enableOnlineBooking: true,
   enableTokenPayment: true,
   enableAdvancePayment: true,
