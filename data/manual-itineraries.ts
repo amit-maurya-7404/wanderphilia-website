@@ -9543,14 +9543,13 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
   galleryImages: [
     '/images/vietnam-wonders.png',
     '/images/vietnam/bana-hills-bridge.jpg',
-    '/images/vietnam/hoi-an-lanterns.jpg',
-    '/images/vietnam/da-nang-coast.jpg',
+        '/images/vietnam/da-nang-coast.jpg',
     '/images/vietnam-beauty.png',
     '/images/vietnam-best.png',
     '/images/vietnam-highlights.png'
   ],
   moments: [
-    'Hanoi Heritage City Tour: Hoa Lo Prison, Temple of Literature, Tran Quoc Pagoda & Egg Coffee',
+    'Hanoi Heritage City Tour: Hoa Lo Prison, Temple of Literature, Tran Quoc Pagoda & Vietnamese Coffee',
     'Aurora Halong Cruises Luxury Day Cruise with Indian Set Lunch & Sunset Party',
     'Exploring Sung Sot (Surprise) Cave, Luon Cave Bamboo Boat / Kayaking & Titop Island',
     'Ba Na Hills Scenic Cable Car Ride & Iconic Giant Hands Golden Bridge',
@@ -9559,7 +9558,7 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
     'Coconut Forest Bamboo Basket Boat Ride & Lantern-Lit Hoi An Ancient Town Walk'
   ],
   highlights: [
-    'Hanoi Heritage City Tour: Hoa Lo Prison, Temple of Literature, Tran Quoc Pagoda & Egg Coffee',
+    'Hanoi Heritage City Tour: Hoa Lo Prison, Temple of Literature, Tran Quoc Pagoda & Vietnamese Coffee',
     'Aurora Halong Cruises Luxury Day Cruise with Indian Set Lunch & Sunset Party',
     'Exploring Sung Sot (Surprise) Cave, Luon Cave Bamboo Boat / Kayaking & Titop Island',
     'Ba Na Hills Scenic Cable Car Ride & Iconic Giant Hands Golden Bridge',
@@ -9592,10 +9591,10 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
     {
       day: 2,
       date: 'Sat, 19 Dec',
-      title: 'Day 2 | Hanoi Half-Day City Tour (SIC) & Vietnamese Egg Coffee',
+      title: 'Day 2 | Hanoi Half-Day City Tour (SIC) & Vietnamese Coffee',
       route: 'Hanoi Hotel → Hoa Lo Prison → Temple of Literature → Ho Chi Minh Mausoleum → Tran Quoc Pagoda',
       durationNote: '12:15 PM – 05:30 PM (SIC Tour)',
-      intro: 'Discover Hanoi\'s rich history and culture on an afternoon SIC city tour covering Hoa Lo Prison, Temple of Literature, Ho Chi Minh Mausoleum (outside), Tran Quoc Pagoda, and an authentic Vietnamese egg coffee.',
+      intro: 'Discover Hanoi\'s rich history and culture on an afternoon SIC city tour covering Hoa Lo Prison, Temple of Literature, Ho Chi Minh Mausoleum (outside), Tran Quoc Pagoda, and an authentic Vietnamese Coffee.',
       timeline: [
         'Morning breakfast at your hotel.',
         '12:15 PM: SIC pick-up from hotel lobby.',
@@ -9603,7 +9602,7 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
         '01:30 PM: Visit the Temple of Literature — Vietnam\'s first national university.',
         '02:30 PM: Visit and take photos outside Ho Chi Minh Mausoleum.',
         '03:30 PM: Visit Tran Quoc Pagoda by West Lake.',
-        '04:30 PM: Enjoy authentic Vietnamese Egg Coffee.',
+        '04:30 PM: Enjoy authentic Vietnamese Coffee.',
         '05:30 PM: Drop-off back at your hotel. Overnight stay in Hanoi [2N].'
       ],
       stayLocation: 'Hanoi (Moon View Hotel / Similar)',
@@ -9693,8 +9692,7 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
         'In the evening, return to Da Nang and enjoy the rest of the night at leisure. Overnight stay in Da Nang [3N].'
       ],
       stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
-      image: '/images/vietnam/hoi-an-lanterns.jpg',
-      meals: 'Breakfast & Local Dinner'
+      image:       meals: 'Breakfast & Local Dinner'
     },
     {
       day: 7,
@@ -9735,7 +9733,7 @@ export const vietnamAmritaManualItinerary: ManualItinerary = {
     '3-Star Hotel Accommodation: 3N Moon View Hotel (Superior) in Hanoi + 4N Sepon Blue Hotel (Deluxe) in Da Nang',
     'Airport transfers by 7-Seater Private Car',
     'Daily breakfast at the hotel (except Day 1)',
-    'SIC Hanoi Half-Day City Tour with Vietnamese Egg Coffee',
+    'SIC Hanoi Half-Day City Tour with Vietnamese Coffee',
     'SIC Ha Long Bay Day Cruise (Aurora Halong Cruises) with Indian Set Menu Lunch',
     'SIC Ba Na Hills Standard Tour with Cable Car & Golden Bridge (no lunch)',
     'SIC Linh Ung Pagoda, Coconut Forest Basket Boat & Hoi An Ancient Town Tour with Local Dinner',
