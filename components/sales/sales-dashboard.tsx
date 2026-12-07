@@ -156,29 +156,49 @@ function formatINR(amount: number | null | undefined): string {
 export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashboardProps) {
   const [loading, setLoading] = useState<boolean>(true);
   const [refreshing, setRefreshing] = useState<boolean>(false);
-  const [loadingMore, setLoadingMore] = useState<boolean>(false);
-  const [error, setError] = useState<string | null>(null);
-  const [zohoConnected, setZohoConnected] = useState<boolean>(true);
-  const [zohoError, setZohoError] = useState<string | null>(null);
-  const [syncedAt, setSyncedAt] = useState<string | null>(null);
-  const [currentPage, setCurrentPage] = useState<number>(1);
-  const [hasMoreLeads, setHasMoreLeads] = useState<boolean>(false);
+  const [visibleLimit, setVisibleLimit] = useState<number>(50);
+  const [zohoTotalCount, setZohoTotalCount] = useState<number | null>(null);
 
   const [leads, setLeads] = useState<SalesLeadRow[]>([]);
-  const [owners, setOwners] = useState<SalesOwnerStat[]>([]);
   const [recentItineraries, setRecentItineraries] = useState<RecentItinerarySummary[]>([]);
-  const [metrics, setMetrics] = useState({
-    totalLeads: 0,
-    needsQuoteCount: 0,
-    stale24hCount: 0,
-    overdue48hCount: 0,
-    quotesSentCount: 0,
-    handedOverCount: 0,
-    hotLeadsCount: 0,
-    urgentDepartureCount: 0,
-    totalPipelineValue: 0,
-    totalAdvanceCollected: 0,
-  });
+
+  const owners = useMemo<SalesOwnerStat[]>(() => {
+    const ownerMap = new Map<string, SalesOwnerStat>();
+    for (const l of leads) {
+      if (!ownerMap.has(l.ownerName)) {
+        ownerMap.set(l.ownerName, {
+          ownerName: l.ownerName,
+          total: 0,
+          needsQuote: 0,
+          stale24h: 0,
+          quoted: 0,
+          handedOver: 0,
+        });
+      }
+      const stat = ownerMap.get(l.ownerName)!;
+      stat.total++;
+      if (l.needsQuote) stat.needsQuote++;
+      if (l.isStale24h) stat.stale24h++;
+      if (l.itineraries.length > 0 && !l.isHandedOver) stat.quoted++;
+      if (l.isHandedOver) stat.handedOver++;
+    }
+    return Array.from(ownerMap.values()).sort((a, b) => b.total - a.total);
+  }, [leads]);
+
+  const metrics = useMemo(() => ({
+    totalLeads: leads.length,
+    needsQuoteCount: leads.filter(l => l.needsQuote).length,
+    stale24hCount: leads.filter(l => l.isStale24h).length,
+    overdue48hCount: leads.filter(l => l.isOverdue48h).length,
+    quotesSentCount: leads.filter(l => l.itineraries.length > 0 && !l.isHandedOver).length,
+    handedOverCount: leads.filter(l => l.isHandedOver).length,
+    hotLeadsCount: leads.filter(l => l.isHotLead).length,
+    urgentDepartureCount: leads.filter(l => l.isUrgentDeparture).length,
+    totalPipelineValue: leads
+      .filter(l => !l.isClosedOrBooked)
+      .reduce((sum, l) => sum + (l.quotedAmount || 0), 0),
+    totalAdvanceCollected: leads.reduce((sum, l) => sum + (l.advancePaid || 0), 0),
+  }), [leads]);
 
   // Filters
   const [activeSubTab, setActiveSubTab] = useState<'pipeline' | 'proposals'>('pipeline');
@@ -213,16 +233,20 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
     );
   };
 
+  const [error, setError] = useState<string | null>(null);
+  const [zohoConnected, setZohoConnected] = useState<boolean>(true);
+  const [zohoError, setZohoError] = useState<string | null>(null);
+  const [syncedAt, setSyncedAt] = useState<string | null>(null);
+
   const fetchDashboardData = useCallback(
-    async (isManualRefresh = false, pageToFetch = 1, append = false) => {
-      if (append) setLoadingMore(true);
-      else if (isManualRefresh) setRefreshing(true);
+    async (isManualRefresh = false) => {
+      if (isManualRefresh) setRefreshing(true);
       else setLoading(true);
       setError(null);
 
       try {
         const token = getSalesToken();
-        const res = await fetch(`/api/sales/dashboard?page=${pageToFetch}&perPage=80`, {
+        const res = await fetch('/api/sales/dashboard', {
           headers: {
             'x-sales-token': token,
           },
@@ -241,38 +265,25 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
 
         setZohoConnected(Boolean(data.zohoConnected));
         setZohoError(data.zohoError || null);
-        setCurrentPage(pageToFetch);
-        setHasMoreLeads(Boolean(data.hasMoreLeads));
-
-        if (append) {
-          setLeads(prev => {
-            const seen = new Set(prev.map(l => l.zohoLeadId));
-            const next = [...prev];
-            for (const item of data.leads || []) {
-              if (!seen.has(item.zohoLeadId)) next.push(item);
-            }
-            return next;
-          });
-        } else {
-          setLeads(data.leads || []);
-          setOwners(data.owners || []);
-          setRecentItineraries(data.recentItineraries || []);
-          if (data.metrics) setMetrics(data.metrics);
+        if (typeof data.zohoTotalCount === 'number') {
+          setZohoTotalCount(data.zohoTotalCount);
         }
+
+        setLeads(data.leads || []);
+        setRecentItineraries(data.recentItineraries || []);
         setSyncedAt(data.syncedAt || new Date().toISOString());
       } catch (err: any) {
         setError(err?.message || 'Unable to load dashboard.');
       } finally {
         setLoading(false);
         setRefreshing(false);
-        setLoadingMore(false);
       }
     },
     [onSessionExpired]
   );
 
   useEffect(() => {
-    fetchDashboardData(false, 1, false);
+    fetchDashboardData(false);
   }, [fetchDashboardData]);
 
   const handleUpdateZohoStatus = async (lead: SalesLeadRow, newStatus: string) => {
@@ -335,7 +346,7 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
       showToast('success', `Follow-up note logged to Zoho CRM for ${noteModalLead.fullName}.`);
       setNoteModalLead(null);
       setNoteContent('');
-      fetchDashboardData(true, 1, false);
+      fetchDashboardData(true);
     } catch (err: any) {
       showToast('error', err?.message || 'Could not save Zoho note.');
     } finally {
@@ -561,7 +572,7 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
 
             <button
               type="button"
-              onClick={() => fetchDashboardData(true, 1, false)}
+              onClick={() => fetchDashboardData(true)}
               disabled={refreshing}
               className="h-11 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-bold text-xs flex items-center gap-2 transition-all cursor-pointer disabled:opacity-50"
             >
@@ -591,7 +602,7 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
           </div>
           <button
             type="button"
-            onClick={() => fetchDashboardData(true, 1, false)}
+            onClick={() => fetchDashboardData(true)}
             className="px-3 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 font-bold cursor-pointer shrink-0"
           >
             Retry
@@ -617,8 +628,12 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
             <span>Zoho Leads</span>
             <Users className="w-4 h-4 text-sky-400" />
           </div>
-          <div className="text-2xl font-black text-white">{metrics.totalLeads}</div>
-          <div className="text-[11px] text-slate-400 mt-1">Synced CRM queue</div>
+          <div className="text-2xl font-black text-white">
+            {(zohoTotalCount ?? metrics.totalLeads).toLocaleString('en-IN')}
+          </div>
+          <div className="text-[11px] text-slate-400 mt-1">
+            Total in Zoho CRM
+          </div>
         </button>
 
         <button
@@ -834,6 +849,18 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
             {activeSubTab === 'pipeline' && (
               <>
                 <select
+                  value={visibleLimit}
+                  onChange={e => setVisibleLimit(Number(e.target.value))}
+                  className="h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-slate-200 focus:outline-none focus:border-orange-500"
+                  title="Rows per view"
+                >
+                  <option value={50}>Show 50</option>
+                  <option value={100}>Show 100</option>
+                  <option value={200}>Show 200</option>
+                  <option value={filteredLeads.length || 9999}>Show All ({filteredLeads.length})</option>
+                </select>
+
+                <select
                   value={dateRangeFilter}
                   onChange={e => setDateRangeFilter(e.target.value as any)}
                   className="h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-slate-200 focus:outline-none focus:border-orange-500"
@@ -906,7 +933,7 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-800/80 text-xs">
-                    {filteredLeads.map(lead => {
+                    {filteredLeads.slice(0, visibleLimit).map(lead => {
                       const cleanPhone = lead.phone.replace(/[^\d]/g, '');
                       const waPhone = cleanPhone.length === 10 ? `91${cleanPhone}` : cleanPhone;
                       const primaryItinerary = lead.itineraries[0];
@@ -1124,22 +1151,24 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
                 </table>
               </div>
 
-              {hasMoreLeads && (
-                <div className="p-4 border-t border-slate-800 flex justify-center bg-slate-950/50">
+              {filteredLeads.length > visibleLimit && (
+                <div className="p-4 border-t border-slate-800 flex flex-wrap items-center justify-center gap-3 bg-slate-950/50">
+                  <span className="text-xs text-slate-400">
+                    Showing {Math.min(visibleLimit, filteredLeads.length)} of {filteredLeads.length} matching leads
+                  </span>
                   <button
                     type="button"
-                    disabled={loadingMore}
-                    onClick={() => fetchDashboardData(false, currentPage + 1, true)}
-                    className="h-10 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-orange-300 flex items-center gap-2 cursor-pointer disabled:opacity-50"
+                    onClick={() => setVisibleLimit(prev => prev + 50)}
+                    className="h-9 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-orange-300 cursor-pointer"
                   >
-                    {loadingMore ? (
-                      <>
-                        <RefreshCw className="w-3.5 h-3.5 animate-spin" />
-                        <span>Loading older Zoho leads...</span>
-                      </>
-                    ) : (
-                      <span>Load More Zoho Leads (Page {currentPage + 1})</span>
-                    )}
+                    Show +50 More
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setVisibleLimit(filteredLeads.length)}
+                    className="h-9 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-300 cursor-pointer"
+                  >
+                    Show All ({filteredLeads.length})
                   </button>
                 </div>
               )}

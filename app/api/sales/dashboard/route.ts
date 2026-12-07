@@ -63,10 +63,6 @@ export async function GET(req: NextRequest) {
       );
     }
 
-    const { searchParams } = new URL(req.url);
-    const page = Math.max(1, parseInt(searchParams.get('page') || '1', 10) || 1);
-    const perPage = Math.min(100, Math.max(20, parseInt(searchParams.get('perPage') || '80', 10) || 80));
-
     const db = await getDb();
 
     const zohoPromise = (async () => {
@@ -99,39 +95,84 @@ export async function GET(req: NextRequest) {
           'Created_Time',
         ].join(',');
 
-        const url = getZohoApiUrl(
-          `/crm/v3/Leads?sort_by=Modified_Time&sort_order=desc&page=${page}&per_page=${perPage}&fields=${encodeURIComponent(fields)}`
-        );
+        const fetchZohoPage = async (p: number) => {
+          const url = getZohoApiUrl(
+            `/crm/v3/Leads?sort_by=Modified_Time&sort_order=desc&page=${p}&per_page=200&fields=${encodeURIComponent(fields)}`
+          );
+          const res = await fetch(url, {
+            headers: { Authorization: `Zoho-oauthtoken ${accessToken}` },
+            cache: 'no-store',
+          });
+          if (!res.ok) {
+            const errText = await res.text().catch(() => '');
+            return { ok: false, data: [] as ZohoLeadRaw[], more: false, error: `Zoho ${res.status}: ${errText.slice(0, 200)}` };
+          }
+          const json = await res.json();
+          return {
+            ok: true,
+            data: (json.data || []) as ZohoLeadRaw[],
+            more: Boolean(json.info?.more_records),
+            error: null as string | null,
+          };
+        };
 
-        const res = await fetch(url, {
-          headers: {
-            Authorization: `Zoho-oauthtoken ${accessToken}`,
-          },
-          cache: 'no-store',
-        });
+        // Fetch page 1 + total count in parallel
+        const countUrl = getZohoApiUrl('/crm/v3/Leads/actions/count');
+        const [firstPage, countRes] = await Promise.all([
+          fetchZohoPage(1),
+          fetch(countUrl, {
+            headers: { Authorization: `Zoho-oauthtoken ${accessToken}` },
+            cache: 'no-store',
+          }).catch(() => null),
+        ]);
 
-        if (!res.ok) {
-          const errText = await res.text().catch(() => '');
+        let zohoTotalCount: number | null = null;
+        if (countRes && countRes.ok) {
+          const countJson = await countRes.json().catch(() => null);
+          if (typeof countJson?.count === 'number') {
+            zohoTotalCount = countJson.count;
+          }
+        }
+
+        if (!firstPage.ok) {
           return {
             ok: false,
             leads: [] as ZohoLeadRaw[],
-            hasMore: false,
-            error: `Zoho ${res.status}: ${errText.slice(0, 200)}`,
+            zohoTotalCount,
+            error: firstPage.error,
           };
         }
 
-        const json = await res.json();
+        const allLeads: ZohoLeadRaw[] = [...firstPage.data];
+        // If more_records, fetch remaining pages (up to page 10 = 2000 leads) in batches of 4 in parallel
+        if (firstPage.more) {
+          const totalPagesNeeded = zohoTotalCount
+            ? Math.min(10, Math.ceil(zohoTotalCount / 200))
+            : 5;
+          const remainingPages: number[] = [];
+          for (let p = 2; p <= totalPagesNeeded; p++) remainingPages.push(p);
+
+          if (remainingPages.length > 0) {
+            const batchResults = await Promise.all(remainingPages.map(p => fetchZohoPage(p)));
+            for (const r of batchResults) {
+              if (r.ok && r.data.length > 0) {
+                allLeads.push(...r.data);
+              }
+            }
+          }
+        }
+
         return {
           ok: true,
-          leads: (json.data || []) as ZohoLeadRaw[],
-          hasMore: Boolean(json.info?.more_records),
+          leads: allLeads,
+          zohoTotalCount: zohoTotalCount ?? allLeads.length,
           error: null as string | null,
         };
       } catch (err: any) {
         return {
           ok: false,
           leads: [] as ZohoLeadRaw[],
-          hasMore: false,
+          zohoTotalCount: null as number | null,
           error: err?.message || 'Zoho fetch error',
         };
       }
@@ -167,7 +208,7 @@ export async function GET(req: NextRequest) {
         }
       )
       .sort({ updatedAt: -1, createdAt: -1, _id: -1 })
-      .limit(250)
+      .limit(2000)
       .toArray();
 
     const opsPromise = db
@@ -399,8 +440,7 @@ export async function GET(req: NextRequest) {
       success: true,
       zohoConnected: zohoResult.ok,
       zohoError: zohoResult.error,
-      page,
-      hasMoreLeads: zohoResult.hasMore,
+      zohoTotalCount: zohoResult.zohoTotalCount,
       leads: enrichedLeads,
       owners: Array.from(ownerMap.values()).sort((a, b) => b.total - a.total),
       metrics,
