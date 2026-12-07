@@ -15,6 +15,7 @@ export const fetchCache = 'force-no-store';
 
 interface PageProps {
   params: Promise<{ id: string }>;
+  searchParams?: Promise<{ preview?: string }>;
 }
 
 async function getItinerary(id: string): Promise<ItineraryDocument | null> {
@@ -145,8 +146,25 @@ async function enrichWithOperationsBooking(manual: any, id: string): Promise<any
   return manual;
 }
 
-export default async function ItineraryPage({ params }: PageProps) {
+export default async function ItineraryPage({ params, searchParams }: PageProps) {
   const { id } = await params;
+  const resolvedSearch = searchParams ? await searchParams : {};
+  const isSalesPreview = resolvedSearch?.preview === '1';
+
+  if (!isSalesPreview) {
+    // Non-blocking client view counter for Sales Dashboard Hot Lead tracking
+    getDb()
+      .then((db) =>
+        db.collection('itineraries').updateOne(
+          { $or: [{ id }, { slug: id }] },
+          {
+            $inc: { viewCount: 1 },
+            $set: { lastViewedAt: new Date().toISOString() },
+          }
+        )
+      )
+      .catch(() => {});
+  }
 
   // 1. Check manual itineraries first (with live DB payment state)
   const manual = getManualItinerary(id);
