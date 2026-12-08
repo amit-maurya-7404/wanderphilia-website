@@ -29,17 +29,17 @@ export const jaipurGetAroundBlog: Blog = {
 
   <div class="rounded-2xl bg-amber-50/80 border border-amber-200/90 p-5 my-6 text-amber-950">
     <p class="font-medium text-amber-900 leading-relaxed">
-      <strong>The short answer:</strong> From Delhi, compare a daytime train with a car. From Mumbai, Ahmedabad, Bengaluru and Hyderabad, a suitable nonstop flight usually makes the most sense for a short trip. From Agra, a car is the easiest. Once you&rsquo;re in Jaipur, walk within the sightseeing clusters, ride the Metro where its route helps, and book road transport for Amer and the hill forts. You don&rsquo;t need a car for your whole stay.
+      <strong>The short answer:</strong> From Delhi, compare a daytime train with a car. From Mumbai, Ahmedabad, Bengaluru and Hyderabad, a suitable nonstop flight usually makes the most sense for a short trip. From Agra, a car is the easiest. Once you’re in Jaipur, walk within the sightseeing clusters, ride the Metro where its route helps, and book road transport for Amer and the hill forts. You don’t need a car for your whole stay.
     </p>
   </div>
 
-  <p>A good Jaipur trip starts before you land. Pick an arrival time you can use, a hotel in the right area, and transport that matches your plans, and you&rsquo;ll spend the day exploring instead of arranging the next ride. Our <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">guide to reaching Jaipur</a> covers airports, stations, buses and road approaches in detail. This guide helps you choose between them, then gets you around the city.</p>
+  <p>A good Jaipur trip starts before you land. Pick an arrival time you can use, a hotel in the right area, and transport that matches your plans, and you’ll spend the day exploring instead of arranging the next ride. Our <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">guide to reaching Jaipur</a> covers airports, stations, buses and road approaches in detail. This guide helps you choose between them, then gets you around the city.</p>
 
   <hr class="my-10 border-slate-200" />
   <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">Part 1: The easiest way to reach Jaipur</h2>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Which option suits your starting city</h3>
-  <p>This is our planning table, last reviewed on November 2026. It&rsquo;s a recommendation, not a confirmation of seats, fares or a departure, so search your own dates.</p>
+  <p>This is our planning table, last reviewed on November 2026. It’s a recommendation, not a confirmation of seats, fares or a departure, so search your own dates.</p>
 
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
     <table class="w-full text-left border-collapse text-sm">
@@ -55,15 +55,15 @@ export const jaipurGetAroundBlog: Blog = {
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Mumbai</td><td class="py-3 px-4">A nonstop flight</td><td class="py-3 px-4">An overnight train if budget matters more than time</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Ahmedabad</td><td class="py-3 px-4">A nonstop flight for a short trip</td><td class="py-3 px-4">An overnight train when its arrival time and fare work better</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Agra</td><td class="py-3 px-4">A car with a driver</td><td class="py-3 px-4">A train if the service suits your itinerary</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Bengaluru</td><td class="py-3 px-4">A nonstop flight</td><td class="py-3 px-4">A connecting flight if the nonstop schedule doesn&rsquo;t suit</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Bengaluru</td><td class="py-3 px-4">A nonstop flight</td><td class="py-3 px-4">A connecting flight if the nonstop schedule doesn’t suit</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Hyderabad</td><td class="py-3 px-4">A nonstop flight</td><td class="py-3 px-4">A connection if it saves real time or money</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Ajmer and Pushkar</td><td class="py-3 px-4">A road transfer</td><td class="py-3 px-4">A train from Ajmer if you&rsquo;re already near the station</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Ajmer and Pushkar</td><td class="py-3 px-4">A road transfer</td><td class="py-3 px-4">A train from Ajmer if you’re already near the station</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Jodhpur or Udaipur</td><td class="py-3 px-4">A direct train against a car</td><td class="py-3 px-4">A car if you want worthwhile stops on the way</td></tr>
       </tbody>
     </table>
   </div>
 
-  <p>Jaipur&rsquo;s airport flight listings currently include Delhi, Mumbai, Ahmedabad, Bengaluru and Hyderabad. A route that runs now doesn&rsquo;t prove it runs at the same frequency all year. For other distant cities, start with a nonstop search, and if none suits, compare the whole connecting journey with an overnight train instead of comparing flight times alone.</p>
+  <p>Jaipur’s airport flight listings currently include Delhi, Mumbai, Ahmedabad, Bengaluru and Hyderabad. A route that runs now doesn’t prove it runs at the same frequency all year. For other distant cities, start with a nonstop search, and if none suits, compare the whole connecting journey with an overnight train instead of comparing flight times alone.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Compare the whole journey, not just the ticket</h3>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
@@ -77,10 +77,10 @@ export const jaipurGetAroundBlog: Blog = {
         </tr>
       </thead>
       <tbody class="divide-y divide-slate-200 bg-white">
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Flight</td><td class="py-3 px-4">Airport transfer, reporting time, flight, baggage and the Jaipur transfer</td><td class="py-3 px-4">Every traveller needs a ticket, but airport taxis can be shared</td><td class="py-3 px-4">Depends on the fare. &ldquo;Flexible&rdquo; can still mean a fare difference or deadline</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Flight</td><td class="py-3 px-4">Airport transfer, reporting time, flight, baggage and the Jaipur transfer</td><td class="py-3 px-4">Every traveller needs a ticket, but airport taxis can be shared</td><td class="py-3 px-4">Depends on the fare. “Flexible” can still mean a fare difference or deadline</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Daytime train</td><td class="py-3 px-4">Station access, arrival buffer, the journey and the hotel transfer</td><td class="py-3 px-4">Often cheapest for solo travellers and couples, but fares multiply across a group</td><td class="py-3 px-4">Rules depend on class, quota and timing</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Overnight train</td><td class="py-3 px-4">Both transfers, the night and any wait for check-in</td><td class="py-3 px-4">Can save a hotel night. A confirmed berth is essential</td><td class="py-3 px-4">As above. Confirmed Tatkal tickets generally aren&rsquo;t refunded</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Intercity bus</td><td class="py-3 px-4">Boarding point, reporting time, the road journey and the final transfer</td><td class="py-3 px-4">Often worth comparing for one or two budget travellers</td><td class="py-3 px-4">Check the operator&rsquo;s terms before paying</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Overnight train</td><td class="py-3 px-4">Both transfers, the night and any wait for check-in</td><td class="py-3 px-4">Can save a hotel night. A confirmed berth is essential</td><td class="py-3 px-4">As above. Confirmed Tatkal tickets generally aren’t refunded</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Intercity bus</td><td class="py-3 px-4">Boarding point, reporting time, the road journey and the final transfer</td><td class="py-3 px-4">Often worth comparing for one or two budget travellers</td><td class="py-3 px-4">Check the operator’s terms before paying</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Car with driver</td><td class="py-3 px-4">Pickup to hotel door, including breaks, traffic and access</td><td class="py-3 px-4">One quote covers the whole group</td><td class="py-3 px-4">Check cancellation and rescheduling terms in the quote</td></tr>
       </tbody>
     </table>
@@ -111,14 +111,14 @@ export const jaipurGetAroundBlog: Blog = {
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">When driving from Delhi makes sense</h3>
   <ul class="list-disc pl-6 space-y-2">
-    <li>You&rsquo;re travelling as a family or small group</li>
+    <li>You’re travelling as a family or small group</li>
     <li>You have a pushchair, mobility equipment or several bags</li>
     <li>Your pickup point is inconvenient for the available train</li>
     <li>You want breaks without managing luggage between services</li>
     <li>Your hotel is in Amer, Kukas or another place with a long arrival transfer</li>
-    <li>You&rsquo;ll keep the car for an onward Rajasthan journey</li>
+    <li>You’ll keep the car for an onward Rajasthan journey</li>
   </ul>
-  <p>Compare NH48 with the Delhi to Mumbai Expressway route via the Bandikui to Jaipur link, using your exact start and end points. An expressway time still excludes getting through Delhi and the final approach to your hotel. Ask whether the quote includes tolls, parking, driver allowance, waiting and any return charge. Hiring a car to reach Jaipur doesn&rsquo;t mean you need it for every sightseeing hour, since on an old-city day it may sit parked while you walk.</p>
+  <p>Compare NH48 with the Delhi to Mumbai Expressway route via the Bandikui to Jaipur link, using your exact start and end points. An expressway time still excludes getting through Delhi and the final approach to your hotel. Ask whether the quote includes tolls, parking, driver allowance, waiting and any return charge. Hiring a car to reach Jaipur doesn’t mean you need it for every sightseeing hour, since on an old-city day it may sit parked while you walk.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">When a daytime train is more convenient</h3>
   <p>A train is worth a close look when you have a suitable departure, a confirmed seat and a hotel reasonably close to the arrival station. It works well if you want to avoid hours in a car, travel on a reserved seat, arrive during normal hotel hours and keep costs below a flight.</p>
@@ -145,8 +145,8 @@ export const jaipurGetAroundBlog: Blog = {
         </tr>
       </thead>
       <tbody class="divide-y divide-slate-200 bg-white">
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Families with children</td><td class="py-3 px-4">A sensible arrival hour, few transfers and room for luggage. From Delhi or Agra, compare a private car with a daytime train. From farther away, a nonstop flight</td><td class="py-3 px-4">For a car: seat belts, luggage capacity and any child-seat request. For a train: the booking status of every passenger, because a group booking doesn&rsquo;t guarantee seats together</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Older travellers and visitors with limited mobility</td><td class="py-3 px-4">Whichever involves the least walking and the fewest hand-offs. A long road journey can tire, and stations and airports involve long walks</td><td class="py-3 px-4">Walking distance, assistance, platform or gate access, vehicle step height, space for a folded wheelchair or walking aid, and whether the hotel car can reach the entrance. A bigger SUV isn&rsquo;t automatically easier to enter</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Families with children</td><td class="py-3 px-4">A sensible arrival hour, few transfers and room for luggage. From Delhi or Agra, compare a private car with a daytime train. From farther away, a nonstop flight</td><td class="py-3 px-4">For a car: seat belts, luggage capacity and any child-seat request. For a train: the booking status of every passenger, because a group booking doesn’t guarantee seats together</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Older travellers and visitors with limited mobility</td><td class="py-3 px-4">Whichever involves the least walking and the fewest hand-offs. A long road journey can tire, and stations and airports involve long walks</td><td class="py-3 px-4">Walking distance, assistance, platform or gate access, vehicle step height, space for a folded wheelchair or walking aid, and whether the hotel car can reach the entrance. A bigger SUV isn’t automatically easier to enter</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Solo and budget travellers</td><td class="py-3 px-4">A reserved train or a reputable bus, with the final transfer included in the comparison</td><td class="py-3 px-4">A slightly higher fare can be worth it for a central drop-off in daylight over a distant roadside arrival at an awkward hour</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">A short weekend</td><td class="py-3 px-4">The option that protects your two useful sightseeing days. From Delhi, compare train and car around your actual departure. From farther away, a nonstop flight</td><td class="py-3 px-4">Choose a hotel that suits your sightseeing, since saving an hour on arrival means little if the hotel adds long transfers every day</td></tr>
       </tbody>
@@ -168,7 +168,7 @@ export const jaipurGetAroundBlog: Blog = {
     <li>Compare a flight connection on longer routes</li>
     <li>Consider another Rajasthan entry point, and rebuild the route around the full transfer cost</li>
   </ol>
-  <p>A waitlist prediction isn&rsquo;t a confirmed seat, so keep a backup until your accommodation is confirmed and check cancellation costs before holding several options. For flights, avoid separately booked connections with tight transfer times. For trains, make sure any alternative station is actually on the service you book.</p>
+  <p>A waitlist prediction isn’t a confirmed seat, so keep a backup until your accommodation is confirmed and check cancellation costs before holding several options. For flights, avoid separately booked connections with tight transfer times. For trains, make sure any alternative station is actually on the service you book.</p>
 
   <hr class="my-10 border-slate-200" />
   <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">Part 2: Getting around Jaipur</h2>
@@ -186,13 +186,13 @@ export const jaipurGetAroundBlog: Blog = {
     </figcaption>
   </figure>
 
-  <p>Jaipur&rsquo;s sights are spread out, so treat them as clusters.</p>
+  <p>Jaipur’s sights are spread out, so treat them as clusters.</p>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
     <table class="w-full text-left border-collapse text-sm">
       <thead>
         <tr class="bg-slate-900 text-white">
           <th class="py-3 px-4 font-semibold">Cluster</th>
-          <th class="py-3 px-4 font-semibold">What&rsquo;s in it</th>
+          <th class="py-3 px-4 font-semibold">What’s in it</th>
           <th class="py-3 px-4 font-semibold">Best way to move</th>
         </tr>
       </thead>
@@ -204,7 +204,7 @@ export const jaipurGetAroundBlog: Blog = {
       </tbody>
     </table>
   </div>
-  <p>The old-city monuments form a natural walking cluster, and Rajasthan Tourism&rsquo;s heritage-walk material names Hawa Mahal, City Palace and Jantar Mantar within the historic centre. You can see Jaipur without owning or hiring a car. What you need is a road plan for the places public transport doesn&rsquo;t connect.</p>
+  <p>The old-city monuments form a natural walking cluster, and Rajasthan Tourism’s heritage-walk material names Hawa Mahal, City Palace and Jantar Mantar within the historic centre. You can see Jaipur without owning or hiring a car. What you need is a road plan for the places public transport doesn’t connect.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Local transport at a glance</h3>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
@@ -219,7 +219,7 @@ export const jaipurGetAroundBlog: Blog = {
       </thead>
       <tbody class="divide-y divide-slate-200 bg-white">
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Walking</td><td class="py-3 px-4">Monuments and lanes in the old city</td><td class="py-3 px-4">Free</td><td class="py-3 px-4">Heat, uneven surfaces, crossings, fatigue</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Metro</td><td class="py-3 px-4">The Pink Line corridor, including Railway Station and the old city</td><td class="py-3 px-4">Published fares of &#8377;10 to &#8377;30</td><td class="py-3 px-4">Doesn&rsquo;t reach the airport, Amer or the hill forts</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Metro</td><td class="py-3 px-4">The Pink Line corridor, including Railway Station and the old city</td><td class="py-3 px-4">Published fares of ₹10 to ₹30</td><td class="py-3 px-4">Doesn’t reach the airport, Amer or the hill forts</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">City bus</td><td class="py-3 px-4">Budget trips where a route serves both ends</td><td class="py-3 px-4">Per passenger</td><td class="py-3 px-4">Route knowledge, waiting, the walk from the stop</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Street auto-rickshaw</td><td class="py-3 px-4">Short point-to-point rides</td><td class="py-3 px-4">Agree the fare first</td><td class="py-3 px-4">Open sides, limited luggage room</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">E-rickshaw</td><td class="py-3 px-4">Short local links</td><td class="py-3 px-4">Check shared or private</td><td class="py-3 px-4">Limited range and space</td></tr>
@@ -236,13 +236,13 @@ export const jaipurGetAroundBlog: Blog = {
     <li>Start with a small cluster and add lanes as energy allows</li>
     <li>Separate walking time from sightseeing time, because a short walk between monuments can still mean hours on your feet inside them</li>
     <li>Expect interrupted pavements and uneven surfaces</li>
-    <li>Use a vehicle for the return. You don&rsquo;t have to retrace the whole route</li>
+    <li>Use a vehicle for the return. You don’t have to retrace the whole route</li>
     <li>In hot weather, shorten exposed walks and plan a midday break</li>
   </ul>
-  <p>For a guided heritage walk, ask about distance, steps, seating breaks, food stops and whether shopping is part of the programme. For pushchairs and wheelchairs, check the exact route, because &ldquo;walkable&rdquo; doesn&rsquo;t mean a continuous step-free path. Our <a href="/blog/jaipur-city-vibe-guide" class="text-amber-700 underline hover:text-amber-900 font-medium">Jaipur city guide</a> suggests a loop of about 4 km from Panch Batti through Tripolia Bazaar, City Palace, Hawa Mahal and Johari Bazaar, which takes 1.5 to 2.5 hours.</p>
+  <p>For a guided heritage walk, ask about distance, steps, seating breaks, food stops and whether shopping is part of the programme. For pushchairs and wheelchairs, check the exact route, because “walkable” doesn’t mean a continuous step-free path. Our <a href="/blog/jaipur-city-vibe-guide" class="text-amber-700 underline hover:text-amber-900 font-medium">Jaipur city guide</a> suggests a loop of about 4 km from Panch Batti through Tripolia Bazaar, City Palace, Hawa Mahal and Johari Bazaar, which takes 1.5 to 2.5 hours.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Using Jaipur Metro</h3>
-  <p><strong>Where it&rsquo;s useful.</strong> The Pink Line runs about 12 km from Mansarovar to Badi Chaupar with 11 stations. The first eight are elevated and the last three, Chandpole, Chhoti Chaupar and Badi Chaupar, are underground.</p>
+  <p><strong>Where it’s useful.</strong> The Pink Line runs about 12 km from Mansarovar to Badi Chaupar with 11 stations. The first eight are elevated and the last three, Chandpole, Chhoti Chaupar and Badi Chaupar, are underground.</p>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
     <table class="w-full text-left border-collapse text-sm">
       <thead>
@@ -260,10 +260,10 @@ export const jaipurGetAroundBlog: Blog = {
       </tbody>
     </table>
   </div>
-  <p>Check which exit you need and how far the walk is from there. The line has no direct service to the airport, Amer, Jaigarh or Nahargarh. Proposed extensions on future network maps aren&rsquo;t journeys you can take.</p>
-  <p><strong>Fares and cards.</strong> Published fares are &#8377;10, &#8377;15, &#8377;25 or &#8377;30, depending on the number of stations. Railway Station to Badi Chaupar and Sindhi Camp to Badi Chaupar are &#8377;15 each, and Mansarovar to Badi Chaupar is &#8377;30. Tickets come as QR tickets at the counter or machine, through the Metro app, or as a stored-value card.</p>
-  <p>Tourist cards are priced at &#8377;150 for one day and &#8377;250 for three consecutive business days, each including a &#8377;50 refundable deposit. They&rsquo;re for one person at a time, and they don&rsquo;t cover buses, autos or attraction entry. For one return trip, ordinary tickets can cost less, so a card pays off only if you expect several rides.</p>
-  <p><strong>Timings.</strong> The Metro runs every day, with trains typically every 10 to 15 minutes. The latest published timetable lists first departures from the terminals around 5:20 am and last departures around 10:21 pm, and the end-to-end ride takes roughly 30 minutes. Other sites list slightly different times, so check the Metro app or the station board for your station and direction, and don&rsquo;t plan around a late-night ride.</p>
+  <p>Check which exit you need and how far the walk is from there. The line has no direct service to the airport, Amer, Jaigarh or Nahargarh. Proposed extensions on future network maps aren’t journeys you can take.</p>
+  <p><strong>Fares and cards.</strong> Published fares are ₹10, ₹15, ₹25 or ₹30, depending on the number of stations. Railway Station to Badi Chaupar and Sindhi Camp to Badi Chaupar are ₹15 each, and Mansarovar to Badi Chaupar is ₹30. Tickets come as QR tickets at the counter or machine, through the Metro app, or as a stored-value card.</p>
+  <p>Tourist cards are priced at ₹150 for one day and ₹250 for three consecutive business days, each including a ₹50 refundable deposit. They’re for one person at a time, and they don’t cover buses, autos or attraction entry. For one return trip, ordinary tickets can cost less, so a card pays off only if you expect several rides.</p>
+  <p><strong>Timings.</strong> The Metro runs every day, with trains typically every 10 to 15 minutes. The latest published timetable lists first departures from the terminals around 5:20 am and last departures around 10:21 pm, and the end-to-end ride takes roughly 30 minutes. Other sites list slightly different times, so check the Metro app or the station board for your station and direction, and don’t plan around a late-night ride.</p>
   <p><strong>Luggage and access.</strong> For bulky luggage or mobility help, contact Metro staff before relying on the journey, and confirm the entrance and lift access at both stations. An accessible station can still be followed by a hard street-level walk.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Autos and e-rickshaws</h3>
@@ -290,10 +290,10 @@ export const jaipurGetAroundBlog: Blog = {
     <li>Keep the trip within the booking, and understand any revised charge before you accept it</li>
     <li>At the airport, follow the pickup directions shown for your terminal, because a generic map pin may not match the designated pickup area</li>
   </ul>
-  <p>An available outward ride doesn&rsquo;t guarantee a return ride. For hilltops, countryside venues and late finishes, arrange the return separately.</p>
+  <p>An available outward ride doesn’t guarantee a return ride. For hilltops, countryside venues and late finishes, arrange the return separately.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Hiring a car with a driver</h3>
-  <p>A car makes sense when you&rsquo;re combining scattered stops, travelling with children, carrying mobility equipment or planning a day trip. It also lets you leave early, rest at the hotel and head out again, as long as the booking covers that schedule.</p>
+  <p>A car makes sense when you’re combining scattered stops, travelling with children, carrying mobility equipment or planning a day trip. It also lets you leave early, rest at the hotel and head out again, as long as the booking covers that schedule.</p>
   <p>Before you pay, confirm:</p>
   <ul class="list-disc pl-6 space-y-2">
     <li>The vehicle model, passenger capacity and luggage room</li>
@@ -304,14 +304,14 @@ export const jaipurGetAroundBlog: Blog = {
     <li>The final return point</li>
     <li>Cancellation and rescheduling terms</li>
   </ul>
-  <p>&ldquo;Full-day sightseeing&rdquo; needs a defined duration, so write down the agreed stops and finish time rather than assuming the driver is available until dinner. Decide whether you want shopping stops, and say so up front. If you ask for a child seat, confirm it in writing. Our <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">transport guide</a> covers car-hire quotes in more detail.</p>
+  <p>“Full-day sightseeing” needs a defined duration, so write down the agreed stops and finish time rather than assuming the driver is available until dinner. Decide whether you want shopping stops, and say so up front. If you ask for a child seat, confirm it in writing. Our <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">transport guide</a> covers car-hire quotes in more detail.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">City buses</h3>
-  <p>Jaipur&rsquo;s city bus operator is JCTSL (Jaipur City Transport Services Limited). Buses work when a route connects your two points and you have time to manage stops and waiting. Before boarding, ask whether the service goes to your stop, whether it&rsquo;s heading in the right direction, how far the attraction is from the stop, what the fare is and how you&rsquo;ll get back.</p>
-  <p>Don&rsquo;t assume every bus is air-conditioned, accessible in the same way or suited to large bags. For a short holiday with timed activities, repeated bus changes can cost more time than they save in fares. Check the official JCTSL information or ask locally for current routes.</p>
+  <p>Jaipur’s city bus operator is JCTSL (Jaipur City Transport Services Limited). Buses work when a route connects your two points and you have time to manage stops and waiting. Before boarding, ask whether the service goes to your stop, whether it’s heading in the right direction, how far the attraction is from the stop, what the fare is and how you’ll get back.</p>
+  <p>Don’t assume every bus is air-conditioned, accessible in the same way or suited to large bags. For a short holiday with timed activities, repeated bus changes can cost more time than they save in fares. Check the official JCTSL information or ask locally for current routes.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Self-drive, scooters and bicycles</h3>
-  <p>Self-driving suits travellers already comfortable with local traffic, though it adds parking and navigation to the day. A scooter can work for an experienced rider travelling light. Before hiring, check the licence you need, insurance, the vehicle&rsquo;s condition, helmets, the deposit and breakdown support, and don&rsquo;t make a holiday your first time riding in a busy city.</p>
+  <p>Self-driving suits travellers already comfortable with local traffic, though it adds parking and navigation to the day. A scooter can work for an experienced rider travelling light. Before hiring, check the licence you need, insurance, the vehicle’s condition, helmets, the deposit and breakdown support, and don’t make a holiday your first time riding in a busy city.</p>
   <p>Cycling works better as a planned route or a guided activity than as a way to link every sight. For most first-time visitors, walking plus selected hired rides is the simpler start.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Choose transport by hotel location</h3>
@@ -329,7 +329,7 @@ export const jaipurGetAroundBlog: Blog = {
         <tr><td class="py-3 px-4 font-semibold text-slate-900">C-Scheme or Civil Lines</td><td class="py-3 px-4">Use point-to-point rides for most outings, and check the walk to a Metro station</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Malviya Nagar, Jawahar Circle or the airport side</td><td class="py-3 px-4">Group central and northern sightseeing into planned outings</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Amer Road</td><td class="py-3 px-4">Check where the property sits along the road before estimating transfers</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Kukas or an outlying resort</td><td class="py-3 px-4">Arrange transport around the day&rsquo;s plan and confirm evening returns</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Kukas or an outlying resort</td><td class="py-3 px-4">Arrange transport around the day’s plan and confirm evening returns</td></tr>
       </tbody>
     </table>
   </div>
@@ -345,11 +345,11 @@ export const jaipurGetAroundBlog: Blog = {
         </tr>
       </thead>
       <tbody class="divide-y divide-slate-200 bg-white">
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">An old-city day</td><td class="py-3 px-4">Use the Metro or a road transfer to arrive, walk between nearby sights, then book the ride back. If you&rsquo;re carrying shopping bags, shorten the walk and arrange a car or auto</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Amer, Jaigarh and Nahargarh</td><td class="py-3 px-4">Arrange road transport and agree the return. They&rsquo;re close on a map but not a comfortable walking circuit, so allow separately for parking, the approach, steps and time inside, and choose the forts you care about. For Nahargarh sunset, confirm the pickup time, meeting point and waiting charge</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Bagru, workshops and day trips</td><td class="py-3 px-4">Get the organiser&rsquo;s exact location and arrival instructions. Ask whether pickup is included, because a two-hour workshop can need a much longer vehicle booking</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">An old-city day</td><td class="py-3 px-4">Use the Metro or a road transfer to arrive, walk between nearby sights, then book the ride back. If you’re carrying shopping bags, shorten the walk and arrange a car or auto</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Amer, Jaigarh and Nahargarh</td><td class="py-3 px-4">Arrange road transport and agree the return. They’re close on a map but not a comfortable walking circuit, so allow separately for parking, the approach, steps and time inside, and choose the forts you care about. For Nahargarh sunset, confirm the pickup time, meeting point and waiting charge</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Bagru, workshops and day trips</td><td class="py-3 px-4">Get the organiser’s exact location and arrival instructions. Ask whether pickup is included, because a two-hour workshop can need a much longer vehicle booking</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">A leopard safari</td><td class="py-3 px-4">Use the reserve, gate and reporting point on your permit. Confirm whether the operator collects you from the hotel. Safari vehicle and hotel transfer are separate unless stated</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Evening meals and performances</td><td class="py-3 px-4">Check the finish time and return transport before booking an outlying venue. If you&rsquo;re staying in Kukas, compare the return trip with a venue nearer the hotel</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Evening meals and performances</td><td class="py-3 px-4">Check the finish time and return transport before booking an outlying venue. If you’re staying in Kukas, compare the return trip with a venue nearer the hotel</td></tr>
       </tbody>
     </table>
   </div>
@@ -402,7 +402,7 @@ export const jaipurGetAroundBlog: Blog = {
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Practical tips and common problems</h3>
   <ul class="list-disc pl-6 space-y-2">
-    <li>Save your hotel&rsquo;s address and map pin offline</li>
+    <li>Save your hotel’s address and map pin offline</li>
     <li>Carry a charged phone, small-denomination cash and your booking receipt or trip record</li>
     <li>Verify the driver and vehicle before boarding</li>
     <li>Confirm the fare or booking terms before the ride starts</li>
@@ -413,7 +413,7 @@ export const jaipurGetAroundBlog: Blog = {
   </ul>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Returning to the airport, station or bus stand</h3>
-  <p>Work backwards from your departure requirement. Jaipur Airport&rsquo;s guide advises arriving at least 2 hours before a domestic flight and 4 hours before an international one, so add the road journey and a delay allowance to find your hotel pickup time. For a train, we suggest reaching the station 45 to 60 minutes before departure, and longer if you need help or have lots of luggage. That&rsquo;s our planning suggestion, not a railway check-in rule. For a bus, confirm the departure point, which may not be Sindhi Camp. Check the terminal or station again before you leave, and keep final-day sightseeing close to the hotel.</p>
+  <p>Work backwards from your departure requirement. Jaipur Airport’s guide advises arriving at least 2 hours before a domestic flight and 4 hours before an international one, so add the road journey and a delay allowance to find your hotel pickup time. For a train, we suggest reaching the station 45 to 60 minutes before departure, and longer if you need help or have lots of luggage. That’s our planning suggestion, not a railway check-in rule. For a bus, confirm the departure point, which may not be Sindhi Camp. Check the terminal or station again before you leave, and keep final-day sightseeing close to the hotel.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Our recommended transport approach</h3>
   <p>Choose a hotel that suits your main interests, walk within sightseeing clusters, ride the Metro where it helps and arrange road transport for the days when it adds comfort, especially for Amer and the hill forts. Book your arrival and departure first, then fit the rest around them.</p>
@@ -445,7 +445,7 @@ export const jaipurGetAroundBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        No. The operating line doesn&rsquo;t include the airport, so plan a road transfer.
+        No. The operating line doesn’t include the airport, so plan a road transfer.
       </div>
     </details>
 
@@ -507,7 +507,7 @@ export const jaipurGetAroundBlog: Blog = {
 
     <details class="group rounded-2xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xs transition-all duration-200 hover:border-orange-300 open:border-orange-400 open:bg-orange-50/20">
       <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base sm:text-lg select-none list-none [&::-webkit-details-marker]:hidden">
-        <span class="pr-3 leading-snug">What&rsquo;s the cheapest way around Jaipur?</span>
+        <span class="pr-3 leading-snug">What’s the cheapest way around Jaipur?</span>
         <span class="shrink-0 p-1.5 rounded-full bg-slate-100 group-open:bg-orange-100 text-slate-600 group-open:text-[#ff5d09] transition-transform duration-200">
           <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
@@ -521,7 +521,7 @@ export const jaipurGetAroundBlog: Blog = {
 
     <details class="group rounded-2xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xs transition-all duration-200 hover:border-orange-300 open:border-orange-400 open:bg-orange-50/20">
       <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base sm:text-lg select-none list-none [&::-webkit-details-marker]:hidden">
-        <span class="pr-3 leading-snug">What&rsquo;s the easiest approach for a first visit?</span>
+        <span class="pr-3 leading-snug">What’s the easiest approach for a first visit?</span>
         <span class="shrink-0 p-1.5 rounded-full bg-slate-100 group-open:bg-orange-100 text-slate-600 group-open:text-[#ff5d09] transition-transform duration-200">
           <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>

@@ -27,23 +27,23 @@ export const jaipurNightsStayBlog: Blog = {
     </figcaption>
   </figure>
 
-  <p>In 1727, Sawai Jai Singh II looked at a stretch of level ground below the Aravalli hills and decided Jaipur would be planned like a chessboard: nine sectors, wide avenues crossing at right angles, and the bazaars set along the main roads. No organic sprawl. No &ldquo;we&rsquo;ll sort the traffic out later.&rdquo;</p>
+  <p>In 1727, Sawai Jai Singh II looked at a stretch of level ground below the Aravalli hills and decided Jaipur would be planned like a chessboard: nine sectors, wide avenues crossing at right angles, and the bazaars set along the main roads. No organic sprawl. No “we’ll sort the traffic out later.”</p>
   <p>Nearly 300 years on, the walled city still runs on that plan. Your hotel booking, on the other hand, was probably made at 11 pm across five open tabs.</p>
-  <p>That&rsquo;s the gap this guide closes. Jaipur was designed with a plan, and your stay should be too, because the wrong number of nights or the wrong neighbourhood costs you hours, not just rupees. This one is long on purpose. By the end you should be able to decide, book and pack without opening a sixth tab.</p>
+  <p>That’s the gap this guide closes. Jaipur was designed with a plan, and your stay should be too, because the wrong number of nights or the wrong neighbourhood costs you hours, not just rupees. This one is long on purpose. By the end you should be able to decide, book and pack without opening a sixth tab.</p>
 
   <div class="rounded-2xl bg-amber-50/80 border border-amber-200/90 p-5 my-6 text-amber-950">
     <p class="font-medium text-amber-900 leading-relaxed">
-      <strong>The short answer:</strong> Book <strong>three nights</strong> for a first visit, ideally with at least two full days free for sightseeing. Choose <strong>four nights</strong> if you want a slower pace, serious shopping, a workshop, a leopard safari or a day trip. For location, pick a central base (Bani Park, MI Road, C-Scheme or the walled city) when you&rsquo;re here to sightsee, and go to Kukas or the outer resorts only when the hotel itself is the holiday.
+      <strong>The short answer:</strong> Book <strong>three nights</strong> for a first visit, ideally with at least two full days free for sightseeing. Choose <strong>four nights</strong> if you want a slower pace, serious shopping, a workshop, a leopard safari or a day trip. For location, pick a central base (Bani Park, MI Road, C-Scheme or the walled city) when you’re here to sightsee, and go to Kukas or the outer resorts only when the hotel itself is the holiday.
     </p>
   </div>
 
   <hr class="my-10 border-slate-200" />
-  <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">Jaipur&rsquo;s geography in 60 seconds</h2>
+  <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">Jaipur’s geography in 60 seconds</h2>
   <p>Your hotel decision makes sense only once you know where things are. Jaipur has three zones that matter to a visitor:</p>
   <ul class="list-disc pl-6 space-y-2">
     <li><strong>The old city and royal precinct:</strong> The walled city with City Palace, Hawa Mahal, Jantar Mantar and the main bazaars. This is the centre of gravity for most itineraries</li>
     <li><strong>Amer and the northern hills:</strong> Amer Fort is about 11 km north of central Jaipur, a 30 to 45 minute drive depending on traffic. Jal Mahal, Jaigarh and Nahargarh sit on this side too</li>
-    <li><strong>Modern Jaipur to the south and west:</strong> C-Scheme, Civil Lines, Malviya Nagar and the airport side. This is where the caf&eacute;s, malls and many newer hotels are, and the airport is 10 to 15 km from the centre</li>
+    <li><strong>Modern Jaipur to the south and west:</strong> C-Scheme, Civil Lines, Malviya Nagar and the airport side. This is where the cafés, malls and many newer hotels are, and the airport is 10 to 15 km from the centre</li>
   </ul>
   <p>Transport links the three zones: Jaipur Metro (Mansarovar to Badi Chaupar), autos, app cabs and cars with drivers. A hotel in one zone makes the other two a journey. That single fact drives everything below.</p>
 
@@ -52,14 +52,14 @@ export const jaipurNightsStayBlog: Blog = {
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">First, count sightseeing days, not hotel nights</h3>
   <p>A hotel night is not a sightseeing day. Nights are what you pay for. Days are what you get to use, and the two are not the same number.</p>
-  <p>Here&rsquo;s a rule of thumb: when you arrive in the evening and leave in the morning, <strong>full sightseeing days = nights minus one</strong>. Two nights gives you one full day. Three nights gives you two. Arriving early and leaving late adds partial days on top.</p>
+  <p>Here’s a rule of thumb: when you arrive in the evening and leave in the morning, <strong>full sightseeing days = nights minus one</strong>. Two nights gives you one full day. Three nights gives you two. Arriving early and leaving late adds partial days on top.</p>
   <p>Before choosing a length, write down three things:</p>
   <ul class="list-disc pl-6 space-y-2">
-    <li><strong>Arrival:</strong> When you&rsquo;ll realistically reach the hotel, after baggage claim and the transfer</li>
+    <li><strong>Arrival:</strong> When you’ll realistically reach the hotel, after baggage claim and the transfer</li>
     <li><strong>Departure:</strong> When you must leave the hotel, including the journey and any reporting time</li>
-    <li><strong>Energy:</strong> Whether you&rsquo;ll truly want to sightsee after travelling, which is a different question from whether you could</li>
+    <li><strong>Energy:</strong> Whether you’ll truly want to sightsee after travelling, which is a different question from whether you could</li>
   </ul>
-  <p>Then build the itinerary around the time that&rsquo;s left.</p>
+  <p>Then build the itinerary around the time that’s left.</p>
 
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
     <table class="w-full text-left border-collapse text-sm">
@@ -80,7 +80,7 @@ export const jaipurNightsStayBlog: Blog = {
   </div>
 
   <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5 my-6">
-    <p class="text-slate-800"><strong>Insider tip:</strong> Early arrival does not guarantee an early room. The room is usually still occupied by last night&rsquo;s guest, who has just discovered the breakfast buffet. Ask about luggage storage, somewhere to freshen up and paid early check-in. If you need the room the moment you step off an overnight train, book the previous night too and tell the hotel your real arrival time.</p>
+    <p class="text-slate-800"><strong>Insider tip:</strong> Early arrival does not guarantee an early room. The room is usually still occupied by last night’s guest, who has just discovered the breakfast buffet. Ask about luggage storage, somewhere to freshen up and paid early check-in. If you need the room the moment you step off an overnight train, book the previous night too and tell the hotel your real arrival time.</p>
   </div>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Our recommendation: three nights for a balanced first visit</h3>
@@ -90,13 +90,13 @@ export const jaipurNightsStayBlog: Blog = {
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">What each stay length realistically gives you</h3>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">One night: a stopover, not a visit</h4>
-  <p>Pick a single focus and don&rsquo;t apologise for it:</p>
+  <p>Pick a single focus and don’t apologise for it:</p>
   <ul class="list-disc pl-6 space-y-2">
     <li><strong>Old-city introduction:</strong> City Palace, Jantar Mantar, the Hawa Mahal frontage and a manageable market walk</li>
     <li><strong>Amer-focused visit:</strong> Amer Fort, lunch and one more nearby stop if energy allows</li>
     <li><strong>Hotel-led break:</strong> One major sight, a good dinner and time to enjoy your room</li>
   </ul>
-  <p>These are alternatives, not one day&rsquo;s checklist. If you land late and leave early, you&rsquo;ve booked an overnight stay, not a sightseeing visit. Prioritise easy transfers, dependable reception and sleep.</p>
+  <p>These are alternatives, not one day’s checklist. If you land late and leave early, you’ve booked an overnight stay, not a sightseeing visit. Prioritise easy transfers, dependable reception and sleep.</p>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Two nights: a selective highlights trip</h4>
   <p>Two nights cover the main highlights when you have useful time on arrival or departure. A selective programme might include one old-city block, a separate Amer outing and a little shopping.</p>
@@ -145,15 +145,15 @@ export const jaipurNightsStayBlog: Blog = {
       </tbody>
     </table>
   </div>
-  <p>The logic: each day stays inside one zone, so you&rsquo;re not crossing the city twice. A day spent zig-zagging between the old city and Amer is a day spent in a vehicle.</p>
+  <p>The logic: each day stays inside one zone, so you’re not crossing the city twice. A day spent zig-zagging between the old city and Amer is a day spent in a vehicle.</p>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Four or more nights: more flexibility, not more attractions</h4>
-  <p>The extra time earns its keep on afternoon breaks, children&rsquo;s routines, a workshop, shopping and fittings, a leopard safari, photography, a day trip or simply enjoying your hotel. It&rsquo;s also the right place to add Albert Hall Museum, the Royal Gaitor cenotaphs or Galta (the Monkey Temple). Five nights or more suit celebrations, remote work or deliberately slow travel. A longer stay doesn&rsquo;t need a fuller checklist. Sometimes the best use of a fourth night is one unplanned afternoon.</p>
+  <p>The extra time earns its keep on afternoon breaks, children’s routines, a workshop, shopping and fittings, a leopard safari, photography, a day trip or simply enjoying your hotel. It’s also the right place to add Albert Hall Museum, the Royal Gaitor cenotaphs or Galta (the Monkey Temple). Five nights or more suit celebrations, remote work or deliberately slow travel. A longer stay doesn’t need a fuller checklist. Sometimes the best use of a fourth night is one unplanned afternoon.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">When you need extra time</h3>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Shopping and tailoring</h4>
-  <p>A short souvenir run fits around sightseeing. Textiles, jewellery, furnishings and commissioned clothing deserve a dedicated block. Our planning allowance is a substantial half-day for focused shopping, and more if you&rsquo;re comparing specialist shops or arranging fittings.</p>
+  <p>A short souvenir run fits around sightseeing. Textiles, jewellery, furnishings and commissioned clothing deserve a dedicated block. Our planning allowance is a substantial half-day for focused shopping, and more if you’re comparing specialist shops or arranging fittings.</p>
   <p>For tailoring:</p>
   <ul class="list-disc pl-6 space-y-2">
     <li>Visit early in your stay, not on the last day</li>
@@ -178,7 +178,7 @@ export const jaipurNightsStayBlog: Blog = {
   <p>Jaipur is a UNESCO Creative City for crafts and folk art, so workshops are worth your time. Allow for the session plus the journey to its actual venue, because a central studio and one outside the city fill very different parts of your day. Block printing, for example, is centred on Bagru and Sanganer, which are outside the old city.</p>
   <p>Confirm before you book:</p>
   <ul class="list-disc pl-6 space-y-2">
-    <li>Whether it&rsquo;s hands-on or mainly a demonstration</li>
+    <li>Whether it’s hands-on or mainly a demonstration</li>
     <li>The session length and age suitability</li>
     <li>Which materials are included</li>
     <li>Whether the finished piece can leave with you</li>
@@ -188,7 +188,7 @@ export const jaipurNightsStayBlog: Blog = {
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Safaris</h4>
   <p>Give a Jaipur leopard safari its own morning or afternoon block, including transfers and reporting time. Confirm the reserve, entry point and booked shift, and never schedule it right before a flight or train. Sightings are never guaranteed, which is rather the point of wildlife.</p>
-  <p>Ranthambore is about 180 km from Jaipur, roughly 3.5 hours by road. It is a different wildlife destination and needs its own stay. Don&rsquo;t treat it as a bolt-on to a short city break.</p>
+  <p>Ranthambore is about 180 km from Jaipur, roughly 3.5 hours by road. It is a different wildlife destination and needs its own stay. Don’t treat it as a bolt-on to a short city break.</p>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Photography</h4>
   <p>Add time when light and atmosphere matter more than completing a route. You may want to start early, wait for the light, linger at one location, return when conditions improve, or separate exterior photography from an interior visit.</p>
@@ -204,7 +204,7 @@ export const jaipurNightsStayBlog: Blog = {
   <p>Count event days separately. A free morning between functions is rarely a real sightseeing window. During festivals, allow for crowds, processions, road restrictions and slower transfers.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Minimum stay by traveller and season</h3>
-  <p>These are Wanderphilia&rsquo;s suggested planning allowances.</p>
+  <p>These are Wanderphilia’s suggested planning allowances.</p>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
     <table class="w-full text-left border-collapse text-sm">
       <thead>
@@ -228,7 +228,7 @@ export const jaipurNightsStayBlog: Blog = {
       </tbody>
     </table>
   </div>
-  <p>Jaipur&rsquo;s heat is not a rumour. January afternoons average about 22.5&deg;C, and May afternoons about 41&deg;C. An extra night does not remove uncomfortable weather, but it gives you freedom to move forts to the morning and naps to the afternoon. For the month-by-month picture, see our guide to <a href="/blog/best-time-to-visit-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">the best time to visit Jaipur</a>.</p>
+  <p>Jaipur’s heat is not a rumour. January afternoons average about 22.5°C, and May afternoons about 41°C. An extra night does not remove uncomfortable weather, but it gives you freedom to move forts to the morning and naps to the afternoon. For the month-by-month picture, see our guide to <a href="/blog/best-time-to-visit-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">the best time to visit Jaipur</a>.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Why your hotel location changes how much you can see</h3>
   <p>A well-placed hotel makes this rhythm possible: morning sightseeing, afternoon rest, evening meal or shopping. From a hotel well outside the centre, going back between outings can eat so much time that you stay out all day, even when a break would be welcome.</p>
@@ -252,15 +252,15 @@ export const jaipurNightsStayBlog: Blog = {
     <li>You want real shopping or workshop time</li>
     <li>Your hotel needs long transfers</li>
   </ul>
-  <p>Cut repetition first. You don&rsquo;t need several forts, multiple museums and a distant excursion to enjoy Jaipur. Good candidates for a return visit are a second hill fort, a substantial day trip, a full Ranthambore stay and the craft villages of Bagru and Sanganer. Leaving something unseen isn&rsquo;t failure. It&rsquo;s a good reason to come back.</p>
+  <p>Cut repetition first. You don’t need several forts, multiple museums and a distant excursion to enjoy Jaipur. Good candidates for a return visit are a second hill fort, a substantial day trip, a full Ranthambore stay and the craft villages of Bagru and Sanganer. Leaving something unseen isn’t failure. It’s a good reason to come back.</p>
 
   <div class="rounded-2xl bg-amber-50 border border-amber-200 p-5 my-6">
-    <p class="text-amber-950"><strong>Not sure how many nights your dates really give you?</strong> Send our trip planners your arrival and departure timings, group size and pace, and we&rsquo;ll work out your usable days with you. Call <strong>+91 9217664099</strong>.</p>
+    <p class="text-amber-950"><strong>Not sure how many nights your dates really give you?</strong> Send our trip planners your arrival and departure timings, group size and pace, and we’ll work out your usable days with you. Call <strong>+91 9217664099</strong>.</p>
   </div>
 
   <hr class="my-10 border-slate-200" />
   <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">Part 2: Where to stay in Jaipur</h2>
-  <p>Jaipur has plenty of good hotels. The trick is that &ldquo;good hotel&rdquo; and &ldquo;good hotel for your trip&rdquo; are different things. A palace-style resort 25 km out is lovely, and a poor choice if you have two days to see the old city.</p>
+  <p>Jaipur has plenty of good hotels. The trick is that “good hotel” and “good hotel for your trip” are different things. A palace-style resort 25 km out is lovely, and a poor choice if you have two days to see the old city.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Start here: which area suits you?</h3>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
@@ -274,7 +274,7 @@ export const jaipurNightsStayBlog: Blog = {
       <tbody class="divide-y divide-slate-200 bg-white">
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Balanced sightseeing base</td><td class="py-3 px-4">Bani Park</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Central convenience</td><td class="py-3 px-4">MI Road and adjoining streets</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Restaurants, caf&eacute;s and modern city life</td><td class="py-3 px-4">C-Scheme</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Restaurants, cafés and modern city life</td><td class="py-3 px-4">C-Scheme</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Heritage atmosphere</td><td class="py-3 px-4">Walled city and nearby heritage neighbourhoods</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Residential surroundings and hotel comfort</td><td class="py-3 px-4">Civil Lines, after checking the street</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Train or bus convenience</td><td class="py-3 px-4">Station area or Sindhi Camp</td></tr>
@@ -318,20 +318,20 @@ export const jaipurNightsStayBlog: Blog = {
     </table>
   </div>
 
-  <p>A Kukas hotel can cost you up to five hours of your day in transit if you go out, return and go out again. On a three-night trip with two full days, that is most of a sightseeing day. It&rsquo;s fine if the resort is the plan. It&rsquo;s a problem if it isn&rsquo;t.</p>
+  <p>A Kukas hotel can cost you up to five hours of your day in transit if you go out, return and go out again. On a three-night trip with two full days, that is most of a sightseeing day. It’s fine if the resort is the plan. It’s a problem if it isn’t.</p>
   <p>For arrival timings and transfers, see our guide to <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">reaching Jaipur</a>.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Area by area</h3>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Walled city and nearby heritage neighbourhoods</h4>
-  <p>Stay here and the old city is your front garden. The soundtrack is horns, bargaining and a film song from at least one shop on every block. It is not a quiet option, and it&rsquo;s not trying to be.</p>
+  <p>Stay here and the old city is your front garden. The soundtrack is horns, bargaining and a film song from at least one shop on every block. It is not a quiet option, and it’s not trying to be.</p>
   <ul class="list-disc pl-6 space-y-2">
     <li><strong>Atmosphere:</strong> Dense, historic and noisy, with market streets, residential lanes, guesthouses and heritage stays</li>
     <li><strong>Best for:</strong> Heritage atmosphere, traditional markets and old-city exploration. Stay 2 to 4 nights</li>
     <li><strong>Typical stays:</strong> Guesthouses and heritage accommodation</li>
     <li><strong>Food and evenings:</strong> Varies between market streets and quieter residential pockets</li>
     <li><strong>Getting around:</strong> Close to the main sights, but not every hotel is an easy walk to every attraction. Expect uneven surfaces, crowded pavements and traffic</li>
-    <li><strong>Access and luggage:</strong> Some entrances can&rsquo;t take larger vehicles. Lifts, steps and luggage handling need property-specific checks</li>
+    <li><strong>Access and luggage:</strong> Some entrances can’t take larger vehicles. Lifts, steps and luggage handling need property-specific checks</li>
     <li><strong>Late arrivals:</strong> Easier when the hotel explains the final approach beforehand. Ask where your vehicle can stop and whether staff will help with bags</li>
   </ul>
 
@@ -342,7 +342,7 @@ export const jaipurNightsStayBlog: Blog = {
     <li><strong>Best for:</strong> A balanced first visit, especially with an independent hotel away from the crush. Stay 2 to 5 nights</li>
     <li><strong>Typical stays:</strong> Budget guesthouses through to heritage-style hotels and suites</li>
     <li><strong>Food and evenings:</strong> Restaurants and hotel dining are available, but choice varies by address</li>
-    <li><strong>Getting around:</strong> You&rsquo;ll need transport for most major sights. It&rsquo;s convenient for the railway-station and Sindhi Camp side</li>
+    <li><strong>Getting around:</strong> You’ll need transport for most major sights. It’s convenient for the railway-station and Sindhi Camp side</li>
     <li><strong>Noise and access:</strong> Road-facing rooms and nearby event spaces affect noise. Parking and lift access vary considerably</li>
     <li><strong>Late arrivals:</strong> Good for late trains. Confirm reception hours and the exact entrance in advance</li>
   </ul>
@@ -354,7 +354,7 @@ export const jaipurNightsStayBlog: Blog = {
     <li><strong>Best for:</strong> Short stays, budget travellers and awkward train or bus timings. Stay 1 to 2 nights, or longer if the property meets your wider needs</li>
     <li><strong>Typical stays:</strong> Budget hotels, guesthouses and larger properties</li>
     <li><strong>Food and evenings:</strong> Food and transport are easy to find, with quality varying</li>
-    <li><strong>Getting around:</strong> Walking with luggage can be awkward on busy approaches. &ldquo;Near the station&rdquo; does not establish a comfortable walking route, and a quieter side street may suit you better than the main frontage</li>
+    <li><strong>Getting around:</strong> Walking with luggage can be awkward on busy approaches. “Near the station” does not establish a comfortable walking route, and a quieter side street may suit you better than the main frontage</li>
     <li><strong>Late arrivals:</strong> A strong point. Just confirm which station or bus drop-off your service actually uses, because Jaipur has more than one. Jaipur Junction is the main one, and Gandhinagar Jaipur and Durgapura also handle passenger trains</li>
   </ul>
 
@@ -362,15 +362,15 @@ export const jaipurNightsStayBlog: Blog = {
   <ul class="list-disc pl-6 space-y-2">
     <li><strong>Atmosphere:</strong> Commercial and central, with established shopping and a range of restaurants</li>
     <li><strong>Best for:</strong> Combining old-city sightseeing with other parts of Jaipur. Stay 2 to 4 nights</li>
-    <li><strong>Noise and access:</strong> Main-road rooms can experience heavy traffic noise, while hotels on adjoining streets feel different. Nearby shops don&rsquo;t mean easy pedestrian access, so check road crossings, pavement conditions and the hotel entrance</li>
-    <li><strong>Vehicle access:</strong> Confirm parking if you&rsquo;re travelling with a car</li>
+    <li><strong>Noise and access:</strong> Main-road rooms can experience heavy traffic noise, while hotels on adjoining streets feel different. Nearby shops don’t mean easy pedestrian access, so check road crossings, pavement conditions and the hotel entrance</li>
+    <li><strong>Vehicle access:</strong> Confirm parking if you’re travelling with a car</li>
   </ul>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">C-Scheme</h4>
-  <p>If you want a neighbourhood to enjoy as well as monuments to tick off, this is it. It&rsquo;s upscale, spread out and good at lunch.</p>
+  <p>If you want a neighbourhood to enjoy as well as monuments to tick off, this is it. It’s upscale, spread out and good at lunch.</p>
   <ul class="list-disc pl-6 space-y-2">
-    <li><strong>Atmosphere:</strong> A mix of residential and commercial streets, with contemporary dining, caf&eacute;s and design shops</li>
-    <li><strong>Best for:</strong> Caf&eacute;, restaurant and contemporary-shopping fans. Stay 3 nights or more</li>
+    <li><strong>Atmosphere:</strong> A mix of residential and commercial streets, with contemporary dining, cafés and design shops</li>
+    <li><strong>Best for:</strong> Café, restaurant and contemporary-shopping fans. Stay 3 nights or more</li>
     <li><strong>Food and evenings:</strong> Restaurant choice is a strength, depending on the exact location</li>
     <li><strong>Getting around:</strong> Walkable in selected pockets, but major heritage sights need transport</li>
     <li><strong>Noise:</strong> Rooftop venues, banquets and nearby nightlife can affect rooms. Ask for one away from event spaces if quiet evenings matter</li>
@@ -382,7 +382,7 @@ export const jaipurNightsStayBlog: Blog = {
     <li><strong>Best for:</strong> Travellers using a car rather than walking between sights. Stay 3 to 5 nights</li>
     <li><strong>Food and evenings:</strong> Immediate restaurant choice may be more limited than in a busy dining district, so hotel dining matters more</li>
     <li><strong>Noise and access:</strong> Quietness depends on road, railway and event exposure. Check the route from parking to reception to bedroom</li>
-    <li><strong>Our advice:</strong> Confirm the actual room position rather than relying on the neighbourhood&rsquo;s reputation</li>
+    <li><strong>Our advice:</strong> Confirm the actual room position rather than relying on the neighbourhood’s reputation</li>
   </ul>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Raja Park</h4>
@@ -395,7 +395,7 @@ export const jaipurNightsStayBlog: Blog = {
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Malviya Nagar and Jawahar Circle</h4>
   <ul class="list-disc pl-6 space-y-2">
-    <li><strong>Atmosphere:</strong> Modern suburban, with caf&eacute;s and shopping. Patrika Gate and Jawahar Kala Kendra are nearby</li>
+    <li><strong>Atmosphere:</strong> Modern suburban, with cafés and shopping. Patrika Gate and Jawahar Kala Kendra are nearby</li>
     <li><strong>Best for:</strong> Airport convenience alongside restaurants and modern accommodation. Stay 1 night for flight convenience, or longer if your activities are nearby</li>
     <li><strong>Getting around:</strong> Old-city and Amer outings need longer transfers than from central bases. Broad roads do not guarantee comfortable pedestrian routes</li>
     <li><strong>Late arrivals and early departures:</strong> A good fit. Compare the actual road journey to your terminal and confirm late-night food, early breakfast and transfer availability</li>
@@ -411,7 +411,7 @@ export const jaipurNightsStayBlog: Blog = {
   </ul>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Amer Road</h4>
-  <p>&ldquo;Amer Road&rdquo; is a long road with a very wide range of addresses. One near the old-city edge feels very different from one farther towards Amer.</p>
+  <p>“Amer Road” is a long road with a very wide range of addresses. One near the old-city edge feels very different from one farther towards Amer.</p>
   <ul class="list-disc pl-6 space-y-2">
     <li><strong>Atmosphere:</strong> A scenic road towards Amer, passing Jal Mahal</li>
     <li><strong>Best for:</strong> Visitors giving substantial time to Amer and northern Jaipur. Stay 2 to 4 nights</li>
@@ -429,7 +429,7 @@ export const jaipurNightsStayBlog: Blog = {
     <li><strong>Watch for:</strong> Ask whether private events affect pools, gardens or restaurants</li>
     <li><strong>Late arrivals:</strong> Confirm access arrangements before you land</li>
   </ul>
-  <p>A historic palace and a modern hotel designed in palace style are different experiences. Both can be lovely. Just check which one you&rsquo;re actually booking.</p>
+  <p>A historic palace and a modern hotel designed in palace style are different experiences. Both can be lovely. Just check which one you’re actually booking.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Which type of accommodation should you choose?</h3>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
@@ -437,24 +437,24 @@ export const jaipurNightsStayBlog: Blog = {
       <thead>
         <tr class="bg-slate-900 text-white">
           <th class="py-3 px-4 font-semibold">Type</th>
-          <th class="py-3 px-4 font-semibold">Consider it when&hellip;</th>
+          <th class="py-3 px-4 font-semibold">Consider it when…</th>
           <th class="py-3 px-4 font-semibold">Check carefully</th>
         </tr>
       </thead>
       <tbody class="divide-y divide-slate-200 bg-white">
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Heritage haveli</td><td class="py-3 px-4">Architecture and atmosphere are part of the experience</td><td class="py-3 px-4">Room variation, stairs, bathrooms, heating and access</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Modern hotel</td><td class="py-3 px-4">You want practical facilities and predictable layouts</td><td class="py-3 px-4">Sound insulation, real accessibility and room capacity</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Resort</td><td class="py-3 px-4">You&rsquo;ll use the pool, grounds, spa or activities</td><td class="py-3 px-4">Transfers, meal costs and private events</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Resort</td><td class="py-3 px-4">You’ll use the pool, grounds, spa or activities</td><td class="py-3 px-4">Transfers, meal costs and private events</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Hostel</td><td class="py-3 px-4">Budget and social contact matter</td><td class="py-3 px-4">Dorm size, lockers, bathrooms, quiet hours and overnight check-in</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Homestay</td><td class="py-3 px-4">You prefer a smaller, personal setting</td><td class="py-3 px-4">Shared spaces, host presence, meals and arrival arrangements</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Serviced accommodation</td><td class="py-3 px-4">You need living space or cooking facilities</td><td class="py-3 px-4">Actual kitchen equipment, housekeeping and laundry</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Two things worth saying plainly. First, in a haveli, <strong>no two rooms are alike</strong>, which is the charm and the risk. Ask for photos of the category you&rsquo;re booking, not the best room in the building. Second, a kettle and a fridge do not make a kitchen. Ask what you can actually cook.</p>
+  <p>Two things worth saying plainly. First, in a haveli, <strong>no two rooms are alike</strong>, which is the charm and the risk. Ask for photos of the category you’re booking, not the best room in the building. Second, a kettle and a fridge do not make a kitchen. Ask what you can actually cook.</p>
 
-  <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Wanderphilia&rsquo;s Jaipur hotel shortlist</h3>
-  <p>These seven properties come from Wanderphilia&rsquo;s research sheet. The notes combine each hotel&rsquo;s location and published features with practical booking points. They are not reviews from a personal inspection, and we&rsquo;d rather say so than pretend otherwise.</p>
+  <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Wanderphilia’s Jaipur hotel shortlist</h3>
+  <p>These seven properties come from Wanderphilia’s research sheet. The notes combine each hotel’s location and published features with practical booking points. They are not reviews from a personal inspection, and we’d rather say so than pretend otherwise.</p>
 
   <div class="space-y-4 my-6">
     <div class="rounded-2xl border border-slate-200 p-5 bg-white shadow-sm">
@@ -470,8 +470,8 @@ export const jaipurNightsStayBlog: Blog = {
       <p class="font-bold text-slate-900 text-lg">Hotel Magenta, Bani Park <span class="text-sm font-normal text-slate-500">(www.magentahotels.com)</span></p>
       <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
         <li><strong>Consider it for:</strong> A city-focused visit based around Bani Park and the railway-station side</li>
-        <li><strong>What stands out:</strong> It&rsquo;s on Bihari Marg near Collectorate Circle. Compare its exact address with your sightseeing route and arrival arrangements</li>
-        <li><strong>Check before booking:</strong> Current room category, occupancy, noise exposure and included facilities. Request recent photos of the room you&rsquo;re reserving</li>
+        <li><strong>What stands out:</strong> It’s on Bihari Marg near Collectorate Circle. Compare its exact address with your sightseeing route and arrival arrangements</li>
+        <li><strong>Check before booking:</strong> Current room category, occupancy, noise exposure and included facilities. Request recent photos of the room you’re reserving</li>
       </ul>
     </div>
 
@@ -480,7 +480,7 @@ export const jaipurNightsStayBlog: Blog = {
       <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
         <li><strong>Consider it for:</strong> Heritage-style interiors and a base near Sindhi Camp</li>
         <li><strong>What stands out:</strong> It sits behind Sindhi Camp on the Bani Park side and is built in heritage style, rather than being a restored historic palace</li>
-        <li><strong>Check before booking:</strong> Room size, bedding and accessibility. The listed Family Room has one double and two single beds in <strong>one</strong> shared bedroom, so it isn&rsquo;t a two-bedroom arrangement. It is also explicitly described as unsuitable for wheelchair access</li>
+        <li><strong>Check before booking:</strong> Room size, bedding and accessibility. The listed Family Room has one double and two single beds in <strong>one</strong> shared bedroom, so it isn’t a two-bedroom arrangement. It is also explicitly described as unsuitable for wheelchair access</li>
       </ul>
     </div>
 
@@ -494,10 +494,10 @@ export const jaipurNightsStayBlog: Blog = {
     </div>
 
     <div class="rounded-2xl border border-slate-200 p-5 bg-white shadow-sm">
-      <p class="font-bold text-slate-900 text-lg">Rajasthan Palace &ndash; A Heritage Boutique Hotel, Moti Doongri Road <span class="text-sm font-normal text-slate-500">(www.rajasthanpalacehotel.com)</span></p>
+      <p class="font-bold text-slate-900 text-lg">Rajasthan Palace – A Heritage Boutique Hotel, Moti Doongri Road <span class="text-sm font-normal text-slate-500">(www.rajasthanpalacehotel.com)</span></p>
       <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
         <li><strong>Consider it for:</strong> Friends or families comparing boutique accommodation outside the walled city</li>
-        <li><strong>What stands out:</strong> It&rsquo;s in Peelwa Garden on Moti Doongri Road and lists a rooftop swimming pool, useful if you want hotel time alongside sightseeing</li>
+        <li><strong>What stands out:</strong> It’s in Peelwa Garden on Moti Doongri Road and lists a rooftop swimming pool, useful if you want hotel time alongside sightseeing</li>
         <li><strong>Check before booking:</strong> Pool operation, lift access and room allocation. Groups should get written confirmation of bed types and whether rooms can be placed near each other</li>
       </ul>
     </div>
@@ -506,7 +506,7 @@ export const jaipurNightsStayBlog: Blog = {
       <p class="font-bold text-slate-900 text-lg">LilyPool The Heritage Jal Mahal, Amer Road <span class="text-sm font-normal text-slate-500">(lilypoolhotels.com)</span></p>
       <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
         <li><strong>Consider it for:</strong> An itinerary with substantial time around Amer and northern Jaipur</li>
-        <li><strong>What stands out:</strong> It&rsquo;s on Amer Road near Jal Mahal, which makes it relevant when you compare bases for that side of the city</li>
+        <li><strong>What stands out:</strong> It’s on Amer Road near Jal Mahal, which makes it relevant when you compare bases for that side of the city</li>
         <li><strong>Check before booking:</strong> Room category, vehicle access, parking and whether the room faces the road. Get written confirmation of any promised view</li>
       </ul>
     </div>
@@ -515,7 +515,7 @@ export const jaipurNightsStayBlog: Blog = {
       <p class="font-bold text-slate-900 text-lg">WelcomHeritage Kurki Palace, Nirman Nagar <span class="text-sm font-normal text-slate-500">(kurkiheritage.com)</span></p>
       <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
         <li><strong>Consider it for:</strong> Travellers comfortable using a car and staying outside the central heritage neighbourhoods</li>
-        <li><strong>What stands out:</strong> It&rsquo;s on Gautam Marg in Nirman Nagar. Judge its location on its own rather than grouping it with C-Scheme or Bani Park</li>
+        <li><strong>What stands out:</strong> It’s on Gautam Marg in Nirman Nagar. Judge its location on its own rather than grouping it with C-Scheme or Bani Park</li>
         <li><strong>Check before booking:</strong> Room category, dining arrangements and accessibility. For a two-night highlights trip, pay particular attention to sightseeing transfers. For a longer stay, the property itself may carry more weight</li>
       </ul>
     </div>
@@ -531,31 +531,31 @@ export const jaipurNightsStayBlog: Blog = {
   </ul>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">How to read a hotel listing without being fooled by it</h3>
-  <p>A listing is a sales page. It isn&rsquo;t lying, exactly, but it&rsquo;s selective. Here&rsquo;s what to look at twice:</p>
+  <p>A listing is a sales page. It isn’t lying, exactly, but it’s selective. Here’s what to look at twice:</p>
   <ul class="list-disc pl-6 space-y-2">
-    <li><strong>&ldquo;Near&rdquo; anything:</strong> Near the station, near Hawa Mahal, near the airport. Open a map and check the actual road distance and the final walk</li>
-    <li><strong>One hero photo:</strong> Ask for photos of the specific room category you&rsquo;re booking</li>
-    <li><strong>&ldquo;Family room&rdquo;:</strong> Count the bedrooms, beds and bathrooms. More beds in one room is not the same as more space</li>
-    <li><strong>&ldquo;View&rdquo;:</strong> Get it in writing, with the category it applies to</li>
-    <li><strong>&ldquo;Heritage&rdquo;:</strong> Check whether it&rsquo;s a restored historic building or a modern hotel built in heritage style</li>
+    <li><strong>“Near” anything:</strong> Near the station, near Hawa Mahal, near the airport. Open a map and check the actual road distance and the final walk</li>
+    <li><strong>One hero photo:</strong> Ask for photos of the specific room category you’re booking</li>
+    <li><strong>“Family room”:</strong> Count the bedrooms, beds and bathrooms. More beds in one room is not the same as more space</li>
+    <li><strong>“View”:</strong> Get it in writing, with the category it applies to</li>
+    <li><strong>“Heritage”:</strong> Check whether it’s a restored historic building or a modern hotel built in heritage style</li>
     <li><strong>Rate with no dates:</strong> An advertised price with no stay dates and no inclusions is a starting point, not a quote</li>
   </ul>
 
   <div class="rounded-2xl bg-slate-100 border border-slate-300 p-5 my-6">
     <p class="font-semibold text-slate-900 mb-2">Copy-paste message for any hotel (send it before paying a deposit):</p>
     <p class="text-slate-700 italic text-sm sm:text-base">
-      Hello, I&rsquo;d like to book [room category] for [number] adults and [number] children (ages [ages]) from [check-in date] to [check-out date]. Please confirm: the total price including taxes, bed arrangement, extra-bed type, breakfast, cancellation deadline and charges, early check-in or luggage storage on arrival, whether there are any functions or events on these dates, and whether the room is on a lower floor or has lift access. Thank you.
+      Hello, I’d like to book [room category] for [number] adults and [number] children (ages [ages]) from [check-in date] to [check-out date]. Please confirm: the total price including taxes, bed arrangement, extra-bed type, breakfast, cancellation deadline and charges, early check-in or luggage storage on arrival, whether there are any functions or events on these dates, and whether the room is on a lower floor or has lift access. Thank you.
     </p>
   </div>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">What should you budget?</h3>
-  <p>Compare quotes for the <strong>same</strong> travel dates, number of adults and children (including ages), room and bed arrangement, meal plan, cancellation flexibility and tax-inclusive total. Otherwise you&rsquo;re comparing a room with breakfast to a room without a bathroom door, metaphorically speaking.</p>
-  <p><strong>Dated price example:</strong> On 30 November 2026, Laxmi Palace&rsquo;s Family Room page showed &#8377;6,999, without selected stay dates or a complete date-specific booking total. Treat it as an advertised room price and request the applicable quotation before budgeting around it. For the other shortlisted hotels, get a current quote, because rates without clear validity dates and inclusions are not reliable price examples.</p>
+  <p>Compare quotes for the <strong>same</strong> travel dates, number of adults and children (including ages), room and bed arrangement, meal plan, cancellation flexibility and tax-inclusive total. Otherwise you’re comparing a room with breakfast to a room without a bathroom door, metaphorically speaking.</p>
+  <p><strong>Dated price example:</strong> On 30 November 2026, Laxmi Palace’s Family Room page showed ₹6,999, without selected stay dates or a complete date-specific booking total. Treat it as an advertised room price and request the applicable quotation before budgeting around it. For the other shortlisted hotels, get a current quote, because rates without clear validity dates and inclusions are not reliable price examples.</p>
   <p>Use this formula to compare the real cost:</p>
   <div class="rounded-xl bg-slate-900 text-white p-4 my-4 font-semibold text-center text-sm sm:text-base">
     Accommodation total + taxes + additional-person charges + required meals + transfers + parking or driver costs
   </div>
-  <p>A cheaper room farther out can cost more in cabs and make afternoon breaks impractical. For families, compare one family room against two separate rooms. More beds in one room don&rsquo;t guarantee enough space, privacy or bathroom capacity.</p>
+  <p>A cheaper room farther out can cost more in cabs and make afternoon breaks impractical. For families, compare one family room against two separate rooms. More beds in one room don’t guarantee enough space, privacy or bathroom capacity.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">Booking details that matter</h3>
 
@@ -565,13 +565,13 @@ export const jaipurNightsStayBlog: Blog = {
     <li>Bed sizes and extra-bed type</li>
     <li>Number of bedrooms and bathrooms</li>
     <li>Maximum occupancy</li>
-    <li>Children&rsquo;s charges and breakfast entitlement</li>
+    <li>Children’s charges and breakfast entitlement</li>
     <li>Whether connecting rooms are guaranteed</li>
   </ul>
-  <p>&ldquo;Adjacent&rdquo; and &ldquo;interconnecting&rdquo; are different arrangements, and a request is not a confirmed allocation.</p>
+  <p>“Adjacent” and “interconnecting” are different arrangements, and a request is not a confirmed allocation.</p>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Accessibility and luggage</h4>
-  <p>Check the full route from vehicle to bedroom: steps before reception or the lift, floors the lift serves, steps inside the room, bathroom thresholds and shower access, access to breakfast and common areas, and luggage help at your arrival hour. A lift symbol alone can&rsquo;t answer these questions.</p>
+  <p>Check the full route from vehicle to bedroom: steps before reception or the lift, floors the lift serves, steps inside the room, bathroom thresholds and shower access, access to breakfast and common areas, and luggage help at your arrival hour. A lift symbol alone can’t answer these questions.</p>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Air conditioning, heating and hot water</h4>
   <ul class="list-disc pl-6 space-y-2">
@@ -582,7 +582,7 @@ export const jaipurNightsStayBlog: Blog = {
   </ul>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Parking and driver accommodation</h4>
-  <p>Confirm whether parking is on site, whether it&rsquo;s charged and whether your vehicle fits. On a car-and-driver trip, ask about driver accommodation or an allowance. Guest parking does not automatically come with a bed for the driver.</p>
+  <p>Confirm whether parking is on site, whether it’s charged and whether your vehicle fits. On a car-and-driver trip, ask about driver accommodation or an allowance. Guest parking does not automatically come with a bed for the driver.</p>
 
   <h4 class="text-lg font-bold text-slate-900 mt-5 mb-2">Breakfast and late-night food</h4>
   <p>For early sightseeing or safari departures, ask whether a packed breakfast is available and how much notice is needed. For late arrivals, check food availability separately from reception hours. A staffed reception and a working kitchen are not the same thing.</p>
@@ -598,10 +598,10 @@ export const jaipurNightsStayBlog: Blog = {
     <li>Mandatory festive supplements</li>
     <li>Refund arrangements</li>
   </ul>
-  <p>For example, Laxmi Palace&rsquo;s published policy includes seasonal cancellation deadlines and a deduction of &#8377;300 or 3% of the booking amount, whichever is higher, within its stated cancellation window. The peak-period deadline is longer than the regular winter deadline. Retain the booking confirmation and policy supplied for your reservation.</p>
+  <p>For example, Laxmi Palace’s published policy includes seasonal cancellation deadlines and a deduction of ₹300 or 3% of the booking amount, whichever is higher, within its stated cancellation window. The peak-period deadline is longer than the regular winter deadline. Retain the booking confirmation and policy supplied for your reservation.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">How far ahead should you book?</h3>
-  <p>These are Wanderphilia&rsquo;s planning targets, not hotel rules or guarantees of lower prices.</p>
+  <p>These are Wanderphilia’s planning targets, not hotel rules or guarantees of lower prices.</p>
   <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm">
     <table class="w-full text-left border-collapse text-sm">
       <thead>
@@ -637,7 +637,7 @@ export const jaipurNightsStayBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        Three nights, with at least two full sightseeing days: one for the old city and one for Amer and the northern hills. Choose two if you&rsquo;re selective and your arrival or departure leaves useful time, and four if you want shopping, a workshop, a safari, a day trip or a slower pace.
+        Three nights, with at least two full sightseeing days: one for the old city and one for Amer and the northern hills. Choose two if you’re selective and your arrival or departure leaves useful time, and four if you want shopping, a workshop, a safari, a day trip or a slower pace.
       </div>
     </details>
 
@@ -665,7 +665,7 @@ export const jaipurNightsStayBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        It&rsquo;s possible, but we wouldn&rsquo;t recommend it. Jaipur is about 270 to 310 km from Delhi, which is 4 to 6 hours by road each way. That leaves very little time on the ground. Stay at least one night, and ideally two or three.
+        It’s possible, but we wouldn’t recommend it. Jaipur is about 270 to 310 km from Delhi, which is 4 to 6 hours by road each way. That leaves very little time on the ground. Stay at least one night, and ideally two or three.
       </div>
     </details>
 
@@ -679,7 +679,7 @@ export const jaipurNightsStayBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        For a balanced base, start with Bani Park, MI Road or C-Scheme. Choose the walled city if you want heritage atmosphere and don&rsquo;t mind noise. Pick a hotel after mapping your itinerary, and check the exact street, not just the neighbourhood name.
+        For a balanced base, start with Bani Park, MI Road or C-Scheme. Choose the walled city if you want heritage atmosphere and don’t mind noise. Pick a hotel after mapping your itinerary, and check the exact street, not just the neighbourhood name.
       </div>
     </details>
 
@@ -721,7 +721,7 @@ export const jaipurNightsStayBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        Not necessarily. Jaipur has a Metro (Mansarovar to Badi Chaupar), autos, app cabs and cars with drivers. But from outer areas such as Tonk Road or Kukas, journeys are long, so arranging a car or reliable cabs is more practical. Always check your hotel&rsquo;s actual distance to the Metro and to the sights you want.
+        Not necessarily. Jaipur has a Metro (Mansarovar to Badi Chaupar), autos, app cabs and cars with drivers. But from outer areas such as Tonk Road or Kukas, journeys are long, so arranging a car or reliable cabs is more practical. Always check your hotel’s actual distance to the Metro and to the sights you want.
       </div>
     </details>
 
@@ -763,7 +763,7 @@ export const jaipurNightsStayBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        A haveli gives you architecture and atmosphere, but rooms vary, and stairs, bathrooms and heating need checking. A modern hotel offers predictable layouts and facilities, but check sound insulation and real accessibility. Also confirm whether a &ldquo;heritage&rdquo; hotel is a restored historic building or a modern one built in heritage style.
+        A haveli gives you architecture and atmosphere, but rooms vary, and stairs, bathrooms and heating need checking. A modern hotel offers predictable layouts and facilities, but check sound insulation and real accessibility. Also confirm whether a “heritage” hotel is a restored historic building or a modern one built in heritage style.
       </div>
     </details>
 
@@ -777,7 +777,7 @@ export const jaipurNightsStayBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        Only if Amer and northern Jaipur will take most of your time. An Amer Road address can be 10 to 35 minutes from the old city, but evening dining may need transport, and the road name alone doesn&rsquo;t tell you where on the road the hotel is. Check distances to both Amer and the old city.
+        Only if Amer and northern Jaipur will take most of your time. An Amer Road address can be 10 to 35 minutes from the old city, but evening dining may need transport, and the road name alone doesn’t tell you where on the road the hotel is. Check distances to both Amer and the old city.
       </div>
     </details>
   </div>
@@ -791,11 +791,11 @@ export const jaipurNightsStayBlog: Blog = {
     <p class="text-amber-950"><strong>Planning with Wanderphilia?</strong> Share your dates, arrival and departure timings, group size and preferred pace, and our trip planners will help match the stay length and hotel location to your trip. Call <strong>+91 9217664099</strong>.</p>
   </div>
 
-  <p><strong>Keep reading:</strong> <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">How to reach and get around Jaipur</a> &middot; <a href="/blog/best-time-to-visit-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">Best time to visit Jaipur</a> &middot; <a href="/blog/jaipur-city-vibe-guide" class="text-amber-700 underline hover:text-amber-900 font-medium">Jaipur city vibe</a></p>
+  <p><strong>Keep reading:</strong> <a href="/blog/how-to-reach-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">How to reach and get around Jaipur</a> · <a href="/blog/best-time-to-visit-jaipur" class="text-amber-700 underline hover:text-amber-900 font-medium">Best time to visit Jaipur</a> · <a href="/blog/jaipur-city-vibe-guide" class="text-amber-700 underline hover:text-amber-900 font-medium">Jaipur city vibe</a></p>
 
   <hr class="my-10 border-slate-200" />
   <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">How we researched this guide</h2>
-  <p class="text-sm text-slate-600">This guide combines Wanderphilia&rsquo;s destination research, our hotel research sheet and published property information, including each hotel&rsquo;s own website. Distances and timings are planning estimates, not live route calculations, and the commute-tax figures are our own arithmetic on those estimates. Stay-length and area advice reflects our planning recommendations. We don&rsquo;t claim a personal inspection of any listed hotel, and current rates, availability and policies must be confirmed directly with each property before you book.</p>
+  <p class="text-sm text-slate-600">This guide combines Wanderphilia’s destination research, our hotel research sheet and published property information, including each hotel’s own website. Distances and timings are planning estimates, not live route calculations, and the commute-tax figures are our own arithmetic on those estimates. Stay-length and area advice reflects our planning recommendations. We don’t claim a personal inspection of any listed hotel, and current rates, availability and policies must be confirmed directly with each property before you book.</p>
   <p class="text-xs text-slate-500">Last updated: November 2026. Prices, policies and availability change, so please verify before booking.</p>
 </div>`,
 };

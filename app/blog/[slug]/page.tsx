@@ -135,7 +135,7 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] xl:grid-cols-[1fr_320px] gap-8 lg:gap-12 items-start">
             <article className="prose prose-slate max-w-none prose-p:text-slate-700 prose-p:text-[15px] sm:prose-p:text-base prose-p:leading-relaxed prose-li:text-slate-700 prose-li:text-[15px] sm:prose-li:text-base prose-headings:text-slate-900 prose-h2:text-2xl sm:prose-h2:text-[26px] prose-h2:font-bold prose-h3:text-lg sm:prose-h3:text-xl prose-h3:font-semibold">
               {blog.contentHtml ? (
-                <div dangerouslySetInnerHTML={{ __html: blog.contentHtml }} />
+                <div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: blog.contentHtml }} />
               ) : (
                 <>
                   <p>{blog.content}</p>
