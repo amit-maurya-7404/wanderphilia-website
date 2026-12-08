@@ -32,6 +32,7 @@ import { Parachute } from '@/components/parachute-icon';
 import { RiWhatsappLine } from 'react-icons/ri';
 import { contactPhoneDisplay } from '@/lib/contact';
 import { isInternationalTrip } from '@/lib/ai-itinerary';
+import { ManualItineraryOption } from '@/types/manual-itinerary';
 
 export type ItineraryPaymentType = 'token' | 'advance' | 'remaining_advance' | 'remaining_balance' | 'full';
 
@@ -68,6 +69,9 @@ interface ItineraryBookModalProps {
   enableTokenPayment?: boolean;
   enableAdvancePayment?: boolean;
   enableFullPayment?: boolean;
+  options?: ManualItineraryOption[];
+  selectedOptionId?: string;
+  onSelectOption?: (optionId: string) => void;
   onPaymentSuccess?: (data: any) => void;
 }
 
@@ -104,6 +108,9 @@ export function ItineraryBookModal({
   enableTokenPayment,
   enableAdvancePayment,
   enableFullPayment,
+  options,
+  selectedOptionId,
+  onSelectOption,
   onPaymentSuccess,
 }: ItineraryBookModalProps) {
   const router = useRouter();
@@ -750,6 +757,61 @@ export function ItineraryBookModal({
             /* === 2. PAYMENT SELECTION & CHECKOUT FORM === */
             <div className="space-y-5">
 
+              {/* PACKAGE OPTION SELECTOR (WHEN MULTIPLE OPTIONS EXIST) */}
+              {options && options.length > 1 && (
+                <div className="space-y-2">
+                  <label className="text-xs font-extrabold uppercase tracking-wider text-[#6E1E14] flex items-center gap-1.5">
+                    <Building2 className="w-3.5 h-3.5" /> Select Package Option:
+                  </label>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    {options.map((opt) => {
+                      const isSelected = selectedOptionId ? opt.id === selectedOptionId : Boolean(opt.isDefault);
+                      return (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={() => onSelectOption?.(opt.id)}
+                          className={`text-left p-3 rounded-xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
+                            isSelected
+                              ? 'border-[#6E1E14] bg-white shadow-md ring-2 ring-[#6E1E14]/20'
+                              : 'border-stone-200 bg-white/70 hover:border-stone-300 hover:bg-white'
+                          }`}
+                        >
+                          <div className="flex items-start justify-between gap-2 w-full">
+                            <div className="space-y-0.5">
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                <span className="text-xs font-black text-stone-900">{opt.title}</span>
+                                {opt.badge && (
+                                  <span className="bg-amber-100 text-amber-900 text-[9px] font-black px-1.5 py-0.5 rounded uppercase tracking-wider">
+                                    {opt.badge}
+                                  </span>
+                                )}
+                              </div>
+                              {opt.subtitle && (
+                                <p className="text-[10px] text-stone-500 leading-snug">{opt.subtitle}</p>
+                              )}
+                            </div>
+                            <div
+                              className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 ${
+                                isSelected ? 'border-[#6E1E14] bg-[#6E1E14]' : 'border-stone-300'
+                              }`}
+                            >
+                              {isSelected && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
+                            </div>
+                          </div>
+                          {opt.perAdultPrice ? (
+                            <div className="pt-2 text-sm font-black text-[#6E1E14]">
+                              ₹{opt.perAdultPrice.toLocaleString('en-IN')}{' '}
+                              <span className="text-[10px] font-semibold text-stone-500">/ person</span>
+                            </div>
+                          ) : null}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
               {/* PAYMENT OPTION SELECTOR */}
               <div className="space-y-2">
                 <label className="text-xs font-extrabold uppercase tracking-wider text-[#6E1E14] flex items-center gap-1.5">
@@ -758,13 +820,12 @@ export function ItineraryBookModal({
 
                 {/* CASE 1: 0% PAID (FRESH LINK) -> OPTIONS */}
                 {alreadyPaid <= 0 && (
-                  <div className={`grid grid-cols-1 ${
-                    [isTokenAllowed, isAdvanceAllowed, isFullAllowed].filter(Boolean).length === 1
+                  <div className={`grid grid-cols-1 ${[isTokenAllowed, isAdvanceAllowed, isFullAllowed].filter(Boolean).length === 1
                       ? 'sm:grid-cols-1 max-w-xs'
                       : [isTokenAllowed, isAdvanceAllowed, isFullAllowed].filter(Boolean).length === 2
-                      ? 'sm:grid-cols-2'
-                      : 'sm:grid-cols-3'
-                  } gap-2.5`}>
+                        ? 'sm:grid-cols-2'
+                        : 'sm:grid-cols-3'
+                    } gap-2.5`}>
 
                     {/* OPTION 1: 10% TOKEN AMOUNT */}
                     {isTokenAllowed && (
@@ -775,28 +836,28 @@ export function ItineraryBookModal({
                           : 'border-stone-200 bg-white/70 hover:border-stone-300 hover:bg-white'
                           }`}
                       >
-                      <div className="flex items-start justify-between gap-1.5">
-                        <span className="bg-amber-100 text-amber-900 text-[9px] font-black px-1.5 py-0.5 rounded uppercase tracking-wider">
-                          10% Token
-                        </span>
-                        <div className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 ${paymentType === 'token' ? 'border-[#6E1E14] bg-[#6E1E14]' : 'border-stone-300'
-                          }`}>
-                          {paymentType === 'token' && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
+                        <div className="flex items-start justify-between gap-1.5">
+                          <span className="bg-amber-100 text-amber-900 text-[9px] font-black px-1.5 py-0.5 rounded uppercase tracking-wider">
+                            10% Token
+                          </span>
+                          <div className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 ${paymentType === 'token' ? 'border-[#6E1E14] bg-[#6E1E14]' : 'border-stone-300'
+                            }`}>
+                            {paymentType === 'token' && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
+                          </div>
                         </div>
-                      </div>
 
-                      <div className="pt-2">
-                        <h4 className="text-xs font-black text-stone-900">
-                          Token Amount
-                        </h4>
-                        <div className="text-base sm:text-lg font-black text-[#6E1E14] pt-0.5">
-                          ₹{tenPercentAmount.toLocaleString('en-IN')}
+                        <div className="pt-2">
+                          <h4 className="text-xs font-black text-stone-900">
+                            Token Amount
+                          </h4>
+                          <div className="text-base sm:text-lg font-black text-[#6E1E14] pt-0.5">
+                            ₹{tenPercentAmount.toLocaleString('en-IN')}
+                          </div>
+                          <p className="text-[10px] text-stone-500 leading-tight pt-0.5">
+                            Locks proposal & dates. 50% Advance payable within 7 days.
+                          </p>
                         </div>
-                        <p className="text-[10px] text-stone-500 leading-tight pt-0.5">
-                          Locks proposal & dates. 50% Advance payable within 7 days.
-                        </p>
                       </div>
-                    </div>
                     )}
 
                     {/* OPTION 2: 50% ADVANCE AMOUNT */}

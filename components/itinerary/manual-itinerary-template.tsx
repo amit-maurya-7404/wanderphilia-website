@@ -1787,6 +1787,9 @@ export function ManualItineraryTemplate({ itinerary }: ManualItineraryTemplatePr
             enableTokenPayment={isTokenEnabled}
             enableAdvancePayment={isAdvanceEnabled}
             enableFullPayment={isFullEnabled}
+            options={itinerary.options}
+            selectedOptionId={activeOption?.id}
+            onSelectOption={(optId) => setSelectedOptionId(optId)}
           />
         </>
       )}
