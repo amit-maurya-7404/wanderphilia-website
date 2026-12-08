@@ -9522,6 +9522,268 @@ export const thailandDimpleRevised5ManualItinerary: ManualItinerary = {
 };
 
 
+
+export const kashmirNetraManualItinerary: ManualItinerary = {
+  id: 'kashmir-netra',
+  slug: 'kashmir-netra',
+  title: 'Kashmir Experience 7 Nights 8 Days Specially Curated for Netra',
+  subtitle: '8D7N Srinagar, Sonamarg, Pahalgam, Gulmarg & Luxury Dal Lake Houseboat',
+  duration: '7 Nights / 8 Days | 21 Dec – 28 Dec',
+  numNights: 7,
+  numDays: 8,
+  dates: '21 December – 28 December',
+  route: 'Srinagar (2N) → Pahalgam (2N) → Gulmarg (1N) → Srinagar (1N) → Srinagar Houseboat (1N)',
+  routeSummary: '2N Srinagar | 2N Pahalgam | 1N Gulmarg | 1N Srinagar | 1N Houseboat',
+  destination: 'Kashmir',
+  travelStyle: 'Super Deluxe Hotels + Luxury Houseboat Winter Escape',
+  tripType: 'Customised Holiday (2 Adults)',
+  leadName: 'Netra',
+  vehicleType: 'Private Sedan Car (Swift Dzire)',
+  mealPlan: 'Daily Breakfast (Except Day 1) + Special Candlelight Dinner at Houseboat',
+  heroImage: '/images/kashmir.jpg',
+  galleryImages: [
+    '/images/kashmir.jpg',
+    '/images/kashmir/sonamarg-winter.jpg',
+    '/images/kashmir/pahalgam-lidder-valley.jpg',
+    '/images/kashmir/pahalgam-betaab-snow.jpg',
+    '/images/kashmir/gulmarg-winter-snow.jpg',
+    '/images/kashmir/gulmarg-gondola.jpg',
+    '/images/kashmir/srinagar-houseboat.jpg'
+  ],
+  moments: [
+    'Romantic Shikara Ride on Dal Lake & Floating Markets with Traditional Kashmiri Kahwa',
+    'Winter Wonderland Excursion to Sonamarg & Thajiwas Glacier Viewpoints',
+    'Scenic Drive Past Pampore Saffron Fields, Avantipura Ruins & Apple Orchards to Pahalgam',
+    'Pahalgam Valley Exploration: Aru Valley, Betaab Valley & Chandanwari',
+    'Christmas in the Snow at Gulmarg with Gondola Phase 1 (Kongdoori) Experience',
+    'Srinagar Mughal Gardens: Shalimar Bagh, Nishat Bagh & Old Srinagar Heritage Walk',
+    'Luxury Traditional Houseboat Stay on Dal Lake with Special Candlelight Dinner'
+  ],
+  highlights: [
+    '6 Nights in Super Deluxe Centrally Located Hotels + 1 Night in Luxury Dal Lake Houseboat',
+    '8 Days Private Sedan Car (Swift Dzire) with All Driver, Toll & Parking Charges',
+    'Shikara Ride Experience on Dal Lake',
+    'Gulmarg Gondola Phase 1 (Kongdoori) Tickets Included',
+    'Special Candlelight Dinner Arrangement on Srinagar Houseboat',
+    '24/7 Wanderphilia Assistance Throughout the Trip'
+  ],
+  accommodations: [
+    { city: 'Srinagar (Days 1–2 & Day 6)', nights: 3, hotelName: 'Hotel Grand Mamta / Similar', roomCategory: 'Super Deluxe (Centrally Located)' },
+    { city: 'Pahalgam (Days 3–4)', nights: 2, hotelName: 'Pahalgam Shore / Similar', roomCategory: 'Super Deluxe' },
+    { city: 'Gulmarg (Day 5)', nights: 1, hotelName: 'Shaw Inn By Stay Pattern / Similar', roomCategory: 'Super Deluxe Resort' },
+    { city: 'Srinagar Houseboat (Day 7)', nights: 1, hotelName: 'Akbar Houseboat / Similar', roomCategory: 'Luxury Houseboat' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '21 Dec',
+      title: 'Day 1 | 21 December – Arrival in Srinagar | A Romantic Winter Welcome',
+      route: 'Srinagar Airport (SXR) → Srinagar Hotel → Dal Lake',
+      durationNote: 'Airport Transfer + Dal Lake Shikara Ride',
+      intro: 'Arrive at Srinagar Airport and transfer privately to your hotel. Check in, relax, and step out for a serene Shikara ride on Dal Lake with floating markets and traditional Kashmiri Kahwa.',
+      timeline: [
+        'Arrive at Srinagar Airport.',
+        'Private transfer to the hotel (Hotel Grand Mamta / Similar).',
+        'Check-in and relax.',
+        'Enjoy a beautiful Shikara ride on Dal Lake, weather permitting.',
+        'Explore the floating markets.',
+        'Enjoy traditional Kashmiri Kahwa.',
+        'Evening at leisure.',
+        'Overnight in Srinagar.'
+      ],
+      stayLocation: 'Srinagar (Hotel Grand Mamta / Similar)',
+      image: '/images/kashmir.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: '22 Dec',
+      title: 'Day 2 | 22 December – Srinagar to Sonamarg | Winter Wonderland',
+      route: 'Srinagar → Sonamarg → Thajiwas Glacier → Srinagar',
+      durationNote: 'Full Day Scenic Excursion',
+      intro: 'After breakfast, drive towards Sonamarg to take in snow-covered Himalayan landscapes, accessible snow viewpoints, and Thajiwas Glacier before returning to Srinagar for the night.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Drive towards Sonamarg.',
+        'Enjoy spectacular snow-covered Himalayan landscapes.',
+        'Explore the Sonamarg valley and accessible snow viewpoints.',
+        'Visit Thajiwas Glacier (subject to accessibility).',
+        'Enjoy snow photography and seasonal activities wherever available.',
+        'Experience the beautiful winter scenery.',
+        'Return to Srinagar.',
+        'Overnight in Srinagar.'
+      ],
+      stayLocation: 'Srinagar (Hotel Grand Mamta / Similar)',
+      image: '/images/kashmir/sonamarg-winter.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: '23 Dec',
+      title: 'Day 3 | 23 December – Srinagar to Pahalgam | Into the Valley of Shepherds',
+      route: 'Srinagar → Pampore → Avantipura → Pahalgam',
+      durationNote: 'Scenic Valley Transfer',
+      intro: 'Check out after breakfast and drive to Pahalgam, stopping en route at the Pampore Saffron Fields, Avantipura Ruins, and Apple Orchards. Unwind with a Lidder River walk and cosy café evening.',
+      timeline: [
+        'Breakfast and check out.',
+        'Drive towards Pahalgam.',
+        'En route visit Pampore Saffron Fields, Avantipura Ruins, and Apple Orchards.',
+        'Arrive in Pahalgam and hotel check-in (Pahalgam Shore / Similar).',
+        'Evening walk around the Lidder River, depending on weather and accessibility.',
+        'Enjoy a cosy café experience.',
+        'Overnight in Pahalgam.'
+      ],
+      stayLocation: 'Pahalgam (Pahalgam Shore / Similar)',
+      image: '/images/kashmir/pahalgam-lidder-valley.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 4,
+      date: '24 Dec',
+      title: 'Day 4 | 24 December – Pahalgam Exploration | Snow, Mountains & Romance',
+      route: 'Pahalgam → Aru Valley → Betaab Valley → Chandanwari → Pahalgam',
+      durationNote: 'Local Sightseeing (Union Taxi Direct Payment)',
+      intro: 'Spend the day exploring Pahalgam\'s iconic valleys — Aru Valley, Betaab Valley, and Chandanwari (subject to road openings) — with optional pony rides and scenic winter viewpoints.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Explore Aru Valley.',
+        'Visit Betaab Valley.',
+        'Explore Chandanwari if roads are open.',
+        'Enjoy scenic winter viewpoints.',
+        'Optional pony ride or local experiences, depending on weather.',
+        'Return to the hotel.',
+        'Overnight in Pahalgam.'
+      ],
+      sections: [
+        {
+          title: 'Important Local Transport Note:',
+          items: [
+            'Aru Valley, Betaab Valley & Chandanwari Valley can only be visited in a local Union Taxi, payable directly on the spot. Our chauffeur will guide you perfectly.'
+          ]
+        }
+      ],
+      stayLocation: 'Pahalgam (Pahalgam Shore / Similar)',
+      image: '/images/kashmir/pahalgam-betaab-snow.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 5,
+      date: '25 Dec',
+      title: 'Day 5 | 25 December – Pahalgam to Gulmarg | Christmas in the Snow',
+      route: 'Pahalgam → Drung Waterfall → Gulmarg',
+      durationNote: 'Scenic Mountain Transfer',
+      intro: 'Check out after breakfast and drive to Gulmarg with an en-route stop at Drung Waterfall (subject to road and weather conditions). Check in to your resort and enjoy Christmas evening in the snow.',
+      timeline: [
+        'Breakfast and check out.',
+        'Beautiful drive towards Gulmarg.',
+        'En route visit Drung Waterfall (subject to road and weather conditions; Union Taxi payable directly if applicable).',
+        'Arrive in Gulmarg and check in to the resort (Shaw Inn By Stay Pattern / Similar).',
+        'Enjoy the winter landscapes and snow-covered surroundings.',
+        'Spend the evening together at the property.',
+        'Overnight in Gulmarg.'
+      ],
+      stayLocation: 'Gulmarg (Shaw Inn By Stay Pattern / Similar)',
+      image: '/images/kashmir/gulmarg-winter-snow.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: '26 Dec',
+      title: 'Day 6 | 26 December – Gulmarg Snow Experience | Above the Clouds',
+      route: 'Gulmarg → Kongdoori (Gondola Phase 1) → Srinagar',
+      durationNote: 'Gondola Phase 1 + Return to Srinagar',
+      intro: 'Ride the famous Gulmarg Gondola Phase 1 to Kongdoori, enjoy snow play, skiing, and couple photography amidst the Himalayas, then return to Srinagar for a relaxed evening.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Experience the famous Gulmarg Gondola — Phase 1 (Kongdoori).',
+        'Enjoy snow activities, skiing and snow play.',
+        'Couple photography amidst the Himalayan landscapes.',
+        'Return to Srinagar.',
+        'Evening at leisure.',
+        'Overnight in Srinagar.'
+      ],
+      stayLocation: 'Srinagar (Hotel Grand Mamta / Similar)',
+      image: '/images/kashmir/gulmarg-gondola.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 7,
+      date: '27 Dec',
+      title: 'Day 7 | 27 December – Srinagar City Tour & Premium Houseboat Experience',
+      route: 'Srinagar City → Mughal Gardens → Old Srinagar → Dal Lake Houseboat',
+      durationNote: 'City Tour + Luxury Houseboat Check-in',
+      intro: 'Tour Srinagar\'s Mughal Gardens — Shalimar Bagh and Nishat Bagh — plus an Old Srinagar Heritage Walk, shopping and cafés, before checking into your luxury Dal Lake houseboat for a special candlelight dinner.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Visit Mughal Gardens, Shalimar Bagh, Nishat Bagh & Old Srinagar Heritage Walk.',
+        'Shopping & Local Cafés.',
+        'Return to Srinagar and check into a premium traditional Kashmiri houseboat (Akbar Houseboat / Similar).',
+        'Enjoy a relaxing evening on Dal Lake.',
+        'Special candlelight dinner arrangement.',
+        'Overnight in Srinagar Houseboat.'
+      ],
+      stayLocation: 'Srinagar Houseboat (Akbar Houseboat / Similar)',
+      image: '/images/kashmir/srinagar-houseboat.jpg',
+      meals: 'Breakfast & Candlelight Dinner'
+    },
+    {
+      day: 8,
+      date: '28 Dec',
+      title: 'Day 8 | 28 December – Departure | Until We Meet Again',
+      route: 'Srinagar Houseboat → Srinagar Airport (SXR)',
+      durationNote: 'Airport Transfer',
+      intro: 'Enjoy breakfast on the houseboat, check out, and take your private transfer to Srinagar Airport with unforgettable winter memories of Kashmir.',
+      timeline: [
+        'Breakfast at the houseboat.',
+        'Check out.',
+        'Private transfer to Srinagar Airport.',
+        'Depart with beautiful memories of Kashmir.'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/kashmir.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Netra & partner a magical winter holiday in Kashmir with Wanderphilia!'
+    }
+  ],
+  inclusions: [
+    '6 Nights Accommodation in Super Deluxe Hotel (Centrally Located: Srinagar, Pahalgam & Gulmarg)',
+    '1 Night Accommodation in Luxury Houseboat (Akbar Houseboat / Similar)',
+    '8 Days Transportation in Private Sedan Car (Swift Dzire)',
+    'Shikara Ride Experience on Dal Lake',
+    'Gulmarg Gondola Phase 1 Tickets (Kongdoori)',
+    'Special Candlelight Dinner Arrangement at Srinagar Houseboat',
+    'All Driver, Toll & Parking Charges Included',
+    'Wanderphilia assistance throughout the trip 24/7'
+  ],
+  exclusions: [
+    'Union Taxi charges for Aru Valley, Betaab Valley, Chandanwari Valley & Drung Waterfall (payable directly on the spot; our chauffeur will guide you perfectly)',
+    'Flight / Train tickets to and from Srinagar',
+    'Gulmarg Gondola Phase 2 tickets, pony rides, skiing & personal snow activities',
+    'Lunches & Dinners not mentioned in inclusions',
+    'Monument entry fees, tips & personal expenses'
+  ],
+  thingsToCarry: [
+    'Valid Government Photo ID (Aadhaar / Passport / Driving Licence)',
+    'Heavy thermal wear, fleece layers, waterproof down jacket, woollen socks, gloves & snow boots',
+    'Sunglasses (UV protected for snow glare), sunscreen & lip balm',
+    'Personal medicines, power bank & camera',
+    'Sufficient cash for Union Taxis (Aru, Betaab, Chandanwari, Drung) & local shopping'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 2,
+  kids: 0,
+  perAdultPrice: 37625,
+  baseAmount: 75250,
+  gstPercentage: 5,
+  gstAmount: 3763,
+  finalQuotationAmount: 79013,
+  childPricingNote: '₹37,625/- per person × 2 Adults = ₹75,250/- (+ 5% GST applicable extra). Note: Aru Valley, Betaab Valley, Chandanwari Valley & Drung Waterfall can only be done in a local Union Taxi and must be paid directly on the spot; our chauffeur will guide you perfectly.',
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamAmritaManualItinerary: ManualItinerary = {
   id: 'vietnam-amrita',
   slug: 'vietnam-amrita',
@@ -11014,6 +11276,12 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'vietnam-amrita-8d7n': vietnamAmritaManualItinerary,
   'wp-vietnam-amrita': vietnamAmritaManualItinerary,
   'vietnam-mrs-amrita': vietnamAmritaManualItinerary,
+
+  // Kashmir Netra (7N8D, 21 Dec - 28 Dec, 2 Adults)
+  'kashmir-netra': kashmirNetraManualItinerary,
+  'netra-kashmir': kashmirNetraManualItinerary,
+  'kashmir-netra-7n8d': kashmirNetraManualItinerary,
+  'wp-kashmir-netra': kashmirNetraManualItinerary,
   'vietnam-amrita-option-2': vietnamAmritaOption2ManualItinerary,
   'vietnam-pratik': vietnamPratikManualItinerary,
 };
@@ -11028,6 +11296,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    kashmirNetraManualItinerary,
     vietnamPratikManualItinerary,
     vietnamAmritaOption2ManualItinerary,
     vietnamAmritaManualItinerary,
