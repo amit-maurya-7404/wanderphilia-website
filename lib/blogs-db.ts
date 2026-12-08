@@ -55,6 +55,7 @@ export async function getBlogBySlug(slug: string): Promise<DbBlog | null> {
       return {
         id: b.id || b._id?.toString() || b.slug,
         title: b.title,
+        seoTitle: b.seoTitle,
         slug: b.slug,
         image: b.image,
         excerpt: b.excerpt,

@@ -18323,8 +18323,18 @@ import { rajasthanGuideBlog } from './rajasthan-guide-blog'
 import { rajasthanBestTimeBlog } from './rajasthan-best-time-blog'
 import { rajasthanReachGuideBlog } from './rajasthan-reach-guide-blog'
 import { rajasthanCitiesBlog } from './rajasthan-cities-blog'
+import { jaipurCityVibeBlog } from './jaipur-city-vibe-blog'
+import { jaipurBestTimeBlog } from './jaipur-best-time-blog'
+import { jaipurReachBlog } from './jaipur-reach-blog'
+import { jaipurNightsStayBlog } from './jaipur-nights-stay-blog'
+import { jaipurGetAroundBlog } from './jaipur-get-around-blog'
 
 export const blogs: Blog[] = [
+  jaipurGetAroundBlog,
+  jaipurNightsStayBlog,
+  jaipurReachBlog,
+  jaipurBestTimeBlog,
+  jaipurCityVibeBlog,
   rajasthanCitiesBlog,
   rajasthanReachGuideBlog,
   rajasthanBestTimeBlog,
