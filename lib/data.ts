@@ -18239,22 +18239,86 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
       }
     },
     inclusionsSummary: {
-      cities: 2,
+      cities: 5,
       hotels: 2,
       transfers: 'Private + SIC',
-      experiences: 8,
+      experiences: 12,
       meals: 9,
       visa: false,
       tripGuide: true
     },
     highlights: [
-      '4 Nights in Da Nang at Sepon Blue Hotel / Similar (3-Star, Deluxe Room)',
-      '3 Nights in Phu Quoc at Nam Chau Stellar Hotel / Similar (3-Star, Deluxe Family Room)',
       'Ba Na Hills full-day SIC tour: scenic cable car, Golden Bridge, French Village & Fantasy Park',
-      'Linh Ung Pagoda (Lady Buddha), Coconut Forest basket boat ride & Hoi An Ancient Town with local dinner',
-      'Vinpearl Safari, VinWonders Phu Quoc & Grand World entrance',
-      'Southern Islands Speedboat Tour (Gam Ghi, Xuong & May Rut Islands) + Hon Thom Cable Car & Aquatopia Water Park with buffet lunch'
+      'Linh Ung Pagoda (Lady Buddha) on Son Tra Peninsula',
+      'Coconut Forest traditional bamboo basket boat ride & Hoi An Ancient Town lantern walk',
+      'Vinpearl Safari open zoo, VinWonders Phu Quoc & Grand World',
+      'Southern Islands Speedboat Tour: Gam Ghi, Xuong & May Rut Islands',
+      'World’s longest over-sea Hon Thom Cable Car & Aquatopia Water Park'
     ],
+    summaryDetails: {
+      accommodation: [
+        { city: 'Da Nang (4 Nights)', hotel: 'Sepon Blue Hotel / Similar (3-Star, Deluxe Room)' },
+        { city: 'Phu Quoc (3 Nights)', hotel: 'Nam Chau Stellar Hotel / Similar (3-Star, Deluxe Family Room)' }
+      ],
+      meals: [
+        '7 Daily Breakfasts at hotels (Days 2 to 8)',
+        '1 Local Dinner at a restaurant during Hoi An Ancient Town SIC tour (Day 3)',
+        '1 Buffet Lunch on Hon Thom Island during Southern Islands tour (Day 7)'
+      ],
+      transfers: [
+        'Private 7-seater car arrival transfer from Da Nang Airport to hotel (Day 1)',
+        'SIC coach transfers for Ba Na Hills excursion & Hoi An Ancient Town tour (Days 2 & 3)',
+        'Private 7-seater car transfer to Da Nang Airport & arrival transfer from Phu Quoc Airport to hotel (Day 5)',
+        'Private 7-seater car transfers for North Phu Quoc sightseeing — Vinpearl Safari, VinWonders & Grand World (Day 6)',
+        'SIC pickup & joining speedboat for Southern Islands Tour & Hon Thom Cable Car (Day 7)',
+        'Private 7-seater car departure transfer to Phu Quoc Airport (Day 8)'
+      ],
+      activities: [
+        {
+          city: 'Da Nang',
+          title: 'Coastal Landmarks & Peninsula',
+          items: [
+            'Visit Linh Ung Pagoda & towering Lady Buddha Statue on Son Tra Peninsula',
+            'Coastal leisure time for My Khe Beach, local cafes & Han Market'
+          ]
+        },
+        {
+          city: 'Ba Na Hills',
+          title: 'Mountain Summit & Golden Bridge',
+          items: [
+            'Scenic cable car ride ascending to Ba Na Hills summit',
+            'Walk across the iconic Golden Bridge held by giant stone hands',
+            'Explore the charming French Village & enjoy rides at Fantasy Park'
+          ]
+        },
+        {
+          city: 'Hoi An',
+          title: 'Lantern Town & Coconut Forest',
+          items: [
+            'Traditional bamboo basket boat ride in the Coconut Forest',
+            'Lantern-lit walking tour of UNESCO-listed Hoi An Ancient Town'
+          ]
+        },
+        {
+          city: 'Phu Quoc',
+          title: 'North Phu Quoc Wildlife & Theme Parks',
+          items: [
+            'Vinpearl Safari open zoo & shared safari bus ride',
+            'VinWonders Phu Quoc themed zones, rides, water park & Sea Shell Aquarium',
+            'Grand World Phu Quoc entrance & evening sightseeing'
+          ]
+        },
+        {
+          city: 'Hon Thom & Southern Islands',
+          title: 'Island Hopping, Cable Car & Water Park',
+          items: [
+            'Southern Islands Speedboat Tour covering Gam Ghi, Xuong & May Rut Islands',
+            'Ride the world’s longest over-sea Hon Thom Cable Car',
+            'Slides & water attractions at Aquatopia Water Park'
+          ]
+        }
+      ]
+    },
     overviewPoints: [
       'Route: Da Nang (4N) → Ba Na Hills → Hoi An → Phu Quoc (3N)',
       'Duration: 7 Nights / 8 Days.',
