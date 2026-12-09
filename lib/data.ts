@@ -129,6 +129,20 @@ export interface Trip {
   transfersCount?: number | string
   experiencesCount?: number | string
   mealsCount?: number | string
+  placements?: {
+    destinationPage?: boolean
+    destinationCategory?: string
+    upcomingTours?: boolean
+    honeymoon?: boolean
+    sections?: {
+      available?: boolean
+      group?: boolean
+      family?: boolean
+      honeymoon?: boolean
+      couple?: boolean
+      custom?: boolean
+    }
+  }
 }
 
 export function cleanLocation(loc: string): string {
@@ -18184,6 +18198,208 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
       'Mosquito repellent & personal prescribed medications',
       'Credit cards / Forex card & some local Sri Lankan Rupees (LKR) for incidental expenses'
     ]
+  },
+  {
+    id: 'vietnam-da-nang-phu-quoc-8d-7n',
+    title: '8 Days Da Nang & Phu Quoc Island Escape',
+    slug: 'da-nang-phu-quoc-escape-8d-7n',
+    image: '/images/vietnam-highlights.png',
+    gallery: [
+      '/images/vietnam-highlights.png',
+      '/images/vietnam-beauty.png',
+      '/images/vietnam-wonders.png',
+      '/images/vietnam-best.png',
+      '/images/vietnam/bana-hills-bridge.jpg',
+      '/images/vietnam/da-nang-coast.jpg'
+    ],
+    destination: 'Vietnam',
+    category: 'Vietnam',
+    description:
+      'Discover Central and Southern Vietnam on this curated 8-day coastal and island escape across Da Nang, Hoi An, and Phu Quoc. Walk the iconic Golden Bridge at Ba Na Hills, glide through the Coconut Forest in a traditional basket boat, stroll lantern-lit Hoi An Ancient Town, explore Vinpearl Safari, VinWonders & Grand World, and hop across Phu Quoc’s Southern Islands with the world’s longest over-sea Hon Thom Cable Car.',
+    duration: 8,
+    nights: 7,
+    price: 49500,
+    rating: 4.9,
+    difficulty: 'Easy',
+    groupSize: 10,
+    tripType: 'International',
+    tourType: 'Customized',
+    showGetQuoteOnly: true,
+    route: 'Da Nang (4N) → Ba Na Hills → Hoi An → Phu Quoc (3N)',
+    staySummary: '4N Da Nang | 3N Phu Quoc',
+    placements: {
+      destinationPage: true,
+      destinationCategory: 'vietnam',
+      sections: {
+        available: true,
+        family: true,
+        honeymoon: true,
+        couple: true,
+        custom: true
+      }
+    },
+    inclusionsSummary: {
+      cities: 2,
+      hotels: 2,
+      transfers: 'Private + SIC',
+      experiences: 8,
+      meals: 9,
+      visa: false,
+      tripGuide: true
+    },
+    highlights: [
+      '4 Nights in Da Nang at Sepon Blue Hotel / Similar (3-Star, Deluxe Room)',
+      '3 Nights in Phu Quoc at Nam Chau Stellar Hotel / Similar (3-Star, Deluxe Family Room)',
+      'Ba Na Hills full-day SIC tour: scenic cable car, Golden Bridge, French Village & Fantasy Park',
+      'Linh Ung Pagoda (Lady Buddha), Coconut Forest basket boat ride & Hoi An Ancient Town with local dinner',
+      'Vinpearl Safari, VinWonders Phu Quoc & Grand World entrance',
+      'Southern Islands Speedboat Tour (Gam Ghi, Xuong & May Rut Islands) + Hon Thom Cable Car & Aquatopia Water Park with buffet lunch'
+    ],
+    overviewPoints: [
+      'Route: Da Nang (4N) → Ba Na Hills → Hoi An → Phu Quoc (3N)',
+      'Duration: 7 Nights / 8 Days.',
+      'Trip Start: Da Nang.',
+      'Trip End: Phu Quoc.',
+      'Major Highlights: Ba Na Hills & Golden Bridge, Hoi An Ancient Town & Coconut Forest, Vinpearl Safari & VinWonders, Southern Islands Speedboat Tour & Hon Thom Cable Car.'
+    ],
+    accommodations: [
+      {
+        city: 'Da Nang',
+        nights: '4 Nights',
+        hotel: 'Sepon Blue Hotel / Similar (3-Star, Deluxe Room)'
+      },
+      {
+        city: 'Phu Quoc',
+        nights: '3 Nights',
+        hotel: 'Nam Chau Stellar Hotel / Similar (3-Star, Deluxe Family Room)'
+      }
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: 'Da Nang Arrival & Leisure',
+        image: '/images/vietnam/da-nang-coast.jpg',
+        description: [
+          'Arrive at Da Nang International Airport and meet your private driver.',
+          'Private transfer to Sepon Blue Hotel / Similar & check in (standard check-in time; early check-in not included).',
+          'Spend the evening free at leisure to unwind by the coast.',
+          'Overnight stay in Da Nang.',
+          'Meals: Not Included.'
+        ]
+      },
+      {
+        day: 2,
+        title: 'Ba Na Hills Excursion — Golden Bridge, French Village & Fantasy Park (SIC)',
+        image: '/images/vietnam-highlights.png',
+        description: [
+          'Enjoy breakfast at the hotel before joining your SIC pickup to Ba Na Hills.',
+          'Ride the scenic cable car up the mountain to explore the iconic Golden Bridge.',
+          'Stroll through the charming French Village and enjoy rides & attractions at Fantasy Park.',
+          'Return to your Da Nang hotel with the evening at leisure.',
+          'Overnight stay in Da Nang.',
+          'Meals: Breakfast.'
+        ]
+      },
+      {
+        day: 3,
+        title: 'Da Nang — Linh Ung Pagoda, Coconut Forest & Hoi An Ancient Town (SIC)',
+        image: '/images/vietnam-beauty.png',
+        description: [
+          'Have breakfast at the hotel and enjoy a relaxed morning at leisure.',
+          'Join the afternoon SIC tour to Linh Ung Pagoda (Lady Buddha) on Son Tra Peninsula.',
+          'Experience a traditional bamboo basket boat ride in the Coconut Forest.',
+          'Take a lantern-lit walking tour of Hoi An Ancient Town followed by a local dinner at a restaurant.',
+          'Return transfer to your Da Nang hotel.',
+          'Overnight stay in Da Nang.',
+          'Meals: Breakfast & Dinner.'
+        ]
+      },
+      {
+        day: 4,
+        title: 'Da Nang Free Day at Leisure',
+        image: '/images/vietnam/bana-hills-bridge.jpg',
+        description: [
+          'Enjoy breakfast at the hotel and spend a full free day in Da Nang at your own pace (no guide or driver service included).',
+          'Optional self-exploration of My Khe Beach, local cafes, or Han Market.',
+          'Overnight stay in Da Nang.',
+          'Meals: Breakfast.'
+        ]
+      },
+      {
+        day: 5,
+        title: 'Da Nang to Phu Quoc Arrival',
+        image: '/images/vietnam-wonders.png',
+        description: [
+          'After breakfast and check-out, take a private transfer to Da Nang Airport for your flight to Phu Quoc (flight not included).',
+          'Arrive at Phu Quoc Airport, meet your private driver, and transfer to Nam Chau Stellar Hotel / Similar.',
+          'Check in (standard check-in time) and enjoy the evening free to relax on Phu Quoc Island.',
+          'Overnight stay in Phu Quoc.',
+          'Meals: Breakfast.'
+        ]
+      },
+      {
+        day: 6,
+        title: 'North Phu Quoc — Vinpearl Safari, VinWonders & Grand World',
+        image: '/images/vietnam-best.png',
+        description: [
+          'After breakfast, set out with your private driver to explore North Phu Quoc.',
+          'Visit Vinpearl Safari (open zoo & shared safari bus ride).',
+          'Explore VinWonders Phu Quoc (themed zones, rides, water park & Sea Shell Aquarium).',
+          'Visit Grand World (entrance included; internal buggy, coin-operated games, Fast Pass, Tinh Hoa Show, Venice boat ride & Teddy Bear Museum excluded).',
+          'Return transfer to your hotel.',
+          'Overnight stay in Phu Quoc.',
+          'Meals: Breakfast.'
+        ]
+      },
+      {
+        day: 7,
+        title: 'Southern Islands Tour, Hon Thom Cable Car & Aquatopia Water Park (SIC)',
+        image: '/images/vietnam-wonders.png',
+        description: [
+          'Enjoy breakfast at the hotel before your 08:00 AM SIC pickup and joining speedboat departure.',
+          'Island-hop across Gam Ghi Island (coral reef views), Xuong Island (scenic seascapes), and May Rut Island (swimming & relaxation).',
+          'Savor a buffet lunch on Hon Thom Island and enjoy slides & attractions at Aquatopia Water Park.',
+          'Ride the world’s longest over-sea Hon Thom Cable Car and return to your hotel.',
+          'Overnight stay in Phu Quoc.',
+          'Meals: Breakfast & Lunch.'
+        ]
+      },
+      {
+        day: 8,
+        title: 'Phu Quoc Departure',
+        image: '/images/vietnam/da-nang-coast.jpg',
+        description: [
+          'Enjoy breakfast at the hotel and complete check-out (standard check-out time; late check-out not included).',
+          'Meet your private driver for your transfer to Phu Quoc Airport for your departure flight.',
+          'Meals: Breakfast.'
+        ]
+      }
+    ],
+    included: [
+      '7 Nights accommodation in 3-star hotels: 4 Nights at Sepon Blue Hotel / Similar (Da Nang — Deluxe Room) & 3 Nights at Nam Chau Stellar Hotel / Similar (Phu Quoc — Deluxe Family Room)',
+      'Private 7-seater car transfers for airport pickups, drop-offs, and North Phu Quoc sightseeing as per itinerary',
+      'Daily breakfast at hotels (except Day 1)',
+      'SIC Ba Na Hills standard tour (cable car, Golden Bridge, French Village & Fantasy Park; lunch not included)',
+      'SIC Linh Ung Pagoda, Coconut Forest basket boat ride & Hoi An Ancient Town walking tour with local dinner',
+      'VinWonders Phu Quoc & Vinpearl Safari entrance tickets',
+      'Grand World entrance (excluding Tinh Hoa Show, Venice boat ride & Teddy Bear Museum)',
+      'SIC Southern Islands Speedboat Tour + Hon Thom Cable Car + Aquatopia Water Park with buffet lunch',
+      '2 bottles of mineral water per person per day',
+      'Government tax and service charge'
+    ],
+    notIncluded: [
+      'All international and domestic flight tickets',
+      'Meals not mentioned in the itinerary (lunch on non-island days, dinner except Hoi An SIC tour; optional dinner + transfer supplement available at +17 USD per pax per dinner)',
+      'Tipping for driver and tour guide',
+      'Vietnam E-Visa fees',
+      'Early check-in and late check-out at hotels',
+      'Internal buggy, coin-operated games, Fast Pass, and optional services at VinWonders / VinSafari / Grand World',
+      'Personal expenses, travel insurance, and anything not specifically mentioned in inclusions'
+    ],
+    costingDetails: [
+      { label: 'Starting from', value: '₹49,500' }
+    ],
+    dates: []
   }
 ];
 
