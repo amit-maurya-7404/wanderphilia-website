@@ -18239,10 +18239,10 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
       }
     },
     inclusionsSummary: {
-      cities: 5,
+      cities: 2,
       hotels: 2,
       transfers: 'Private + SIC',
-      experiences: 12,
+      experiences: 10,
       meals: 9,
       visa: false,
       tripGuide: true
@@ -18276,42 +18276,24 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
       activities: [
         {
           city: 'Da Nang',
-          title: 'Coastal Landmarks & Peninsula',
+          title: 'Mountains, Pagodas & Lantern Town',
           items: [
+            'Ba Na Hills scenic cable car ride to the mountain summit',
+            'Walk across the iconic Golden Bridge held by giant stone hands',
+            'Explore the charming French Village & enjoy rides at Fantasy Park',
             'Visit Linh Ung Pagoda & towering Lady Buddha Statue on Son Tra Peninsula',
+            'Traditional bamboo basket boat ride in the Coconut Forest',
+            'Lantern-lit walking tour of UNESCO-listed Hoi An Ancient Town',
             'Coastal leisure time for My Khe Beach, local cafes & Han Market'
           ]
         },
         {
-          city: 'Ba Na Hills',
-          title: 'Mountain Summit & Golden Bridge',
-          items: [
-            'Scenic cable car ride ascending to Ba Na Hills summit',
-            'Walk across the iconic Golden Bridge held by giant stone hands',
-            'Explore the charming French Village & enjoy rides at Fantasy Park'
-          ]
-        },
-        {
-          city: 'Hoi An',
-          title: 'Lantern Town & Coconut Forest',
-          items: [
-            'Traditional bamboo basket boat ride in the Coconut Forest',
-            'Lantern-lit walking tour of UNESCO-listed Hoi An Ancient Town'
-          ]
-        },
-        {
           city: 'Phu Quoc',
-          title: 'North Phu Quoc Wildlife & Theme Parks',
+          title: 'Wildlife, Theme Parks & Island Hopping',
           items: [
             'Vinpearl Safari open zoo & shared safari bus ride',
             'VinWonders Phu Quoc themed zones, rides, water park & Sea Shell Aquarium',
-            'Grand World Phu Quoc entrance & evening sightseeing'
-          ]
-        },
-        {
-          city: 'Hon Thom & Southern Islands',
-          title: 'Island Hopping, Cable Car & Water Park',
-          items: [
+            'Grand World Phu Quoc entrance & evening sightseeing',
             'Southern Islands Speedboat Tour covering Gam Ghi, Xuong & May Rut Islands',
             'Ride the world’s longest over-sea Hon Thom Cable Car',
             'Slides & water attractions at Aquatopia Water Park'
