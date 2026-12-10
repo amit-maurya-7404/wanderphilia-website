@@ -18590,8 +18590,10 @@ import { jaipurBestTimeBlog } from './jaipur-best-time-blog'
 import { jaipurReachBlog } from './jaipur-reach-blog'
 import { jaipurNightsStayBlog } from './jaipur-nights-stay-blog'
 import { jaipurGetAroundBlog } from './jaipur-get-around-blog'
+import { jaipurThingsToDoBlog } from './jaipur-things-to-do-blog'
 
 export const blogs: Blog[] = [
+  jaipurThingsToDoBlog,
   jaipurGetAroundBlog,
   jaipurNightsStayBlog,
   jaipurReachBlog,

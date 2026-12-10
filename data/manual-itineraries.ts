@@ -10090,6 +10090,245 @@ export const vietnamAmritaRevisedManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const vietnamAbhijeetManualItinerary: ManualItinerary = {
+  id: 'vietnam-abhijeet',
+  slug: 'vietnam-abhijeet',
+  title: '8 Days Vietnam Explorer Specially Curated for Mr. Abhijeet',
+  subtitle: '8D7N Sapa (Fansipan & Cat Cat), Da Nang (Ba Na Hills & Hoi An) & Phu Quoc (VinWonders & Island Tour)',
+  duration: '7 Nights / 8 Days | 06 Jan – 13 Jan',
+  numNights: 7,
+  numDays: 8,
+  dates: '06 Jan – 13 Jan',
+  route: 'Hanoi Airport → Sapa (2N) → Da Nang (3N) → Phu Quoc (2N)',
+  routeSummary: '2N Sapa | 3N Da Nang & Hoi An | 2N Phu Quoc',
+  destination: 'Vietnam',
+  travelStyle: '3-Star Curated Mountains, Heritage & Island Escape',
+  tripType: 'Customised Holiday (2 Adults)',
+  leadName: 'Mr. Abhijeet',
+  vehicleType: 'Shared Limousine Seater Car (Hanoi–Sapa) + Van Transfers + SIC Tours',
+  mealPlan: 'Daily Breakfast (Except Day 1) + Hoi An Local Dinner (Day 5) + Island Buffet Lunch (Day 7)',
+  heroImage: '/images/vietnam-highlights.png',
+  galleryImages: [
+    '/images/vietnam/fansipan-peak.jpg',
+    '/images/vietnam/sapa-catcat.jpg',
+    '/images/vietnam-highlights.png',
+    '/images/vietnam-beauty.png',
+    '/images/vietnam-best.png',
+    '/images/vietnam-wonders.png',
+    '/images/vietnam-dreamy.png'
+  ],
+  moments: [
+    'Fansipan Legend Peak (Roof of Indochina): Muong Hoa Mountain Train, Cable Car & Summit Funicular',
+    'Cat Cat Village Traditional Hmong Settlement & Cascading Waterfalls in Sapa',
+    'Ba Na Hills Scenic Cable Car, Iconic Golden Bridge, French Village & Fantasy Park',
+    'Linh Ung Pagoda (Lady Buddha), Coconut Forest Basket Boat Ride & Hoi An Lantern Walk with Dinner',
+    'VinWonders Phu Quoc & Grand World Exploration',
+    'Phu Quoc Island Speedboat Tour (Coral Park, May Rut Ngoai & Hon Roi) with Buffet Lunch',
+    'World’s Longest Sea-Crossing Hon Thom Cable Car, Aquatopia Water Park & Kiss Bridge at Sunset Town'
+  ],
+  highlights: [
+    '2N Sapa (Sapa Village Hotel) + 3N Da Nang (Sepon Blue Hotel) + 2N Phu Quoc (Nam Chau Stella Hotel)',
+    'Shared Limousine Seater Car (Hanoi Airport ↔ Sapa), Van Transfers & English-Speaking Guide',
+    'Fansipan Legend Peak (2-Way Train & Cable Car + 1-Way Uphill Funicular) & Cat Cat Village',
+    'SIC Ba Na Hills + Da Nang City Tour + Coconut Forest & Hoi An Ancient Town with Local Dinner',
+    'VinWonders Phu Quoc & Grand World Visit',
+    'SIC Island Tour by Speedboat + Hon Thom Cable Car + Kiss Bridge with Buffet Lunch'
+  ],
+  accommodations: [
+    { city: 'Sapa', nights: 2, hotelName: 'Sapa Village Hotel / Similar', roomCategory: 'Superior Room (3-Star)' },
+    { city: 'Da Nang', nights: 3, hotelName: 'Sepon Blue Hotel / Similar', roomCategory: 'Deluxe Room (3-Star)' },
+    { city: 'Phu Quoc', nights: 2, hotelName: 'Nam Chau Stella Hotel / Similar', roomCategory: 'Deluxe Room (3-Star)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '06 Jan',
+      title: 'Day 1 | 06 Jan — Hanoi Arrival & Scenic Drive to Sapa',
+      route: 'Hanoi Airport (HAN) → Sapa Hotel',
+      durationNote: 'Driver Only (~6 Hrs Drive by Shared Limousine)',
+      intro: '14:30: Upon arrival at Hanoi Airport, begin the scenic six-hour drive to Sapa by shared Limousine seater car. Transfer to the hotel for check-in (early check-in not included) and enjoy a brief rest.',
+      timeline: [
+        '14:30: Arrive at Hanoi Airport and begin the scenic 6-hour drive to Sapa by shared Limousine seater car.',
+        'Transfer to Sapa Village Hotel / Similar for check-in (early check-in not included) and enjoy a brief rest.',
+        'Overnight in Sapa.'
+      ],
+      stayLocation: 'Sapa (Sapa Village Hotel / Similar)',
+      image: '/images/vietnam/sapa-catcat.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: '07 Jan',
+      title: 'Day 2 | 07 Jan — Fansipan Legend Peak & Cat Cat Village',
+      route: 'Sapa → Muong Hoa Train → Fansipan Peak → Cat Cat Village → Sapa',
+      durationNote: 'Driver + Guide (Full Day)',
+      intro: 'After breakfast, ascend Fansipan Legend Peak — the "Roof of Indochina" — via the Muong Hoa mountain train, Fansipan cable car, and summit funicular, then visit Cat Cat Village.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Explore Fansipan Legend Peak, the “Roof of Indochina”: take the Muong Hoa mountain train (round-trip), scenic Fansipan cable car (round-trip), and summit funicular (one-way uphill).',
+        'Visit Cat Cat Village, a traditional Hmong settlement known for its wooden houses, cascading waterfalls, and traditional weaving.',
+        'Return to the hotel and enjoy your evening at leisure. Overnight in Sapa.'
+      ],
+      stayLocation: 'Sapa (Sapa Village Hotel / Similar)',
+      image: '/images/vietnam/fansipan-peak.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: '08 Jan',
+      title: 'Day 3 | 08 Jan — Sapa → Hanoi Airport → Da Nang Arrival',
+      route: 'Sapa → Noi Bai Airport (HAN) → Da Nang Airport (DAD) → Da Nang Hotel',
+      durationNote: 'Driver Only (Recommended Flight After 17:30)',
+      intro: '07:30: Check out from your hotel in Sapa and transfer to Noi Bai Airport by shared Limousine seater car for your flight to Da Nang (recommended after 17:30). Meet your driver at Da Nang Airport and check in.',
+      timeline: [
+        'Breakfast at the hotel.',
+        '07:30: Check out at the hotel in Sapa and transfer to Noi Bai Airport for your flight to Da Nang by shared Limousine seater car (recommended flight after 17:30; flight excluded).',
+        'Upon arrival at Da Nang Airport, meet your driver and check in at Sepon Blue Hotel / Similar (early check-in not included).',
+        'Evening free at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 4,
+      date: '09 Jan',
+      title: 'Day 4 | 09 Jan — Ba Na Hills & Da Nang City Bridges',
+      route: 'Da Nang → Ba Na Hills (Golden Bridge) → Da Nang Bridges & Han Market',
+      durationNote: 'SIC Tour (Full Day)',
+      intro: 'Following breakfast, depart for Ba Na Hills to ride the scenic cable car, walk the Golden Bridge, and explore French Village & Fantasy Park, followed by Da Nang’s iconic bridges.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views.',
+        'Visit the iconic Golden Bridge, explore the charming French Village, and enjoy attractions at Fantasy Park (Exclusions: Debay Wine Cellar, Wax Museum, Alpine Coaster, and 10D Movie).',
+        'Return to Da Nang and visit Han Bridge, Han Market, Dragon Bridge, and the romantic Love Bridge.',
+        'Return to the hotel and enjoy your evening at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam-highlights.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 5,
+      date: '10 Jan',
+      title: 'Day 5 | 10 Jan — Da Nang, Coconut Forest & Hoi An Ancient Town',
+      route: 'Da Nang → Linh Ung Pagoda → Coconut Forest → Hoi An → Da Nang',
+      durationNote: 'SIC Tour (With Local Dinner)',
+      intro: 'Explore Linh Ung Pagoda (Lady Buddha), take a basket boat ride in Coconut Forest, walk through lantern-lit Hoi An Ancient Town, and enjoy a local restaurant dinner before returning to Da Nang.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Visit Linh Ung Pagoda, home to the impressive Lady Buddha statue overlooking the sea.',
+        'Head to Coconut Forest for a traditional basket boat ride.',
+        'Explore Hoi An Ancient Town on a walking tour: Japanese Covered Bridge, Phuc Kien Assembly Hall, and Tan Ky Ancient House.',
+        'Stroll through the charming lantern-lit streets and riverside atmosphere, followed by dinner at a local restaurant on SIC tour.',
+        'Return to Da Nang in the evening and enjoy your leisure time. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam-beauty.png',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 6,
+      date: '11 Jan',
+      title: 'Day 6 | 11 Jan — Da Nang → Phu Quoc, VinWonders & Grand World',
+      route: 'Da Nang Airport → Phu Quoc Airport → VinWonders → Grand World → Hotel',
+      durationNote: 'Driver Only (Morning Arrival Recommended)',
+      intro: 'After breakfast, transfer to Da Nang Airport for your flight to Phu Quoc (recommended morning arrival). On arrival, explore VinWonders and Grand World before checking into your hotel.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Transfer to Da Nang Airport for the flight to Phu Quoc (should arrive Phu Quoc in the morning; flight excluded).',
+        'Upon arrival in Phu Quoc, transfer to explore VinWonders.',
+        'Continue the journey to Grand World (Tinh Hoa Show, Venice boat, and Teddy Bear Museum are not included).',
+        'Transfer to Nam Chau Stella Hotel / Similar for check-in (check-in available from 14:00; early check-in not included). Overnight in Phu Quoc.'
+      ],
+      stayLocation: 'Phu Quoc (Nam Chau Stella Hotel / Similar)',
+      image: '/images/vietnam-wonders.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 7,
+      date: '12 Jan',
+      title: 'Day 7 | 12 Jan — Phu Quoc Island Tour, Hon Thom Cable Car & Sunset Town',
+      route: 'Phu Quoc → Pearl Farm → Coral Park, May Rut & Hon Roi → Hon Thom → Sunset Town',
+      durationNote: 'SIC Tour (07:00–17:20 · Includes Buffet Lunch)',
+      intro: 'Spend a full day island hopping by speedboat across Coral Park, May Rut Ngoai, and Hon Roi Islands with buffet lunch, water park, the world’s longest sea-crossing cable car, and Kiss Bridge.',
+      timeline: [
+        'Breakfast at the hotel.',
+        '07:00 – 09:00: Pickup at hotel or meeting point; visit Phu Quoc’s premier Pearl Farm and shopping center (meeting point).',
+        '09:15: Arrive at the pier.',
+        '09:30 – 15:00: Board the speedboat to explore Coral Park (sea walking at your own expense), May Rut Ngoai Island (swimming, flycam recording, professional camera & SUP photography), and Hon Roi / Nom Island (natural coral reef snorkeling).',
+        '12:30 – 15:30: Speedboat transfer to Hon Thom, Buffet lunch, and enjoy the water park and theme park.',
+        '16:00 – 16:45: Experience the World’s Longest Sea-Crossing Cable Car.',
+        '16:45: Check-in at the romantic Kiss Bridge in Sunset Town.',
+        '17:20: Drop off at the hotel and end of the tour. Overnight in Phu Quoc.'
+      ],
+      stayLocation: 'Phu Quoc (Nam Chau Stella Hotel / Similar)',
+      image: '/images/vietnam-dreamy.png',
+      meals: 'Breakfast & Buffet Lunch'
+    },
+    {
+      day: 8,
+      date: '13 Jan',
+      title: 'Day 8 | 13 Jan — Departure from Phu Quoc',
+      route: 'Phu Quoc Hotel → Phu Quoc Airport (PQC)',
+      durationNote: 'Driver Only (Airport Transfer)',
+      intro: 'After breakfast and check-out (late check-out not included), transfer to the airport for your departure flight home.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Check-out from hotel (late check-out not included).',
+        'Transfer to the airport for your departure flight.'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/vietnam-best.png',
+      meals: 'Breakfast',
+      signOff: 'Wishing Mr. Abhijeet & partner an unforgettable Vietnam holiday with Wanderphilia! 🇻🇳✈️'
+    }
+  ],
+  inclusions: [
+    '7 Nights 3-Star Hotel Accommodation: 2N Sapa Village Hotel (Superior) + 3N Sepon Blue Hotel Da Nang (Deluxe) + 2N Nam Chau Stella Hotel Phu Quoc (Deluxe)',
+    'Transfer on Van & Shared Limousine Seater Car (Hanoi Airport ↔ Sapa)',
+    'Daily breakfast at the hotel (except Day 1)',
+    'Fansipan Legend Peak including 2-way Muong Hoa Train, 2-way Cable Car & 1-way uphill Funicular + Cat Cat Village',
+    'SIC Ba Na Hills tour (no lunch) & Da Nang bridges',
+    'SIC Linh Ung Pagoda, Coconut Forest basket boat ride & Hoi An Ancient Town with local dinner',
+    'VinWonders Phu Quoc & Grand World (Tinh Hoa Show, Venice boat & Teddy Bear Museum excluded)',
+    'SIC Island Tour by speedboat + Hon Thom Cable Car (with Buffet Lunch) + Kiss Bridge & Sunset Town',
+    'English-speaking guide as mentioned',
+    'Drinking water on tour (2 bottles/pax/day)',
+    'Government tax & service charge'
+  ],
+  exclusions: [
+    'All International & Domestic Flight tickets, and meals NOT mentioned',
+    'Compulsory tipping for driver and guide: 5 USD / 1 PAX / 1 DAY WITH TOUR GUIDE',
+    'Lunches (except Day 7 Buffet Lunch) & Dinners with transfer (except Day 5 Hoi An local dinner)',
+    'Vietnam E-Visa fees',
+    'Debay Wine Cellar, Wax Museum, Alpine Coaster & 10D Movie at Ba Na Hills; Tinh Hoa Show, Venice boat & Teddy Bear Museum at Grand World; Sea walking at Coral Park',
+    'Early check-in / late check-out & other items not mentioned (note: no rooms or services reserved at this stage)'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity & printed Vietnam E-Visa copy',
+    'Warm jacket / fleece & comfortable walking shoes for Sapa, Fansipan Peak & Ba Na Hills',
+    'Swimwear, quick-dry towel & flip-flops for Phu Quoc Island Tour & Aquatopia Water Park',
+    'Sunscreen, sunglasses, sun hat & power bank',
+    'USD / VND cash for compulsory driver & guide tipping (5 USD/pax/day with guide) & personal expenses'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 2,
+  kids: 0,
+  perAdultPrice: 61500,
+  baseAmount: 123000,
+  gstPercentage: 5,
+  gstAmount: 6150,
+  tcsPercentage: 2,
+  tcsAmount: 2460,
+  finalQuotationAmount: 131610,
+  childPricingNote: '3-Star Package: ₹61,500/- per person × 2 Adults = ₹1,23,000/- (+ 5% GST & 2% TCS applicable extra). Please note that no rooms or services have been reserved at this stage.',
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamAmritaManualItinerary: ManualItinerary = {
   id: 'vietnam-amrita',
   slug: 'vietnam-amrita',
@@ -11575,6 +11814,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'vietnam-10pax-senior-citizen': vietnamSunilVermaManualItinerary,
   'vietnam-senior-citizen': vietnamSunilVermaManualItinerary,
 
+  // Vietnam Mr. Abhijeet (8D7N Sapa, Da Nang & Phu Quoc, 06 Jan - 13 Jan, 2 Adults, 3-Star)
+  'vietnam-abhijeet': vietnamAbhijeetManualItinerary,
+  'abhijeet-vietnam': vietnamAbhijeetManualItinerary,
+  'vietnam-abhijeet-7n8d': vietnamAbhijeetManualItinerary,
+
   // Vietnam Mrs. Amrita (8D7N, 18 Dec - 26 Dec 2026, 3 Adults)
   'vietnam-amrita': vietnamAmritaManualItinerary,
   'mrs-amrita-vietnam': vietnamAmritaManualItinerary,
@@ -11607,6 +11851,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    vietnamAbhijeetManualItinerary,
     vietnamAmritaRevisedManualItinerary,
     kashmirNetraManualItinerary,
     vietnamPratikManualItinerary,
