@@ -52,11 +52,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
   }))
 
-  // Ensure internal team routes (sheet-itinerary, admin) and private client itinerary links are NEVER in sitemap
+  // Ensure internal team routes (sheet-itinerary, admin, sales, operations) and private client itinerary links are NEVER in sitemap
   return [...routeEntries, ...tripEntries, ...blogEntries, ...categoryEntries].filter(
     (e) =>
       !e.url.includes('/sheet-itinerary') &&
       !e.url.includes('/itinerary') &&
-      !e.url.includes('/admin')
+      !e.url.includes('/admin') &&
+      !e.url.includes('/sales') &&
+      !e.url.includes('/operations') &&
+      !e.url.includes('/ops')
   )
 }

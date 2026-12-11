@@ -65,6 +65,9 @@ export const metadata: Metadata = {
     apple: '/favicon.png',
   },
   manifest: '/site.webmanifest',
+  other: {
+    'business-profile-verification': '3Q4q4Q3R5wzQQGX-YtXNhWEa6MWhTbf67dFX-rrleoo',
+  },
 }
 
 export const viewport = {
