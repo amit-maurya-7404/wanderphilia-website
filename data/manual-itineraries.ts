@@ -10090,6 +10090,232 @@ export const vietnamAmritaRevisedManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const vietnamVaishnaviManualItinerary: ManualItinerary = {
+  id: 'vietnam-vaishnavi',
+  slug: 'vietnam-vaishnavi',
+  title: '7 Days Da Nang & Phu Quoc Family Escape Specially Curated for Mrs. Vaishnavi',
+  subtitle: '7D6N Da Nang, Ba Na Hills Golden Bridge, Hoi An, Phu Quoc, VinWonders & Island Hopping (10 June – 16 June)',
+  duration: '6 Nights / 7 Days | 10 June – 16 June',
+  numNights: 6,
+  numDays: 7,
+  dates: '10 June – 16 June',
+  route: 'Da Nang (3N) → Ba Na Hills → Hoi An → Phu Quoc (3N) → VinWonders & Island Tour',
+  routeSummary: '3N Da Nang | Ba Na Hills & Hoi An | 3N Phu Quoc',
+  destination: 'Vietnam',
+  travelStyle: '3-Star Curated Coastal & Island Family Escape',
+  tripType: 'Customised Family Holiday (4 Adults + 1 Child + 1 Infant)',
+  leadName: 'Mrs. Vaishnavi',
+  vehicleType: 'Van Transfers + SIC Coach & Express Speedboat Tours',
+  mealPlan: 'Daily Breakfast (Except Day 1) + Hoi An Dinner (Day 3) + Island Buffet Lunch (Day 6)',
+  heroImage: '/images/vietnam-highlights.png',
+  galleryImages: [
+    '/images/vietnam-highlights.png',
+    '/images/vietnam-beauty.png',
+    '/images/vietnam-best.png',
+    '/images/vietnam-wonders.png',
+    '/images/vietnam-dreamy.png',
+    '/images/vietnam/da-nang-coast.jpg'
+  ],
+  moments: [
+    'Ba Na Hills Scenic Cable Car, Iconic Golden Bridge, French Village & Fantasy Park',
+    'Linh Ung Pagoda (Lady Buddha), Coconut Forest Basket Boat Ride & Hoi An Lantern Walk with Dinner',
+    'Vinpearl Safari Open Zoo, VinWonders Theme & Water Park & Grand World Phu Quoc',
+    'Phu Quoc Speedboat Island Tour: Coral Park, May Rut Ngoai & Hon Roi Islands with Buffet Lunch',
+    'World’s Longest Sea-Crossing Hon Thom Cable Car, Water Park & Kiss Bridge at Sunset Town'
+  ],
+  highlights: [
+    '3N Da Nang (Sepon Blue Hotel – Deluxe) + 3N Phu Quoc (Night Sea Hotel – Superior Garden View)',
+    'Transfer on Van with English-Speaking Guide (As Mentioned)',
+    'SIC Ba Na Hills Standard Tour with Cable Car & Golden Bridge',
+    'SIC Linh Ung Pagoda, Coconut Forest Basket Boat & Hoi An Ancient Town with Local Dinner',
+    'VinWonders Phu Quoc, Vinpearl Safari & Grand World',
+    'SIC Island Tour by Speedboat + Hon Thom Cable Car & Aquatopia Water Park (With Buffet Lunch)'
+  ],
+  accommodations: [
+    { city: 'Da Nang', nights: 3, hotelName: 'Sepon Blue Hotel / Similar', roomCategory: 'Deluxe Room (3-Star)' },
+    { city: 'Phu Quoc', nights: 3, hotelName: 'Night Sea Hotel / Similar', roomCategory: 'Superior Garden View (3-Star)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '10 June',
+      title: 'Day 1 | 10 June — Da Nang Arrival',
+      route: 'Da Nang Airport (DAD) → Da Nang Hotel',
+      durationNote: 'Driver Only (Airport Transfer)',
+      intro: 'Upon arrival at Da Nang Airport, meet your driver and check in at the hotel (early check-in is not included). Evening free at leisure.',
+      timeline: [
+        'Upon arrival at Da Nang Airport, meet your driver.',
+        'Transfer to Sepon Blue Hotel / Similar and check in (early check-in is not included).',
+        'Evening: Free at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: '11 June',
+      title: 'Day 2 | 11 June — Ba Na Hills & Golden Bridge',
+      route: 'Da Nang → Ba Na Hills → Da Nang',
+      durationNote: 'SIC Tour (Full Day)',
+      intro: 'Following breakfast, depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views, Golden Bridge, French Village, and Fantasy Park.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views.',
+        'Visit the iconic Golden Bridge, explore the charming French Village, and enjoy the attractions at Fantasy Park (Exclusions: Debay Wine Cellar, Wax Museum, Alpine Coaster, and 10D Movie).',
+        'Return to Da Nang and enjoy your evening at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam-highlights.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: '12 June',
+      title: 'Day 3 | 12 June — Da Nang, Coconut Forest & Hoi An Ancient Town',
+      route: 'Da Nang → Linh Ung Pagoda → Coconut Forest → Hoi An → Da Nang',
+      durationNote: 'SIC Tour (With Local Dinner)',
+      intro: 'After breakfast, visit Linh Ung Pagoda (Lady Buddha), take a basket boat ride at Coconut Forest, explore lantern-lit Hoi An Ancient Town, and have dinner at a local restaurant.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Visit Linh Ung Pagoda, home to the impressive Lady Buddha statue overlooking the sea.',
+        'Continue to Coconut Forest to take a traditional basket boat ride.',
+        'Explore Hoi An Ancient Town on a walking tour, visiting the iconic Japanese Covered Bridge, Phuc Kien Assembly Hall, and Tan Ky Ancient House.',
+        'Stroll through the charming lantern-lit streets and riverside atmosphere, followed by dinner at a local restaurant.',
+        'Return to Da Nang in the evening and enjoy your leisure time. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Sepon Blue Hotel / Similar)',
+      image: '/images/vietnam-beauty.png',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 4,
+      date: '13 June',
+      title: 'Day 4 | 13 June — Da Nang to Phu Quoc Arrival',
+      route: 'Da Nang Hotel → Da Nang Airport → Phu Quoc Airport → Phu Quoc Hotel',
+      durationNote: 'Driver Only (Both Airport Transfers)',
+      intro: 'After breakfast, transfer to Da Nang Airport for your flight to Phu Quoc. Upon arrival in Phu Quoc, transfer to your hotel for check-in (early check-in not included).',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Transfer to Da Nang Airport for the flight to Phu Quoc (flight ticket excluded).',
+        'Upon arrival in Phu Quoc, transfer to Night Sea Hotel / Similar for check-in (early check-in not included).',
+        'Overnight in Phu Quoc.'
+      ],
+      stayLocation: 'Phu Quoc (Night Sea Hotel / Similar)',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 5,
+      date: '14 June',
+      title: 'Day 5 | 14 June — Vinpearl Safari, VinWonders & Grand World',
+      route: 'Phu Quoc Hotel → Vinpearl Safari → VinWonders → Grand World → Hotel',
+      durationNote: 'Driver Only (Full Day)',
+      intro: 'After breakfast, enjoy a full day exploring Phu Quoc’s top attractions: Vinpearl Safari, VinWonders Phu Quoc, and Grand World before returning to your hotel.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Explore Vinpearl Safari, including the open zoo and a shared safari bus ride through the semi-wild area.',
+        'Visit VinWonders Phu Quoc, featuring themed zones, exciting rides, a water park, and the Sea Shell Aquarium.',
+        'Discover Grand World, a vibrant entertainment and cultural complex (Tinh Hoa Show, Venice boat ride, and Teddy Bear Museum are excluded).',
+        'Return to the hotel after the tour. Overnight in Phu Quoc.'
+      ],
+      sections: [
+        {
+          title: 'Important Ticket Note:',
+          items: [
+            'Entrance tickets only; internal buggy rides, coin-operated games, Fast Pass, and other optional services are excluded.'
+          ]
+        }
+      ],
+      stayLocation: 'Phu Quoc (Night Sea Hotel / Similar)',
+      image: '/images/vietnam-wonders.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: '15 June',
+      title: 'Day 6 | 15 June — Phu Quoc Island Tour, Hon Thom Cable Car & Sunset Town',
+      route: 'Phu Quoc → Pearl Farm → Coral Park, May Rut & Hon Roi → Hon Thom → Sunset Town',
+      durationNote: 'SIC Tour (07:00–17:20 · Includes Buffet Lunch)',
+      intro: 'Board a speedboat to explore Coral Park, May Rut Ngoai Island, and Hon Roi Island, enjoy buffet lunch & Aquatopia Water Park at Hon Thom, ride the sea-crossing cable car, and visit Kiss Bridge.',
+      timeline: [
+        'Breakfast at the hotel.',
+        '07:00 – 09:00: Pick up guests at the hotel or meeting point; visit Phu Quoc’s premier Pearl Farm and shopping center (meeting point).',
+        '09:15: Arrive at the pier.',
+        '09:30 – 15:00: Board the speedboat to explore Coral Park (sea walking at your own expense), May Rut Ngoai Island (swimming, flycam recording, professional camera & SUP photography), and Hon Roi / Nom Island (natural coral reef snorkeling).',
+        '12:30 – 15:30: Speedboat transfer to Hon Thom, Buffet lunch, and enjoy the water park and theme park.',
+        '16:00 – 16:45: Experience the World’s Longest Sea-Crossing Cable Car.',
+        '16:45: Check-in at the romantic Kiss Bridge in Sunset Town.',
+        '17:20: Drop off at the hotel and end of the tour. Overnight in Phu Quoc.'
+      ],
+      stayLocation: 'Phu Quoc (Night Sea Hotel / Similar)',
+      image: '/images/vietnam-dreamy.png',
+      meals: 'Breakfast & Buffet Lunch'
+    },
+    {
+      day: 7,
+      date: '16 June',
+      title: 'Day 7 | 16 June — Departure from Phu Quoc',
+      route: 'Phu Quoc Hotel → Phu Quoc Airport (PQC)',
+      durationNote: 'Driver Only (Airport Transfer)',
+      intro: 'After breakfast and check-out (late check-out not included), transfer to the airport for your departure flight home.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'After check-out (late check-out not included), transfer to the airport for your departure flight.'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/vietnam-best.png',
+      meals: 'Breakfast',
+      signOff: 'Wishing Mrs. Vaishnavi & family a wonderful Da Nang & Phu Quoc holiday with Wanderphilia! 🇻🇳✈️'
+    }
+  ],
+  inclusions: [
+    '6 Nights 3-Star Hotel Accommodation: 3N Sepon Blue Hotel Da Nang (Deluxe) + 3N Night Sea Hotel Phu Quoc (Superior Garden View)',
+    'Transfer on Van',
+    'Daily breakfast at the hotel (except Day 1)',
+    'SIC Ba Na Hills standard tour (no lunch)',
+    'SIC Linh Ung Pagoda – Coconut Forest – Hoi An Ancient Town with local dinner',
+    'VinWonders Phu Quoc & Vinpearl Safari',
+    'Grand World (Tinh Hoa Show, Venice boat ride, and Teddy Bear Museum are excluded)',
+    'SIC Island Tour + Hon Thom Cable Car and Aquatopia Water Park (included buffet lunch)',
+    'English-speaking guide as mentioned',
+    'Drinking water on tour (2 bottles/pax/day)',
+    'Government tax & service charge'
+  ],
+  exclusions: [
+    'All Flight tickets, meals NOT mentioned',
+    'Tipping for driver and guide',
+    'Lunch (except Day 6 Buffet Lunch) & Dinner with transfer (except Day 3 Hoi An dinner)',
+    'Vietnam E-Visa fees',
+    'Debay Wine Cellar, Wax Museum, Alpine Coaster & 10D Movie at Ba Na Hills; Tinh Hoa Show, Venice boat ride & Teddy Bear Museum at Grand World; Sea walking at Coral Park',
+    'Infant expenses (1 year old infant is Free of Charge; any additional expenses covered directly by parents)',
+    'Early check-in / late check-out & other items not mentioned (note: no rooms or services reserved at this stage)'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity & printed Vietnam E-Visa copy',
+    'Printout of flight tickets & hotel vouchers',
+    'Swimwear, quick-dry towel, floaties & baby essentials for Aquatopia Water Park & Island Tour',
+    'Comfortable walking shoes & light jacket for Ba Na Hills & Hoi An Ancient Town',
+    'Sunscreen, sunglasses, sun hat & power bank'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 1,
+  perAdultPrice: 42500,
+  perKidPrice: 29500,
+  baseAmount: 199500,
+  gstPercentage: 5,
+  gstAmount: 9975,
+  tcsPercentage: 2,
+  tcsAmount: 3990,
+  finalQuotationAmount: 213465,
+  childPricingNote: '4 Adults × ₹42,500/- = ₹1,70,000/- + 1 Child (7 yrs, no extra bed) × ₹29,500/- + 1 Infant (1 yr, no extra bed) Free of Charge (infant expenses covered directly by parents). Total Base = ₹1,99,500/- (+ 5% GST & 2% TCS extra). Note: No rooms or services reserved at this stage.',
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamAbhijeetManualItinerary: ManualItinerary = {
   id: 'vietnam-abhijeet',
   slug: 'vietnam-abhijeet',
@@ -11814,6 +12040,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'vietnam-10pax-senior-citizen': vietnamSunilVermaManualItinerary,
   'vietnam-senior-citizen': vietnamSunilVermaManualItinerary,
 
+  // Vietnam Mrs. Vaishnavi (7D6N Da Nang & Phu Quoc, 10 June - 16 June, 4 Adults + 1 Child + 1 Infant, 3-Star)
+  'vietnam-vaishnavi': vietnamVaishnaviManualItinerary,
+  'vaishnavi-vietnam': vietnamVaishnaviManualItinerary,
+  'vietnam-vaishnavi-6n7d': vietnamVaishnaviManualItinerary,
+
   // Vietnam Mr. Abhijeet (8D7N Sapa, Da Nang & Phu Quoc, 06 Jan - 13 Jan, 2 Adults, 3-Star)
   'vietnam-abhijeet': vietnamAbhijeetManualItinerary,
   'abhijeet-vietnam': vietnamAbhijeetManualItinerary,
@@ -11851,6 +12082,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    vietnamVaishnaviManualItinerary,
     vietnamAbhijeetManualItinerary,
     vietnamAmritaRevisedManualItinerary,
     kashmirNetraManualItinerary,

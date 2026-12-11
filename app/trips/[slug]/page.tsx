@@ -1285,6 +1285,16 @@ export default function CatchAllTripDetailPage({ params }: PageProps = {}) {
     }
   }, [activeTab, trip?.itinerary])
 
+  const manualItinerary = (!loadingDynamic && !loadingDestination && !trip && !destination && slug)
+    ? getManualItinerary(slug)
+    : null
+
+  useEffect(() => {
+    if (manualItinerary && slug) {
+      router.replace(`/itinerary/${slug}`)
+    }
+  }, [manualItinerary, slug, router])
+
   if (!slug) return null
   if ((loadingDynamic || loadingDestination) && !trip && !destination) {
     return (
@@ -1303,12 +1313,15 @@ export default function CatchAllTripDetailPage({ params }: PageProps = {}) {
   }
 
   // If this slug is a Manual / Customized Proposal Itinerary, redirect to /itinerary/[slug]
-  if (!trip && !destination && slug) {
-    const manual = getManualItinerary(slug);
-    if (manual) {
-      router.replace(`/itinerary/${slug}`);
-      return null;
-    }
+  if (manualItinerary) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-white">
+        <div className="flex flex-col items-center gap-3">
+          <div className="w-10 h-10 border-4 border-[#ff5d09] border-t-transparent rounded-full animate-spin" />
+          <p className="text-sm font-medium text-slate-600">Opening itinerary...</p>
+        </div>
+      </div>
+    )
   }
 
   if (!trip) return notFound()
