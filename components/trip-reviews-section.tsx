@@ -1,8 +1,8 @@
 'use client'
 
-import { useEffect, useState, useMemo } from 'react'
+import { useEffect, useState, useMemo, useRef } from 'react'
 import { ReviewCard } from '@/components/review-card'
-import { Star, MessageSquare, Compass, Loader2 } from 'lucide-react'
+import { Star, MessageSquare, Loader2, ChevronLeft, ChevronRight } from 'lucide-react'
 
 interface ReviewItem {
   _id: string
@@ -28,6 +28,13 @@ export function TripReviewsSection({ tripSlug, categoryId, darkTheme = false }: 
   const [reviews, setReviews] = useState<ReviewItem[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
+  const scrollRef = useRef<HTMLDivElement>(null)
+
+  const scrollReviews = (direction: 'left' | 'right') => {
+    if (!scrollRef.current) return
+    const amount = direction === 'left' ? -380 : 380
+    scrollRef.current.scrollBy({ left: amount, behavior: 'smooth' })
+  }
 
   useEffect(() => {
     async function fetchReviews() {
@@ -62,7 +69,7 @@ export function TripReviewsSection({ tripSlug, categoryId, darkTheme = false }: 
 
     const avgRating = (displayList.reduce((sum, r) => sum + r.rating, 0) / displayList.length).toFixed(1)
     const totalReviews = displayList.length
-    const displayReviews = displayList.slice(0, 6)
+    const displayReviews = displayList.slice(0, 12)
 
     return {
       avgRating,
@@ -142,16 +149,47 @@ export function TripReviewsSection({ tripSlug, categoryId, darkTheme = false }: 
             </a>
           </div>
         ) : (
-          /* Reviews Grid */
+          /* Horizontal Scrollable Reviews */
           <div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {reviewStats.displayReviews.map((review) => (
-                <ReviewCard key={review._id} {...review} darkTheme={darkTheme} />
-              ))}
+            <div className="relative">
+              {reviewStats.displayReviews.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => scrollReviews('left')}
+                    aria-label="Scroll reviews left"
+                    className={`hidden md:flex absolute -left-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full items-center justify-center shadow-lg border transition cursor-pointer ${darkTheme ? 'bg-slate-900/90 border-slate-700 text-white hover:bg-slate-800' : 'bg-white/95 border-slate-200 text-slate-800 hover:bg-slate-50'}`}
+                  >
+                    <ChevronLeft size={20} />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => scrollReviews('right')}
+                    aria-label="Scroll reviews right"
+                    className={`hidden md:flex absolute -right-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full items-center justify-center shadow-lg border transition cursor-pointer ${darkTheme ? 'bg-slate-900/90 border-slate-700 text-white hover:bg-slate-800' : 'bg-white/95 border-slate-200 text-slate-800 hover:bg-slate-50'}`}
+                  >
+                    <ChevronRight size={20} />
+                  </button>
+                </>
+              )}
+
+              <div
+                ref={scrollRef}
+                className="flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory scrollbar-hide"
+              >
+                {reviewStats.displayReviews.map((review) => (
+                  <div
+                    key={review._id}
+                    className="w-[85%] sm:w-[48%] lg:w-[32%] shrink-0 snap-start"
+                  >
+                    <ReviewCard {...review} darkTheme={darkTheme} />
+                  </div>
+                ))}
+              </div>
             </div>
 
             {/* General platform ratings footer section */}
-            <div className={`mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 pt-10 border-t ${darkTheme ? 'border-slate-800/80' : 'border-slate-100'} max-w-4xl mx-auto`}>
+            <div className={`mt-12 grid grid-cols-3 gap-3 sm:gap-6 pt-10 border-t ${darkTheme ? 'border-slate-800/80' : 'border-slate-100'} max-w-4xl mx-auto`}>
               {[
                 { name: 'Google', rating: '4.9', reviews: 234, color: 'text-red-500', bgColor: darkTheme ? 'bg-slate-900 border-slate-800' : 'bg-red-50/30 border-red-100/60' },
                 { name: 'Facebook', rating: '4.8', reviews: 156, color: 'text-blue-400', bgColor: darkTheme ? 'bg-slate-900 border-slate-800' : 'bg-blue-50/30 border-blue-100/60' },

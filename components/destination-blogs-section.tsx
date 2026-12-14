@@ -1,9 +1,9 @@
 'use client'
 
-import { useState, useEffect, useMemo } from 'react'
+import { useState, useEffect, useMemo, useRef } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { Calendar, Clock, ArrowRight, BookOpen, Sparkles, ChevronRight } from 'lucide-react'
+import { Calendar, Clock, ArrowRight, BookOpen, ChevronLeft, ChevronRight } from 'lucide-react'
 import type { DbBlog } from '@/lib/blogs-db'
 import { blogs as staticBlogs } from '@/lib/data'
 import { isBlogForDestination } from '@/lib/blog-destination'
@@ -32,6 +32,13 @@ export function DestinationBlogsSection({
     return (staticBlogs as unknown as DbBlog[]) || []
   })
   const [loading, setLoading] = useState(false)
+  const scrollRef = useRef<HTMLDivElement>(null)
+
+  const scrollBlogs = (direction: 'left' | 'right') => {
+    if (!scrollRef.current) return
+    const amount = direction === 'left' ? -380 : 380
+    scrollRef.current.scrollBy({ left: amount, behavior: 'smooth' })
+  }
 
   useEffect(() => {
     let isMounted = true
@@ -106,23 +113,48 @@ export function DestinationBlogsSection({
           </Link>
         </div>
 
-        {/* Blog Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-          {destinationBlogs.map((blog) => {
-            const formattedDate = blog.date
-              ? new Date(blog.date).toLocaleDateString('en-US', {
-                  year: 'numeric',
-                  month: 'short',
-                  day: 'numeric',
-                })
-              : 'Recent Guide'
-
-            return (
-              <Link
-                key={blog.id || blog.slug}
-                href={`/blog/${blog.slug}`}
-                className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-slate-200/90 hover:border-orange-300 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 h-full shadow-2xs"
+        {/* Horizontal Scrollable Blog Cards */}
+        <div className="relative">
+          {destinationBlogs.length > 1 && (
+            <>
+              <button
+                type="button"
+                onClick={() => scrollBlogs('left')}
+                aria-label="Scroll guides left"
+                className="hidden md:flex absolute -left-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/95 border border-slate-200 text-slate-800 hover:bg-slate-50 items-center justify-center shadow-lg transition cursor-pointer"
               >
+                <ChevronLeft size={20} />
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollBlogs('right')}
+                aria-label="Scroll guides right"
+                className="hidden md:flex absolute -right-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/95 border border-slate-200 text-slate-800 hover:bg-slate-50 items-center justify-center shadow-lg transition cursor-pointer"
+              >
+                <ChevronRight size={20} />
+              </button>
+            </>
+          )}
+
+          <div
+            ref={scrollRef}
+            className="flex gap-5 sm:gap-6 overflow-x-auto pb-4 snap-x snap-mandatory scrollbar-hide"
+          >
+            {destinationBlogs.map((blog) => {
+              const formattedDate = blog.date
+                ? new Date(blog.date).toLocaleDateString('en-US', {
+                    year: 'numeric',
+                    month: 'short',
+                    day: 'numeric',
+                  })
+                : 'Recent Guide'
+
+              return (
+                <Link
+                  key={blog.id || blog.slug}
+                  href={`/blog/${blog.slug}`}
+                  className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-slate-200/90 hover:border-orange-300 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 shadow-2xs w-[82%] sm:w-[46%] lg:w-[31.5%] shrink-0 snap-start"
+                >
                 {/* Image */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                   <Image
@@ -180,8 +212,9 @@ export function DestinationBlogsSection({
                   </div>
                 </div>
               </Link>
-            )
-          })}
+              )
+            })}
+          </div>
         </div>
       </div>
     </section>
