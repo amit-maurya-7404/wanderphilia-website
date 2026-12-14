@@ -227,8 +227,10 @@ export async function POST(req: NextRequest) {
       Number(matchedItinerary?.finalQuotationAmount || 0) ||
       paidAmount;
 
-    // Fetch existing Zoho Lead advance if any
+    // Fetch existing Zoho Lead advance & travel dates if any
     let existingAdvance = 0;
+    let leadStartDate = '';
+    let leadEndDate = '';
     if (zohoLeadId) {
       try {
         const token = await getZohoAccessToken();
@@ -241,6 +243,8 @@ export async function POST(req: NextRequest) {
           const rawLead = leadJson?.data?.[0];
           if (rawLead) {
             existingAdvance = Number(rawLead.Advance_Amount_Paid || 0);
+            leadStartDate = String(rawLead.Travel_Start_Date || '').trim();
+            leadEndDate = String(rawLead.Travel_End_Date || '').trim();
           }
         }
       } catch {}
@@ -324,8 +328,18 @@ export async function POST(req: NextRequest) {
       customerMobile: customerMobile || undefined,
       customerEmail: customerEmail || undefined,
       destination: matchedItinerary?.destination || destination,
-      travelStartDate: matchedItinerary?.travelStartDate || '',
-      travelEndDate: matchedItinerary?.travelEndDate || '',
+      travelStartDate:
+        matchedItinerary?.travelStartDate ||
+        matchedItinerary?.leadDetails?.travelStartDate ||
+        matchedItinerary?.rawZohoData?.Travel_Start_Date ||
+        leadStartDate ||
+        '',
+      travelEndDate:
+        matchedItinerary?.travelEndDate ||
+        matchedItinerary?.leadDetails?.travelEndDate ||
+        matchedItinerary?.rawZohoData?.Travel_End_Date ||
+        leadEndDate ||
+        '',
       duration: matchedItinerary?.duration || `${matchedItinerary?.noOfNights || 4} Nights / ${matchedItinerary?.noOfDays || 5} Days`,
       noOfDays: transportDays,
       noOfNights: Number(matchedItinerary?.noOfNights || 4),
