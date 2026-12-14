@@ -2229,9 +2229,39 @@ export async function pushOperationsToZohoFinance(
       }
     }
 
-    const vendorLookup = (booking.transport?.vendorId && /^\d+$/.test(String(booking.transport.vendorId)))
+    let vendorLookup: { id: string } | null = (booking.transport?.vendorId && /^\d+$/.test(String(booking.transport.vendorId)))
       ? { id: String(booking.transport.vendorId) }
       : null;
+
+    if (!vendorLookup && booking.transport?.vendorName && String(booking.transport.vendorName).trim()) {
+      const targetVendorName = String(booking.transport.vendorName).trim();
+      try {
+        const vSearchRes = await fetch(
+          getZohoApiUrl(`/crm/v3/Vendors/search?criteria=(Vendor_Name:equals:${encodeURIComponent(targetVendorName)})`),
+          { headers: { Authorization: `Zoho-oauthtoken ${accessToken}` }, cache: 'no-store' }
+        );
+        if (vSearchRes.ok && vSearchRes.status !== 204) {
+          const vJson = await vSearchRes.json();
+          if (vJson?.data?.[0]?.id) {
+            vendorLookup = { id: String(vJson.data[0].id) };
+          }
+        }
+        if (!vendorLookup) {
+          const vCreateRes = await fetch(getZohoApiUrl('/crm/v3/Vendors'), {
+            method: 'POST',
+            headers: { Authorization: `Zoho-oauthtoken ${accessToken}`, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ data: [{ Vendor_Name: targetVendorName }] }),
+          });
+          if (vCreateRes.ok) {
+            const cJson = await vCreateRes.json();
+            const newVId = cJson?.data?.[0]?.details?.id;
+            if (newVId) vendorLookup = { id: String(newVId) };
+          }
+        }
+      } catch (venErr) {
+        console.warn('[Finance vendor resolve/create warn]:', venErr);
+      }
+    }
 
     const vehicleDetails = {
       vehicleLookup,
