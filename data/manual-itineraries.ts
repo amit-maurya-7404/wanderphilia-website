@@ -10094,11 +10094,11 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
   id: 'vietnam-shashwat',
   slug: 'vietnam-shashwat',
   title: '7 Days Da Nang & Phu Quoc Family Escape Specially Curated for Mr. Shashwat',
-  subtitle: '7D6N Da Nang, Ba Na Hills Golden Bridge, Hoi An, Phu Quoc, VinWonders & Island Tour (06 Jan – 12 Jan)',
-  duration: '6 Nights / 7 Days | 06 Jan – 12 Jan',
+  subtitle: '7D6N Da Nang, Ba Na Hills Golden Bridge, Hoi An, Phu Quoc, VinWonders & Island Tour (09 Jan – 15 Jan)',
+  duration: '6 Nights / 7 Days | 09 Jan – 15 Jan',
   numNights: 6,
   numDays: 7,
-  dates: '06 Jan – 12 Jan',
+  dates: '09 Jan – 15 Jan',
   route: 'Da Nang (3N) → Ba Na Hills → Hoi An → Phu Quoc (3N) → VinWonders & Island Tour',
   routeSummary: '3N Da Nang | Ba Na Hills & Hoi An | 3N Phu Quoc',
   destination: 'Vietnam',
@@ -10184,8 +10184,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
   dayPlans: [
     {
       day: 1,
-      date: '06 Jan',
-      title: 'Day 1 | 06 Jan — Da Nang Arrival',
+      date: '09 Jan',
+      title: 'Day 1 | 09 Jan — Da Nang Arrival',
       route: 'Da Nang Airport (DAD) → Da Nang Hotel',
       durationNote: 'Driver Only (Airport Transfer)',
       intro: 'Upon arrival at Da Nang Airport, meet your driver and check in at your hotel (early check-in is not included). Evening free at leisure.',
@@ -10200,8 +10200,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
     },
     {
       day: 2,
-      date: '07 Jan',
-      title: 'Day 2 | 07 Jan — Ba Na Hills & Golden Bridge',
+      date: '10 Jan',
+      title: 'Day 2 | 10 Jan — Ba Na Hills & Golden Bridge',
       route: 'Da Nang → Ba Na Hills → Da Nang',
       durationNote: 'SIC Tour (Full Day)',
       intro: 'Following breakfast, depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views, Golden Bridge, French Village, and Fantasy Park.',
@@ -10217,8 +10217,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
     },
     {
       day: 3,
-      date: '08 Jan',
-      title: 'Day 3 | 08 Jan — Da Nang, Coconut Forest & Hoi An Ancient Town',
+      date: '11 Jan',
+      title: 'Day 3 | 11 Jan — Da Nang, Coconut Forest & Hoi An Ancient Town',
       route: 'Da Nang → Linh Ung Pagoda → Coconut Forest → Hoi An → Da Nang',
       durationNote: 'SIC Tour (With Local Dinner)',
       intro: 'After breakfast, visit Linh Ung Pagoda (Lady Buddha), take a basket boat ride at Coconut Forest, walk through lantern-lit Hoi An Ancient Town, and have a local dinner on SIC tour.',
@@ -10236,8 +10236,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
     },
     {
       day: 4,
-      date: '09 Jan',
-      title: 'Day 4 | 09 Jan — Da Nang to Phu Quoc Arrival',
+      date: '12 Jan',
+      title: 'Day 4 | 12 Jan — Da Nang to Phu Quoc Arrival',
       route: 'Da Nang Hotel → Da Nang Airport → Phu Quoc Airport → Phu Quoc Hotel',
       durationNote: 'Driver Only (Both Airport Transfers)',
       intro: 'After breakfast, transfer to Da Nang Airport for your flight to Phu Quoc. Upon arrival in Phu Quoc, transfer to your hotel for check-in (early check-in not included).',
@@ -10253,8 +10253,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
     },
     {
       day: 5,
-      date: '10 Jan',
-      title: 'Day 5 | 10 Jan — Vinpearl Safari, VinWonders & Grand World',
+      date: '13 Jan',
+      title: 'Day 5 | 13 Jan — Vinpearl Safari, VinWonders & Grand World',
       route: 'Phu Quoc Hotel → Vinpearl Safari → VinWonders → Grand World → Hotel',
       durationNote: 'Driver Only (Full Day)',
       intro: 'After breakfast, enjoy a full day exploring Phu Quoc’s top attractions: Vinpearl Safari, VinWonders Phu Quoc, and Grand World before returning to your hotel.',
@@ -10279,8 +10279,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
     },
     {
       day: 6,
-      date: '11 Jan',
-      title: 'Day 6 | 11 Jan — Phu Quoc Island Tour, Hon Thom Cable Car & Sunset Town',
+      date: '14 Jan',
+      title: 'Day 6 | 14 Jan — Phu Quoc Island Tour, Hon Thom Cable Car & Sunset Town',
       route: 'Phu Quoc → Gam Ghi, Xuong & May Rut Islands → Hon Thom → Sunset Town',
       durationNote: 'SIC Tour (08:00 AM · Includes Buffet Lunch)',
       intro: 'Embark on a joining speedboat tour to Gam Ghi, Xuong, and May Rut Islands, enjoy a buffet lunch on Hon Thom Island, ride the over-sea cable car to Aquatopia Water Park, and visit Kiss Bridge.',
@@ -10298,8 +10298,8 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
     },
     {
       day: 7,
-      date: '12 Jan',
-      title: 'Day 7 | 12 Jan — Departure from Phu Quoc',
+      date: '15 Jan',
+      title: 'Day 7 | 15 Jan — Departure from Phu Quoc',
       route: 'Phu Quoc Hotel → Phu Quoc Airport (PQC)',
       durationNote: 'Driver Only (Airport Transfer)',
       intro: 'After check-out (late check-out not included), transfer privately to the airport for your departure flight home.',
@@ -12310,7 +12310,7 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'vietnam-10pax-senior-citizen': vietnamSunilVermaManualItinerary,
   'vietnam-senior-citizen': vietnamSunilVermaManualItinerary,
 
-  // Vietnam Mr. Shashwat (7D6N Da Nang & Phu Quoc, 06 Jan - 12 Jan, 4 Adults + 2 Kids: 5 yrs & 1 yr, 3-Star & 4-Star Options)
+  // Vietnam Mr. Shashwat (7D6N Da Nang & Phu Quoc, 09 Jan - 15 Jan, 4 Adults + 2 Kids: 5 yrs & 1 yr, 3-Star & 4-Star Options)
   'vietnam-shashwat': vietnamShashwatManualItinerary,
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
