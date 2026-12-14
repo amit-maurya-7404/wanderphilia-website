@@ -10823,3 +10823,22 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
     ]
   }
 ];
+
+export interface Blog {
+  id: string
+  title: string
+  seoTitle?: string
+  slug: string
+  image: string
+  excerpt: string
+  author: string
+  date: string
+  lastUpdated?: string
+  category: string
+  destination?: string
+  content: string
+  contentHtml?: string
+  readTime: number
+}
+
+export const blogs: Blog[] = [];
