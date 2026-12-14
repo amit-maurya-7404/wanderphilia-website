@@ -284,13 +284,13 @@ const resolveCategory = (id: string, defaultPrice: number = 15000): CategorySlid
 
 // 1. New Year in India destinations
 const indiaDestinations: CategorySliderCardProps[] = useMemo(() => {
-  const allowed = ['rajasthan', 'meghalaya', 'spiti', 'kashmir', 'himachal', 'sikkim', 'leh-ladakh']
+  const allowed = ['rajasthan', 'spiti', 'himachal', 'meghalaya', 'kashmir', 'sikkim', 'leh-ladakh']
   return allowed.map((id) => resolveCategory(id, 15000))
 }, [allCategories, combinedTrips])
 
 // 2. International New Year Trips destinations
 const internationalDestinations: CategorySliderCardProps[] = useMemo(() => {
-  const allowed = ['bhutan', 'thailand', 'sri-lanka', 'singapore', 'vietnam', 'bali', 'nepal', 'indonesia', 'japan']
+  const allowed = ['vietnam', 'thailand', 'bhutan', 'singapore', 'bali', 'sri-lanka']
   return allowed.map((id) => resolveCategory(id, 25000))
 }, [allCategories, combinedTrips])
 

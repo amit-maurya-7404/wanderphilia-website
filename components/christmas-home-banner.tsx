@@ -202,19 +202,19 @@ export function ChristmasHomeBanner() {
       .filter((d) => d.tripCount > 0 || featuredHolidayDestIds.includes(d.id))
       .sort((a, b) => {
         const priorityOrder = [
+          'vietnam',
+          'thailand',
           'rajasthan',
-          'meghalaya',
           'spiti',
-          'kashmir',
           'himachal',
+          'bhutan',
+          'meghalaya',
+          'kashmir',
           'sikkim',
           'leh-ladakh',
-          'bhutan',
-          'thailand',
-          'sri-lanka',
           'singapore',
-          'vietnam',
           'bali',
+          'sri-lanka',
         ]
         const aIdx = priorityOrder.indexOf(a.id)
         const bIdx = priorityOrder.indexOf(b.id)

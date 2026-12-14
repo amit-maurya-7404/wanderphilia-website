@@ -4,8 +4,8 @@ import { useState, useEffect, useMemo } from 'react'
 import { useRouter } from 'next/navigation'
 import { MapPin, Search, ChevronLeft, ChevronRight, Star } from 'lucide-react'
 import { getAllCategories } from '@/lib/trip-categories'
-import { trips } from '@/lib/data'
-import { getPageSectionMapping } from '@/lib/section-mappings'
+import type { Trip } from '@/lib/data'
+import { useAllTrips, filterTripsByCategory } from '@/lib/use-dynamic-trips'
 import { TripCard } from '@/components/trip-card'
 import { HeroSearchDialog } from './hero-search-dialog'
 import Link from 'next/link'
@@ -22,14 +22,19 @@ export function MobileHeroSection() {
         { _id: '5', title: "Vietnam Wonders Cruise", image: '/images/mobile-hero-vietnam-cruise.png', link: '/trips/vietnam' }
     ])
 
+    const allTrips = useAllTrips()
     const categories = useMemo(() => getAllCategories(), [])
-    const featuredTripIds = useMemo(() => getPageSectionMapping('featured'), [])
 
     const featuredCards = useMemo(() => {
-        return featuredTripIds
-            .map(id => trips.find(trip => trip.id === id))
-            .filter((trip): trip is typeof trips[number] => Boolean(trip))
-    }, [featuredTripIds])
+        const seenIds = new Set<string>()
+        return categories
+            .map(cat => filterTripsByCategory(allTrips, cat.id)[0])
+            .filter((trip): trip is Trip => {
+                if (!trip || seenIds.has(trip.id)) return false
+                seenIds.add(trip.id)
+                return true
+            })
+    }, [categories, allTrips])
 
     const router = useRouter()
 
