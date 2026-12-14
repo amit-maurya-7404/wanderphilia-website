@@ -6,12 +6,13 @@ import Image from 'next/image'
 import { Navbar } from '@/components/navbar'
 import { Footer } from '@/components/footer'
 import { TripCard } from '@/components/trip-card'
-import { trips } from '@/lib/data'
+import { useAllTrips, filterTripsByCategory } from '@/lib/use-dynamic-trips'
 import { Button } from '@/components/ui/button'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { getAllCategories } from '@/lib/trip-categories'
 
 export default function TripsPage() {
+  const allTrips = useAllTrips()
   const searchParams = useSearchParams()
   const router = useRouter()
   const [selectedCategory, setSelectedCategory] = useState<string>('All')
@@ -136,7 +137,7 @@ export default function TripsPage() {
 
   // Filter trips by category and type
   const filteredTrips = useMemo(() => {
-    let filtered = trips
+    let filtered = allTrips
 
     // Filter by type (India/International)
     if (selectedType !== 'All') {
@@ -145,11 +146,11 @@ export default function TripsPage() {
 
     // Filter by category
     if (selectedCategory !== 'All') {
-      filtered = filtered.filter(trip => trip.category === selectedCategory)
+      filtered = filterTripsByCategory(filtered, selectedCategory)
     }
 
     return filtered
-  }, [selectedCategory, selectedType])
+  }, [allTrips, selectedCategory, selectedType])
 
   // Display logic: show 2 cards initially, all if showAllCards is true
   const displayedTrips = useMemo(() => {

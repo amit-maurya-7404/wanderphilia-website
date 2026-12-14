@@ -1,18 +1,12 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { trips, getLowestPriceForTrips } from '@/lib/data'
+import { Trip, getLowestPriceForTrips } from '@/lib/data'
 import { sectionMappings } from '@/lib/section-mappings'
+import { useAllTrips, filterTripsByCategory } from '@/lib/use-dynamic-trips'
 
-function getCheapestPriceForCategory(categoryId: string, fallbackPrice: number): number {
-  const mapping = sectionMappings[categoryId];
-  if (!mapping || !mapping.available) return fallbackPrice;
-  const activeTrips = trips.filter(t =>
-    mapping.available.includes(t.id) &&
-    (t.category?.toLowerCase() === categoryId ||
-      t.destination?.toLowerCase().includes(categoryId) ||
-      t.region?.toLowerCase() === categoryId)
-  );
+function getCheapestPriceForCategory(allTrips: Trip[], categoryId: string, fallbackPrice: number): number {
+  const activeTrips = filterTripsByCategory(allTrips, categoryId);
   const price = getLowestPriceForTrips(activeTrips);
   return price > 0 ? price : fallbackPrice;
 }
@@ -25,12 +19,11 @@ interface TripTypeCardProps {
   image: string
   region?: string
   price: number
+  tripCount: number
 }
 
-function RegionCard({ title, image, price, region }: TripTypeCardProps) {
+function RegionCard({ title, image, price, region, tripCount }: TripTypeCardProps) {
   const categoryId = (region || title).toLowerCase().replace(/\s+/g, '-')
-  const mapping = sectionMappings[categoryId]
-  const tripCount = mapping?.available?.length || 0
 
   return (
     <Link href={`/trips/${categoryId}`} target="_blank" rel="noopener noreferrer" className="block w-full">
@@ -79,6 +72,7 @@ function RegionCard({ title, image, price, region }: TripTypeCardProps) {
 }
 
 export function InternationalTripsSection() {
+  const allTrips = useAllTrips()
   const [isMobile, setIsMobile] = useState(false)
   const [cardsPerView, setCardsPerView] = useState(4)
   const [index, setIndex] = useState(0)
@@ -99,12 +93,19 @@ export function InternationalTripsSection() {
     setIndex(0)
   }, [cardsPerView])
 
+  const getCount = (categoryId: string) => {
+    const liveCount = filterTripsByCategory(allTrips, categoryId).length
+    if (liveCount > 0) return liveCount
+    return sectionMappings[categoryId]?.available?.length || 0
+  }
+
   const internationalRegions = [
-    { title: 'Bhutan', region: 'Bhutan', image: '/images/Bhutan_cat.jpg', price: getCheapestPriceForCategory('bhutan', 109900) },
-    { title: 'Vietnam', region: 'Vietnam', image: '/images/vietnam.png', price: getCheapestPriceForCategory('vietnam', 32999) },
-    { title: 'Thailand', region: 'Thailand', image: '/images/thailand.jpg', price: getCheapestPriceForCategory('thailand', 99900) },
-    { title: 'Singapore', region: 'Singapore', image: '/images/singapore.png', price: getCheapestPriceForCategory('singapore', 49900) },
-    { title: 'Bali', region: 'Bali', image: '/images/bali.jpg', price: getCheapestPriceForCategory('bali', 23999) },
+    { title: 'Vietnam', region: 'Vietnam', image: '/images/vietnam.png', price: getCheapestPriceForCategory(allTrips, 'vietnam', 32999), tripCount: getCount('vietnam') },
+    { title: 'Thailand', region: 'Thailand', image: '/images/thailand.jpg', price: getCheapestPriceForCategory(allTrips, 'thailand', 99900), tripCount: getCount('thailand') },
+    { title: 'Bhutan', region: 'Bhutan', image: '/images/Bhutan_cat.jpg', price: getCheapestPriceForCategory(allTrips, 'bhutan', 109900), tripCount: getCount('bhutan') },
+    { title: 'Singapore', region: 'Singapore', image: '/images/singapore.png', price: getCheapestPriceForCategory(allTrips, 'singapore', 49900), tripCount: getCount('singapore') },
+    { title: 'Bali', region: 'Bali', image: '/images/bali.jpg', price: getCheapestPriceForCategory(allTrips, 'bali', 23999), tripCount: getCount('bali') },
+    { title: 'Sri Lanka', region: 'Sri Lanka', image: '/images/srilanka/hero.jpg', price: getCheapestPriceForCategory(allTrips, 'sri-lanka', 35000), tripCount: getCount('sri-lanka') },
   ]
 
   const maxIndex = Math.max(0, internationalRegions.length - cardsPerView)

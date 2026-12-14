@@ -4,113 +4,34 @@ export interface Category {
   id: string
   name: string
   image: string
+  tripType: 'India' | 'International'
 }
 
-// Get all categories with their images
-const categoryImageMap: Record<string, string> = {
-  Bhutan: '/images/Bhutan_cat.jpg',
-  Nepal: '/images/nepal-dest.jpg',
-  Thailand: '/images/thailand.jpg',
-  Indonesia: '/images/indonesia-dest.jpg',
-  Bali: '/images/bali.jpg',
-  Switzerland: '/images/switzerland-dest.jpg',
-  Peru: '/images/peru-dest.jpg',
-  Japan: '/images/japan.jpg',
-  Ladakh: '/images/leh-ladakh.jpg',
-  Spiti: '/images/spiti-valley.jpg',
-  Rajasthan: '/images/Rajasthan/rajasthan1.jpeg',
-  Kashmir: '/images/kashmir.jpg',
-  Meghalaya: '/images/meghalaya.jpg',
-  Himachal: '/images/himachal.jpg',
-  Singapore: '/images/singapore.png',
-  Sikkim: '/images/sikkim.png',
-  Vietnam: '/images/vietnam.png',
-  'Sri Lanka': '/images/srilanka/hero.jpg',
-}
-
-const categoryOrder: string[] = [
-  'Rajasthan',
-  'Spiti',
-  'Meghalaya',
-  'Kashmir',
-  'Himachal',
-  'Sikkim',
-  'Ladakh',
-  'Bhutan',
-  'Vietnam',
-  'Thailand',
-  'Singapore',
-  'Bali',
-  'Sri Lanka',
-  'Switzerland',
-  'Peru',
-  'Iceland',
-  'Japan',
-  'Nepal',
-  'Indonesia',
+// Canonical 13 active website destinations (7 India + 6 International).
+// Manual-itinerary-only destinations and unlaunched placeholders are intentionally excluded.
+export const WEBSITE_CATEGORIES: Category[] = [
+  { id: 'vietnam', name: 'Vietnam', image: '/images/vietnam.png', tripType: 'International' },
+  { id: 'thailand', name: 'Thailand', image: '/images/thailand.jpg', tripType: 'International' },
+  { id: 'rajasthan', name: 'Rajasthan', image: '/images/Rajasthan/rajasthan1.jpeg', tripType: 'India' },
+  { id: 'spiti', name: 'Spiti', image: '/images/spiti-valley.jpg', tripType: 'India' },
+  { id: 'himachal', name: 'Himachal', image: '/images/himachal.jpg', tripType: 'India' },
+  { id: 'bhutan', name: 'Bhutan', image: '/images/Bhutan_cat.jpg', tripType: 'International' },
+  { id: 'meghalaya', name: 'Meghalaya', image: '/images/meghalaya.jpg', tripType: 'India' },
+  { id: 'kashmir', name: 'Kashmir', image: '/images/kashmir.jpg', tripType: 'India' },
+  { id: 'sikkim', name: 'Sikkim', image: '/images/sikkim.png', tripType: 'India' },
+  { id: 'leh-ladakh', name: 'Ladakh', image: '/images/leh-ladakh.jpg', tripType: 'India' },
+  { id: 'singapore', name: 'Singapore', image: '/images/singapore.png', tripType: 'International' },
+  { id: 'bali', name: 'Bali', image: '/images/bali.jpg', tripType: 'International' },
+  { id: 'sri-lanka', name: 'Sri Lanka', image: '/images/srilanka/hero.jpg', tripType: 'International' },
 ]
 
-const normalizeCategoryId = (category: string) =>
-  category
-    .trim()
-    .toLowerCase()
-    .replace(/\s+/g, '-')
-    .replace(/[^a-z0-9-]/g, '-')
-
-const formatCategoryName = (category: string) =>
-  category
-    .trim()
-    .replace(/-/g, ' ')
-    .split(/\s+/)
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
-    .join(' ')
-
-const displayCategoryName = (category: string) => {
-  const formatted = formatCategoryName(category)
-  if (formatted.toLowerCase() === 'leh ladakh') {
-    return 'Ladakh'
-  }
-  return formatted
-}
-
-export const getAllCategories = () => {
-  const uniqueCategories = new Map<string, string>()
-
-  trips
-    .map((t) => t.category.trim())
-    .forEach((rawCategory) => {
-      const id = normalizeCategoryId(rawCategory)
-      if (!uniqueCategories.has(id)) {
-        uniqueCategories.set(id, displayCategoryName(rawCategory))
-      }
-    })
-
-  return Array.from(uniqueCategories.entries())
-    .map(([id, name]) => ({
-      id,
-      name,
-      image: categoryImageMap[name] || `/images/${id}.jpg`
-    }))
-    .sort((a, b) => {
-      const aIndex = categoryOrder.indexOf(a.name)
-      const bIndex = categoryOrder.indexOf(b.name)
-
-      if (aIndex !== -1 || bIndex !== -1) {
-        return (aIndex === -1 ? Number.MAX_SAFE_INTEGER : aIndex) -
-          (bIndex === -1 ? Number.MAX_SAFE_INTEGER : bIndex)
-      }
-
-      return a.name.localeCompare(b.name, undefined, { sensitivity: 'base' })
-    })
+export const getAllCategories = (): Category[] => {
+  return WEBSITE_CATEGORIES
 }
 
 // Get categories by trip type (India or International)
-export const getCategoriesByType = (type: 'India' | 'International') => {
-  return getAllCategories().filter(cat => {
-    return trips.some(
-      trip => normalizeCategoryId(trip.category) === cat.id && trip.tripType === type
-    )
-  })
+export const getCategoriesByType = (type: 'India' | 'International'): Category[] => {
+  return WEBSITE_CATEGORIES.filter(cat => cat.tripType === type)
 }
 
 // Get categories for a given list of trip IDs with lowest price and trip count

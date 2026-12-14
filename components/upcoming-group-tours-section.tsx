@@ -3,9 +3,10 @@
 import { useState, useEffect } from 'react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { Parachute } from '@/components/parachute-icon'
-import { trips, getLowestPriceForTrips } from '@/lib/data'
+import { getLowestPriceForTrips } from '@/lib/data'
 import { getAllCategories } from '@/lib/trip-categories'
 import { sectionMappings } from '@/lib/section-mappings'
+import { useAllTrips, filterTripsByCategory } from '@/lib/use-dynamic-trips'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
@@ -64,6 +65,7 @@ function CategorySliderCard({ id, name, image, price, tripCount }: CategorySlide
 }
 
 export function UpcomingGroupToursSection() {
+  const allTrips = useAllTrips()
   const pathname = usePathname()
   const isUpcomingToursPage = pathname === '/upcoming-tours'
 
@@ -94,27 +96,25 @@ export function UpcomingGroupToursSection() {
 
   const allCategories = getAllCategories()
 
-  const indiaAllowed = ['rajasthan', 'spiti', 'meghalaya', 'kashmir', 'himachal', 'leh-ladakh']
-  const intlAllowed = ['bhutan', 'vietnam', 'thailand', 'singapore', 'bali']
-  const combinedAllowed = ['rajasthan', 'spiti', 'meghalaya', 'bhutan', 'vietnam', 'thailand', 'singapore', 'bali', 'kashmir', 'himachal', 'leh-ladakh']
+  const indiaAllowed = ['rajasthan', 'spiti', 'himachal', 'meghalaya', 'kashmir', 'leh-ladakh']
+  const intlAllowed = ['vietnam', 'thailand', 'bhutan', 'singapore', 'bali', 'sri-lanka']
+  const combinedAllowed = ['vietnam', 'thailand', 'rajasthan', 'spiti', 'himachal', 'bhutan', 'meghalaya', 'kashmir', 'leh-ladakh', 'singapore', 'bali', 'sri-lanka']
 
   const getCategoryDetails = (allowedIds: string[]) => {
     return allowedIds
       .map(id => allCategories.find(c => c.id === id))
       .filter((c): c is typeof allCategories[number] => Boolean(c))
       .map(cat => {
-        const categoryTrips = trips.filter(t =>
-          t.category.trim().toLowerCase() === cat.name.toLowerCase() ||
-          t.category.trim().toLowerCase() === cat.id
-        )
+        const categoryTrips = filterTripsByCategory(allTrips, cat.id)
         const price = getLowestPriceForTrips(categoryTrips)
+        const liveCount = categoryTrips.length
         const mappingCount = sectionMappings[cat.id]?.available?.length || 0
         return {
           id: cat.id,
           name: cat.name,
           image: cat.image,
           price: price > 0 ? price : 15000,
-          tripCount: mappingCount
+          tripCount: liveCount > 0 ? liveCount : mappingCount
         }
       })
   }

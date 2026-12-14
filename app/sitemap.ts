@@ -25,9 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/trips/himachal',
     '/trips/kashmir',
     '/trips/leh-ladakh',
+    '/trips/meghalaya',
+    '/trips/rajasthan',
     '/trips/sikkim',
     '/trips/singapore',
     '/trips/spiti',
+    '/trips/sri-lanka',
     '/trips/thailand',
     '/trips/vietnam',
   ]

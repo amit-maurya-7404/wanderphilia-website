@@ -5,8 +5,9 @@ import { createPortal } from 'react-dom'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
 import { Search, MapPin, X, Star, ArrowRight, TrendingUp, Compass } from 'lucide-react'
-import { trips, Trip, getLowestPriceForTrip } from '@/lib/data'
+import { Trip, getLowestPriceForTrip } from '@/lib/data'
 import { getAllCategories } from '@/lib/trip-categories'
+import { useAllTrips, filterTripsByCategory } from '@/lib/use-dynamic-trips'
 import { gtag } from '@/lib/gtag'
 
 interface HeroSearchDialogProps {
@@ -20,6 +21,7 @@ export function HeroSearchDialog({ isOpen, onClose, initialQuery = '' }: HeroSea
   const [mounted, setMounted] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
   const router = useRouter()
+  const allTrips = useAllTrips()
 
   const categories = useMemo(() => getAllCategories(), [])
 
@@ -63,27 +65,29 @@ export function HeroSearchDialog({ isOpen, onClose, initialQuery = '' }: HeroSea
     if (!q) {
       // Diverse popular itineraries when search is empty (Priority order)
       const diverseCategories = [
-        'rajasthan',
-        'spiti',
-        'meghalaya',
-        'bhutan',
         'vietnam',
         'thailand',
+        'rajasthan',
+        'spiti',
+        'himachal',
+        'bhutan',
+        'meghalaya',
+        'kashmir',
+        'sikkim',
+        'leh-ladakh',
         'singapore',
         'bali',
-        'kashmir',
-        'himachal',
-        'leh-ladakh'
+        'sri-lanka'
       ]
       const popular = diverseCategories
-        .map(cat => trips.find(t => t.category === cat))
+        .map(cat => filterTripsByCategory(allTrips, cat)[0])
         .filter((t): t is Trip => Boolean(t))
-      return popular.length > 0 ? popular.slice(0, 8) : trips.slice(0, 8)
+      return popular.length > 0 ? popular.slice(0, 8) : allTrips.slice(0, 8)
     }
 
     const words = q.split(/\s+/).filter(Boolean)
 
-    const scored = trips.map((trip) => {
+    const scored = allTrips.map((trip) => {
       const titleLower = trip.title.toLowerCase()
       const destLower = (trip.destination || '').toLowerCase()
       const catLower = (trip.category || '').toLowerCase()
@@ -123,7 +127,7 @@ export function HeroSearchDialog({ isOpen, onClose, initialQuery = '' }: HeroSea
       .sort((a, b) => b.score - a.score)
       .map(item => item.trip)
       .slice(0, 10)
-  }, [query])
+  }, [query, allTrips])
 
   // Find matching destination page tabs based on search query and matching trips
   const relatedPages = useMemo(() => {
@@ -143,9 +147,7 @@ export function HeroSearchDialog({ isOpen, onClose, initialQuery = '' }: HeroSea
         q.includes(catNameLower) ||
         q.includes(catIdLower)
       ) {
-        const count = trips.filter(
-          (t) => t.category === cat.id || (t.destination || '').toLowerCase().includes(catNameLower)
-        ).length
+        const count = filterTripsByCategory(allTrips, cat.id).length
         if (!addedIds.has(cat.id)) {
           addedIds.add(cat.id)
           results.push({ id: cat.id, name: cat.name, tripCount: count })
@@ -155,18 +157,16 @@ export function HeroSearchDialog({ isOpen, onClose, initialQuery = '' }: HeroSea
 
     // 2. Also check categories from top matching trips
     matchingTrips.forEach((trip) => {
-      const tripCat = categories.find((c) => c.id === trip.category)
+      const tripCat = categories.find((c) => c.id === trip.category || c.name.toLowerCase() === (trip.category || '').toLowerCase())
       if (tripCat && !addedIds.has(tripCat.id)) {
-        const count = trips.filter(
-          (t) => t.category === tripCat.id || (t.destination || '').toLowerCase().includes(tripCat.name.toLowerCase())
-        ).length
+        const count = filterTripsByCategory(allTrips, tripCat.id).length
         addedIds.add(tripCat.id)
         results.push({ id: tripCat.id, name: tripCat.name, tripCount: count })
       }
     })
 
     return results.slice(0, 3)
-  }, [query, categories, matchingTrips])
+  }, [query, categories, matchingTrips, allTrips])
 
   const handleTripClick = (trip: Trip) => {
     onClose()

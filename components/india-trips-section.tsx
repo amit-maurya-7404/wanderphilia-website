@@ -1,18 +1,12 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { trips, getLowestPriceForTrips } from '@/lib/data'
+import { Trip, getLowestPriceForTrips } from '@/lib/data'
 import { sectionMappings } from '@/lib/section-mappings'
+import { useAllTrips, filterTripsByCategory } from '@/lib/use-dynamic-trips'
 
-function getCheapestPriceForCategory(categoryId: string, fallbackPrice: number): number {
-  const mapping = sectionMappings[categoryId];
-  if (!mapping || !mapping.available) return fallbackPrice;
-  const activeTrips = trips.filter(t => 
-    mapping.available.includes(t.id) && 
-    (t.category?.toLowerCase() === categoryId || 
-     t.destination?.toLowerCase().includes(categoryId) ||
-     t.region?.toLowerCase() === categoryId)
-  );
+function getCheapestPriceForCategory(allTrips: Trip[], categoryId: string, fallbackPrice: number): number {
+  const activeTrips = filterTripsByCategory(allTrips, categoryId);
   const price = getLowestPriceForTrips(activeTrips);
   return price > 0 ? price : fallbackPrice;
 }
@@ -25,12 +19,11 @@ interface TripTypeCardProps {
   image: string
   region?: string
   price: number
+  tripCount: number
 }
 
-function RegionCard({ title, image, price, region }: TripTypeCardProps) {
+function RegionCard({ title, image, price, region, tripCount }: TripTypeCardProps) {
   const categoryId = (region || title).toLowerCase().replace(/\s+/g, '-')
-  const mapping = sectionMappings[categoryId]
-  const tripCount = mapping?.available?.length || 0
 
   return (
     <Link href={`/trips/${categoryId}`} target="_blank" rel="noopener noreferrer" className="block w-full">
@@ -79,6 +72,7 @@ function RegionCard({ title, image, price, region }: TripTypeCardProps) {
 }
 
 export function IndiaTripsSection() {
+  const allTrips = useAllTrips()
   const [isMobile, setIsMobile] = useState(false)
   const [cardsPerView, setCardsPerView] = useState(4)
   const [index, setIndex] = useState(0)
@@ -99,14 +93,20 @@ export function IndiaTripsSection() {
     setIndex(0)
   }, [cardsPerView])
 
+  const getCount = (categoryId: string) => {
+    const liveCount = filterTripsByCategory(allTrips, categoryId).length
+    if (liveCount > 0) return liveCount
+    return sectionMappings[categoryId]?.available?.length || 0
+  }
+
   const indiaRegions = [
-    { title: 'Rajasthan', region: 'Rajasthan', image: '/images/Rajasthan/rajasthan1.jpeg', price: getCheapestPriceForCategory('rajasthan', 19000) },
-    { title: 'Spiti', region: 'Spiti', image: '/images/spiti-valley.jpg', price: getCheapestPriceForCategory('spiti', 24499) },
-    { title: 'Meghalaya', region: 'Meghalaya', image: '/images/meghalaya.jpg', price: getCheapestPriceForCategory('meghalaya', 18999) },
-    { title: 'Kashmir', region: 'Kashmir', image: '/images/kashmir.jpg', price: getCheapestPriceForCategory('kashmir', 24499) },
-    { title: 'Himachal', region: 'Himachal', image: '/images/himachal.jpg', price: getCheapestPriceForCategory('himachal', 6999) },
-    { title: 'Sikkim', region: 'Sikkim', image: '/images/sikkim.png', price: getCheapestPriceForCategory('sikkim', 21999) },
-    { title: 'Ladakh', region: 'Leh Ladakh', image: '/images/leh-ladakh.jpg', price: getCheapestPriceForCategory('leh-ladakh', 15800) },
+    { title: 'Rajasthan', region: 'Rajasthan', image: '/images/Rajasthan/rajasthan1.jpeg', price: getCheapestPriceForCategory(allTrips, 'rajasthan', 19000), tripCount: getCount('rajasthan') },
+    { title: 'Spiti', region: 'Spiti', image: '/images/spiti-valley.jpg', price: getCheapestPriceForCategory(allTrips, 'spiti', 24499), tripCount: getCount('spiti') },
+    { title: 'Himachal', region: 'Himachal', image: '/images/himachal.jpg', price: getCheapestPriceForCategory(allTrips, 'himachal', 6999), tripCount: getCount('himachal') },
+    { title: 'Meghalaya', region: 'Meghalaya', image: '/images/meghalaya.jpg', price: getCheapestPriceForCategory(allTrips, 'meghalaya', 18999), tripCount: getCount('meghalaya') },
+    { title: 'Kashmir', region: 'Kashmir', image: '/images/kashmir.jpg', price: getCheapestPriceForCategory(allTrips, 'kashmir', 24499), tripCount: getCount('kashmir') },
+    { title: 'Sikkim', region: 'Sikkim', image: '/images/sikkim.png', price: getCheapestPriceForCategory(allTrips, 'sikkim', 21999), tripCount: getCount('sikkim') },
+    { title: 'Ladakh', region: 'Leh Ladakh', image: '/images/leh-ladakh.jpg', price: getCheapestPriceForCategory(allTrips, 'leh-ladakh', 15800), tripCount: getCount('leh-ladakh') },
   ]
 
   const maxIndex = Math.max(0, indiaRegions.length - cardsPerView)

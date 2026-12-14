@@ -131,3 +131,70 @@ export function useDestinationTrips(categoryId: string) {
   return { getTripsBySection, sectionMap, dynamicTrips };
 }
 
+let cachedAllTrips: Trip[] | null = null;
+let inflightAllTripsPromise: Promise<Trip[]> | null = null;
+
+/**
+ * Fetches all website trips from /api/trips once per session and merges with static trips.
+ */
+export function useAllTrips(): Trip[] {
+  const [allTrips, setAllTrips] = useState<Trip[]>(() => cachedAllTrips || trips);
+
+  useEffect(() => {
+    if (cachedAllTrips) {
+      setAllTrips(cachedAllTrips);
+      return;
+    }
+
+    if (!inflightAllTripsPromise) {
+      inflightAllTripsPromise = fetch('/api/trips')
+        .then(res => (res.ok ? res.json() : []))
+        .then((data: Trip[]) => {
+          if (!Array.isArray(data) || data.length === 0) {
+            cachedAllTrips = trips;
+            return trips;
+          }
+          const merged = [...data];
+          trips.forEach(st => {
+            if (!merged.some(dt => dt.id === st.id || dt.slug === st.slug)) {
+              merged.push(st);
+            }
+          });
+          cachedAllTrips = merged;
+          return merged;
+        })
+        .catch(() => trips);
+    }
+
+    inflightAllTripsPromise.then(result => {
+      setAllTrips(result);
+    });
+  }, []);
+
+  return allTrips;
+}
+
+/**
+ * Matches trips belonging to a website destination category slug (e.g. 'leh-ladakh', 'spiti', 'sri-lanka').
+ */
+export function filterTripsByCategory(allTrips: Trip[], categoryId: string): Trip[] {
+  const normalized = categoryId.toLowerCase().trim();
+  const normalizedSpace = normalized.replace(/-/g, ' ');
+  return allTrips.filter(t => {
+    const cat = (t.category || '').toLowerCase().trim();
+    const dest = (t.destination || '').toLowerCase().trim();
+    const reg = (t.region || '').toLowerCase().trim();
+    const placementCat = ((t as any).placements?.destinationCategory || '').toLowerCase().trim();
+    return (
+      cat === normalized ||
+      cat === normalizedSpace ||
+      dest === normalized ||
+      dest === normalizedSpace ||
+      dest.includes(normalizedSpace) ||
+      reg === normalized ||
+      reg === normalizedSpace ||
+      placementCat === normalized
+    );
+  });
+}
+
