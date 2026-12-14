@@ -28,7 +28,10 @@ import {
   Flame,
   Eye,
   Download,
+  CreditCard,
+  ShieldCheck,
 } from 'lucide-react';
+import { ConfirmBookingModal } from '@/components/itinerary/confirm-booking-modal';
 
 export interface SalesLeadRow {
   zohoLeadId: string;
@@ -219,6 +222,25 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
   const [toastMsg, setToastMsg] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
   const [copiedSlug, setCopiedSlug] = useState<string | null>(null);
 
+  // Razorpay Payment Link Modal State
+  const [payModalLead, setPayModalLead] = useState<SalesLeadRow | null>(null);
+  const [payTotalAmount, setPayTotalAmount] = useState<string>('');
+  const [payLinkAmount, setPayLinkAmount] = useState<string>('');
+  const [payType, setPayType] = useState<'advance' | 'balance' | 'full'>('advance');
+  const [paySendEmail, setPaySendEmail] = useState<boolean>(true);
+  const [generatingPayLink, setGeneratingPayLink] = useState<boolean>(false);
+  const [generatedPayResult, setGeneratedPayResult] = useState<{
+    shortUrl: string;
+    emailSent: boolean;
+    emailError?: string | null;
+  } | null>(null);
+  const [paySelectedOption, setPaySelectedOption] = useState<number>(1);
+
+  // Confirm Payment (Manual Bank Transfer -> Convert Lead & Handover to Ops) Modal State
+  const [confirmLead, setConfirmLead] = useState<SalesLeadRow | null>(null);
+  const [confirmOptions, setConfirmOptions] = useState<any[]>([]);
+  const [loadingConfirmOptions, setLoadingConfirmOptions] = useState<string | null>(null);
+
   const showToast = useCallback((type: 'success' | 'error', text: string) => {
     setToastMsg({ type, text });
     setTimeout(() => setToastMsg(null), 4000);
@@ -388,6 +410,140 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
     setCopiedSlug(slug);
     showToast('success', 'Proposal link copied to clipboard!');
     setTimeout(() => setCopiedSlug(null), 2000);
+  };
+
+  const openPayLinkModal = (lead: SalesLeadRow) => {
+    const firstOpt = lead.itineraries[0];
+    const quoted =
+      (firstOpt?.finalQuotationAmount && Number(firstOpt.finalQuotationAmount) > 0
+        ? Number(firstOpt.finalQuotationAmount)
+        : lead.quotedAmount) || 0;
+    const pending = lead.balancePending > 0 ? lead.balancePending : Math.max(0, quoted - (lead.advancePaid || 0));
+    const defaultType: 'advance' | 'balance' | 'full' = lead.advancePaid > 0 ? 'balance' : 'advance';
+    const defaultLinkAmt =
+      defaultType === 'balance' && pending > 0
+        ? pending
+        : quoted > 0
+        ? Math.round(quoted * 0.25)
+        : '';
+
+    setPayModalLead(lead);
+    setPaySelectedOption(firstOpt?.optionNumber || 1);
+    setPayTotalAmount(quoted > 0 ? String(quoted) : '');
+    setPayLinkAmount(defaultLinkAmt ? String(defaultLinkAmt) : '');
+    setPayType(defaultType);
+    setPaySendEmail(Boolean(lead.email));
+    setGeneratedPayResult(null);
+  };
+
+  const openConfirmBookingModal = async (lead: SalesLeadRow) => {
+    setLoadingConfirmOptions(lead.zohoLeadId);
+    try {
+      const res = await fetch(
+        `/api/sales/lead-itineraries?inquiryId=${encodeURIComponent(lead.inquiryId)}&zohoLeadId=${encodeURIComponent(lead.zohoLeadId)}`,
+        {
+          headers: { 'x-sales-token': getSalesToken() },
+          cache: 'no-store',
+        }
+      );
+      const data = await res.json();
+      const fetchedOpts = res.ok && data.success && Array.isArray(data.options) ? data.options : [];
+      const fallbackOpts =
+        fetchedOpts.length > 0
+          ? fetchedOpts
+          : lead.itineraries.length > 0
+          ? lead.itineraries.map(it => ({
+              optionNumber: it.optionNumber,
+              title: it.title,
+              totalAmount: Number(it.finalQuotationAmount || lead.quotedAmount || 0),
+              url: it.url,
+              noOfDays: lead.noOfDays || 5,
+              noOfNights: lead.noOfNights || 4,
+              hotels: [],
+              dayActivities: [],
+              vehicleType: 'Dedicated Private Cab',
+              b2bTransportCost: 0,
+            }))
+          : [
+              {
+                optionNumber: 1,
+                title: `${lead.destination} Custom Package`,
+                totalAmount: lead.quotedAmount || 0,
+                url: '',
+                noOfDays: lead.noOfDays || 5,
+                noOfNights: lead.noOfNights || 4,
+                hotels: [],
+                dayActivities: [],
+                vehicleType: 'Dedicated Private Cab',
+                b2bTransportCost: 0,
+              },
+            ];
+
+      setConfirmOptions(fallbackOpts);
+      setConfirmLead(lead);
+    } catch {
+      showToast('error', 'Failed to load itinerary options for this lead.');
+    } finally {
+      setLoadingConfirmOptions(null);
+    }
+  };
+
+  const handleGeneratePaymentLink = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!payModalLead) return;
+    const amt = Number(payLinkAmount);
+    if (!Number.isFinite(amt) || amt < 1) {
+      showToast('error', 'Please enter a valid payment amount.');
+      return;
+    }
+
+    setGeneratingPayLink(true);
+    try {
+      const res = await fetch('/api/sales/payment-link', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-sales-token': getSalesToken(),
+        },
+        body: JSON.stringify({
+          leadId: payModalLead.zohoLeadId,
+          inquiryId: payModalLead.inquiryId,
+          fullName: payModalLead.fullName,
+          email: payModalLead.email,
+          phone: payModalLead.phone,
+          destination: payModalLead.destination,
+          totalAmount: Number(payTotalAmount || 0),
+          linkAmount: amt,
+          paymentType: payType,
+          sendEmail: paySendEmail,
+          optionNumber: paySelectedOption,
+          itinerarySlug:
+            payModalLead.itineraries.find(i => i.optionNumber === paySelectedOption)?.slug ||
+            payModalLead.itineraries[0]?.slug ||
+            '',
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.error || 'Failed to generate Razorpay link.');
+      }
+
+      setGeneratedPayResult({
+        shortUrl: data.shortUrl,
+        emailSent: Boolean(data.emailSent),
+        emailError: data.emailError || null,
+      });
+      showToast(
+        'success',
+        data.emailSent
+          ? `Razorpay link generated & emailed to ${payModalLead.email}!`
+          : 'Razorpay payment link generated!'
+      );
+    } catch (err: any) {
+      showToast('error', err?.message || 'Could not generate payment link.');
+    } finally {
+      setGeneratingPayLink(false);
+    }
   };
 
   const uniqueStatuses = useMemo(() => {
@@ -1115,7 +1271,45 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
 
                           {/* Actions */}
                           <td className="py-3.5 px-4 align-top text-right">
-                            <div className="flex items-center justify-end gap-2">
+                            <div className="flex items-center justify-end gap-1.5 flex-wrap">
+                              {!lead.isHandedOver && (
+                                lead.itineraries.length > 0 ? (
+                                  <button
+                                    type="button"
+                                    disabled={loadingConfirmOptions === lead.zohoLeadId}
+                                    onClick={() => openConfirmBookingModal(lead)}
+                                    className="h-8 px-2.5 rounded-lg bg-sky-950/80 hover:bg-sky-900/80 border border-sky-600/50 text-sky-300 font-bold text-[11px] inline-flex items-center gap-1 cursor-pointer disabled:opacity-50"
+                                    title="Confirm Bank Transfer Payment, Convert Lead & Handover to Ops"
+                                  >
+                                    {loadingConfirmOptions === lead.zohoLeadId ? (
+                                      <RefreshCw className="w-3.5 h-3.5 animate-spin" />
+                                    ) : (
+                                      <ShieldCheck className="w-3.5 h-3.5" />
+                                    )}
+                                    <span>Confirm Payment</span>
+                                  </button>
+                                ) : (
+                                  <button
+                                    type="button"
+                                    disabled
+                                    className="h-8 px-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-500 font-semibold text-[11px] inline-flex items-center gap-1 cursor-not-allowed opacity-75"
+                                    title="Generate an itinerary first before confirming payment"
+                                  >
+                                    <span>No Itinerary</span>
+                                  </button>
+                                )
+                              )}
+
+                              <button
+                                type="button"
+                                onClick={() => openPayLinkModal(lead)}
+                                className="h-8 px-2.5 rounded-lg bg-emerald-950/70 hover:bg-emerald-900/70 border border-emerald-700/50 text-emerald-300 font-bold text-[11px] inline-flex items-center gap-1 cursor-pointer"
+                                title="Generate Personal Razorpay Payment Link & Send Invoice"
+                              >
+                                <CreditCard className="w-3.5 h-3.5" />
+                                <span>Pay Link</span>
+                              </button>
+
                               <button
                                 type="button"
                                 onClick={() => {
@@ -1366,6 +1560,271 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
             </form>
           </div>
         </div>
+      )}
+
+      {/* GENERATE RAZORPAY PAYMENT LINK MODAL */}
+      {payModalLead && (
+        <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="bg-slate-900 border border-slate-700 rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+            <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div>
+                <h3 className="text-base font-black text-white flex items-center gap-2">
+                  <CreditCard className="w-4 h-4 text-emerald-400" />
+                  Generate Razorpay Payment Link
+                </h3>
+                <p className="text-xs text-slate-400 mt-0.5">
+                  Client: <strong className="text-slate-200">{payModalLead.fullName}</strong> ({payModalLead.inquiryId})
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setPayModalLead(null)}
+                className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {generatedPayResult ? (
+              <div className="space-y-4">
+                <div className="p-4 rounded-2xl bg-emerald-950/40 border border-emerald-500/40 space-y-2">
+                  <div className="text-xs font-bold text-emerald-300 flex items-center gap-1.5">
+                    <CheckCircle2 className="w-4 h-4" />
+                    Personal Payment Link Ready ({formatINR(Number(payLinkAmount))})
+                  </div>
+                  <div className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-orange-300 break-all">
+                    {generatedPayResult.shortUrl}
+                  </div>
+                  {generatedPayResult.emailSent && (
+                    <p className="text-[11px] text-emerald-300/90">
+                      Proforma Invoice + Payment Link sent to <strong>{payModalLead.email}</strong>.
+                    </p>
+                  )}
+                  {generatedPayResult.emailError && (
+                    <p className="text-[11px] text-amber-300">
+                      Link created, but email failed: {generatedPayResult.emailError}
+                    </p>
+                  )}
+                </div>
+
+                <div className="flex flex-wrap items-center justify-end gap-2.5">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      navigator.clipboard.writeText(generatedPayResult.shortUrl);
+                      showToast('success', 'Payment link copied!');
+                    }}
+                    className="h-10 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer"
+                  >
+                    <Copy className="w-3.5 h-3.5" />
+                    Copy Link
+                  </button>
+                  {payModalLead.phone && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const cleanPhone = payModalLead.phone.replace(/[^\d]/g, '');
+                        const waPhone = cleanPhone.length === 10 ? `91${cleanPhone}` : cleanPhone;
+                        const msg = `Hi ${payModalLead.fullName},\n\nHere is your personalized *Wanderphilia* payment link for *${payModalLead.destination}* (${payModalLead.inquiryId}):\n\n*Amount Due:* ${formatINR(Number(payLinkAmount))}\n*Pay Securely:* ${generatedPayResult.shortUrl}\n\nOnce paid, your booking will be confirmed automatically!`;
+                        window.open(`https://wa.me/${waPhone}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+                      }}
+                      className="h-10 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Send className="w-3.5 h-3.5" />
+                      Send on WhatsApp
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setPayModalLead(null)}
+                    className="h-10 px-4 rounded-xl bg-slate-950 border border-slate-700 text-xs font-semibold text-slate-300 cursor-pointer"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <form onSubmit={handleGeneratePaymentLink} className="space-y-4">
+                {payModalLead.itineraries.length > 0 && (
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-300 mb-1">
+                      Select Itinerary Option
+                    </label>
+                    <select
+                      value={paySelectedOption}
+                      onChange={e => {
+                        const optNum = Number(e.target.value);
+                        setPaySelectedOption(optNum);
+                        const chosen = payModalLead.itineraries.find(i => i.optionNumber === optNum);
+                        if (chosen?.finalQuotationAmount && Number(chosen.finalQuotationAmount) > 0) {
+                          const total = Number(chosen.finalQuotationAmount);
+                          setPayTotalAmount(String(total));
+                          if (payType === 'advance') {
+                            setPayLinkAmount(String(Math.round(total * 0.25)));
+                          } else if (payType === 'full') {
+                            setPayLinkAmount(String(total));
+                          }
+                        }
+                      }}
+                      className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-orange-500"
+                    >
+                      {payModalLead.itineraries.map(it => (
+                        <option key={it.slug} value={it.optionNumber}>
+                          Option {it.optionNumber}: {it.title} ({it.finalQuotationAmount ? formatINR(it.finalQuotationAmount) : 'Quote TBD'})
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                )}
+
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-300 mb-1">
+                      Total Trip Cost (INR)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      value={payTotalAmount}
+                      onChange={e => setPayTotalAmount(e.target.value)}
+                      placeholder="e.g. 150000"
+                      className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-orange-500"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-300 mb-1">
+                      Link Amount Now (INR)*
+                    </label>
+                    <input
+                      type="number"
+                      min={1}
+                      required
+                      value={payLinkAmount}
+                      onChange={e => setPayLinkAmount(e.target.value)}
+                      placeholder="e.g. 40000"
+                      className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-emerald-500/60 text-xs text-white font-bold focus:outline-none focus:border-emerald-400"
+                    />
+                  </div>
+                </div>
+
+                {Number(payTotalAmount) > 0 && (
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      { label: '25% Advance', pct: 0.25, type: 'advance' as const },
+                      { label: '50% Advance', pct: 0.5, type: 'advance' as const },
+                      { label: '100% Full', pct: 1, type: 'full' as const },
+                    ].map(preset => (
+                      <button
+                        key={preset.label}
+                        type="button"
+                        onClick={() => {
+                          setPayLinkAmount(String(Math.round(Number(payTotalAmount) * preset.pct)));
+                          setPayType(preset.type);
+                        }}
+                        className="px-2.5 py-1 rounded-lg bg-slate-950 hover:bg-slate-800 border border-slate-700 text-[11px] font-semibold text-slate-300 cursor-pointer"
+                      >
+                        {preset.label} ({formatINR(Math.round(Number(payTotalAmount) * preset.pct))})
+                      </button>
+                    ))}
+                  </div>
+                )}
+
+                <div>
+                  <label className="block text-xs font-semibold text-slate-300 mb-1">Payment Type</label>
+                  <select
+                    value={payType}
+                    onChange={e => setPayType(e.target.value as 'advance' | 'balance' | 'full')}
+                    className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-orange-500"
+                  >
+                    <option value="advance">Booking Advance</option>
+                    <option value="balance">Balance Payment</option>
+                    <option value="full">Full Package Payment</option>
+                  </select>
+                </div>
+
+                <label className="flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={paySendEmail}
+                    disabled={!payModalLead.email}
+                    onChange={e => setPaySendEmail(e.target.checked)}
+                    className="rounded border-slate-600"
+                  />
+                  <span>
+                    Email Proforma Invoice + Payment Link to{' '}
+                    <strong className="text-white">{payModalLead.email || 'No email on lead'}</strong>
+                  </span>
+                </label>
+
+                <div className="flex items-center justify-end gap-2.5 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setPayModalLead(null)}
+                    className="h-10 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300 cursor-pointer"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={generatingPayLink || !payLinkAmount}
+                    className="h-10 px-5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white text-xs font-black flex items-center gap-2 cursor-pointer disabled:opacity-50"
+                  >
+                    {generatingPayLink ? (
+                      <>
+                        <RefreshCw className="w-3.5 h-3.5 animate-spin" />
+                        <span>Creating Link...</span>
+                      </>
+                    ) : (
+                      <>
+                        <CreditCard className="w-3.5 h-3.5" />
+                        <span>Generate Payment Link</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* CONFIRM PAYMENT (BANK TRANSFER -> CONVERT LEAD & HANDOVER TO OPS) MODAL */}
+      {confirmLead && (
+        <ConfirmBookingModal
+          isOpen={Boolean(confirmLead)}
+          onClose={() => setConfirmLead(null)}
+          inquiryId={confirmLead.inquiryId}
+          zohoLeadId={confirmLead.zohoLeadId}
+          customerName={confirmLead.fullName}
+          customerMobile={confirmLead.phone}
+          customerEmail={confirmLead.email}
+          destination={confirmOptions[0]?.destination || confirmLead.destination}
+          travelStartDate={confirmOptions[0]?.travelStartDate || confirmLead.travelStartDate}
+          travelEndDate={confirmOptions[0]?.travelEndDate || confirmLead.travelEndDate}
+          duration={
+            confirmOptions[0]?.duration ||
+            `${confirmLead.noOfNights || 4} Nights / ${confirmLead.noOfDays || 5} Days`
+          }
+          noOfDays={confirmOptions[0]?.noOfDays || confirmLead.noOfDays || 5}
+          noOfNights={confirmOptions[0]?.noOfNights || confirmLead.noOfNights || 4}
+          adults={confirmOptions[0]?.adults || confirmLead.guests || 2}
+          kids={confirmOptions[0]?.kids || 0}
+          childrenDetails={confirmOptions[0]?.childrenDetails || []}
+          roomsCount={confirmOptions[0]?.roomsCount || 1}
+          sharingType={confirmOptions[0]?.sharingType || 'Double Sharing'}
+          itineraryUrl={confirmOptions[0]?.url || confirmLead.itineraries[0]?.url || ''}
+          dayActivities={confirmOptions[0]?.dayActivities || []}
+          availableOptions={confirmOptions}
+          initialSelectedOption={confirmOptions[0]?.optionNumber || 1}
+          onBookingConfirmed={() => {
+            showToast(
+              'success',
+              `${confirmLead.fullName} confirmed! Lead converted in Zoho CRM & handed over to Operations.`
+            );
+            setConfirmLead(null);
+            fetchDashboardData(true);
+          }}
+        />
       )}
     </div>
   );

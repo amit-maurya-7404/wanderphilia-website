@@ -10821,12 +10821,5 @@ Throughout these 7 days, you will travel on thrilling roads, stay in simple and 
       'Phuket arrival time should be 10:00 Am and Departure Flight time from Phuket should be after 02:00 Pm.',
       'Rates are not valid for Festival Duration like Diwali, Dussehra, Christmas, and New Year'
     ]
-  },
-  {
-    id: '39',
-    title: 'Wanderphilia Exclusive 5 Nights 6 Days Krabi Phuket Thailand Romantic Escape',
-    slug: 'wanderphilia-exclusive-6-nights-7-days-krabi-phuket-thailand-romantic-escape',
-    image: '/images/thailand-krabi-phuket-romantic.png',
-    destination: 'Thailand',
-    category: 'Thailand',
-... [truncated for diff preview]
+  }
+];
