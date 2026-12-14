@@ -1321,42 +1321,22 @@ async function syncFinanceRecord(
       }
     }
 
-    // 2. Search by Finance Record Name (e.g. "Amit Maurya 5 - Rajasthan Tour") to prevent duplicates
-    if (!existingFinId && params.customerName) {
+    // 2. Search by Enquiry_ID (unique per trip/inquiry) — never fall back to Email/Name so repeat clients or test emails get a fresh Finance record
+    if (!existingFinId && params.itineraryId && params.itineraryId.trim()) {
       try {
-        const targetName = `${params.customerName} - ${params.destination} Tour`;
-        const nameSearchUrl = getZohoApiUrl(`/crm/v3/Finance/search?criteria=(Name:equals:${encodeURIComponent(targetName)})`);
-        const nameRes = await fetch(nameSearchUrl, {
+        const enqSearchUrl = getZohoApiUrl(`/crm/v3/Finance/search?criteria=(Enquiry_ID:equals:${encodeURIComponent(params.itineraryId.trim())})`);
+        const enqRes = await fetch(enqSearchUrl, {
           headers: { Authorization: `Zoho-oauthtoken ${accessToken}` },
           cache: 'no-store',
         });
-        if (nameRes.ok && nameRes.status !== 204) {
-          const nameJson = await nameRes.json().catch(() => null);
-          if (nameJson?.data && nameJson.data.length > 0 && nameJson.data[0].id) {
-            existingFinId = String(nameJson.data[0].id);
+        if (enqRes.ok && enqRes.status !== 204) {
+          const enqJson = await enqRes.json().catch(() => null);
+          if (enqJson?.data && enqJson.data.length > 0 && enqJson.data[0].id) {
+            existingFinId = String(enqJson.data[0].id);
           }
         }
-      } catch (nameErr) {
-        console.warn('[Zoho Finance Name Search Warning]:', nameErr);
-      }
-    }
-
-    // 3. Search by Customer Email if available
-    if (!existingFinId && params.customerEmail && params.customerEmail.includes('@')) {
-      try {
-        const emailSearchUrl = getZohoApiUrl(`/crm/v3/Finance/search?criteria=(Email:equals:${encodeURIComponent(params.customerEmail.trim())})`);
-        const emailRes = await fetch(emailSearchUrl, {
-          headers: { Authorization: `Zoho-oauthtoken ${accessToken}` },
-          cache: 'no-store',
-        });
-        if (emailRes.ok && emailRes.status !== 204) {
-          const emailJson = await emailRes.json().catch(() => null);
-          if (emailJson?.data && emailJson.data.length > 0 && emailJson.data[0].id) {
-            existingFinId = String(emailJson.data[0].id);
-          }
-        }
-      } catch (emailErr) {
-        console.warn('[Zoho Finance Email Search Warning]:', emailErr);
+      } catch (enqErr) {
+        console.warn('[Zoho Finance Enquiry_ID Search Warning]:', enqErr);
       }
     }
 

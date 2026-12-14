@@ -296,7 +296,23 @@ export async function POST(req: NextRequest) {
         }))
       : [];
 
-    const transportCost = Number(matchedItinerary?.b2bTransportCost || matchedItinerary?.transportCost || 0);
+    const transportDays = Number(matchedItinerary?.noOfDays || 5);
+    const resolvedVehicleType = String(
+      matchedItinerary?.vehicleType ||
+        matchedItinerary?.leadDetails?.vehicleType ||
+        matchedItinerary?.rawZohoData?.Vehicle_Type ||
+        'Dedicated Private Cab'
+    ).trim();
+    let transportCost = Number(matchedItinerary?.b2bTransportCost || matchedItinerary?.transportCost || 0);
+    if (transportCost === 0) {
+      const vClean = resolvedVehicleType.toLowerCase().replace(/[^a-z0-9]/g, '');
+      let ratePerDay = 4000;
+      if (vClean.includes('tempo') || vClean.includes('traveller')) ratePerDay = 7500;
+      else if (vClean.includes('innova') || vClean.includes('crysta')) ratePerDay = 5500;
+      else if (vClean.includes('ertiga') || vClean.includes('rumion') || vClean.includes('rumoin')) ratePerDay = 4500;
+      else if (vClean.includes('seden') || vClean.includes('sedan') || vClean.includes('dzire') || vClean.includes('etios')) ratePerDay = 4000;
+      transportCost = ratePerDay * transportDays;
+    }
     const totalB2BHotelCost = hotels.reduce((sum: number, h: any) => sum + (h.b2bTotalCost || 0), 0);
     const totalB2BCost = totalB2BHotelCost + transportCost;
 
@@ -311,7 +327,7 @@ export async function POST(req: NextRequest) {
       travelStartDate: matchedItinerary?.travelStartDate || '',
       travelEndDate: matchedItinerary?.travelEndDate || '',
       duration: matchedItinerary?.duration || `${matchedItinerary?.noOfNights || 4} Nights / ${matchedItinerary?.noOfDays || 5} Days`,
-      noOfDays: Number(matchedItinerary?.noOfDays || 5),
+      noOfDays: transportDays,
       noOfNights: Number(matchedItinerary?.noOfNights || 4),
       adults: Number(matchedItinerary?.adults || 2),
       kids: Number(matchedItinerary?.kids || 0),
@@ -333,10 +349,10 @@ export async function POST(req: NextRequest) {
       opsStatus: 'pending_ops',
       hotels,
       transport: {
-        vehicleType: matchedItinerary?.vehicleType || 'Dedicated Private Cab',
+        vehicleType: resolvedVehicleType,
         vendorName: '',
-        totalDays: Number(matchedItinerary?.noOfDays || 5),
-        costPerDay: 0,
+        totalDays: transportDays,
+        costPerDay: transportDays > 0 ? Math.round(transportCost / transportDays) : transportCost,
         b2bTotalCost: transportCost,
         status: 'assigned',
       },

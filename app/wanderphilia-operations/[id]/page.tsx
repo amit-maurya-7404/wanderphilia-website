@@ -2479,7 +2479,16 @@ export default function SingleBookingOperationsPage() {
                   </div>
                   {availableVehiclesForBooking.length > 0 ? (
                     <select
-                      value={activeBooking.transport?.vehicleType || ''}
+                      value={(() => {
+                        const raw = (activeBooking.transport?.vehicleType || '').trim();
+                        if (!raw) return '';
+                        const exact = availableVehiclesForBooking.find(v => v.name === raw);
+                        if (exact) return exact.name;
+                        const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '').replace('sedan', 'seden');
+                        const target = norm(raw);
+                        const fuzzy = availableVehiclesForBooking.find(v => norm(v.name) === target || norm(v.name).includes(target) || target.includes(norm(v.name)));
+                        return fuzzy ? fuzzy.name : '';
+                      })()}
                       onChange={e => {
                         const selType = e.target.value;
                         const matchVeh = masterData?.vehicles?.find(v => v.name === selType);
