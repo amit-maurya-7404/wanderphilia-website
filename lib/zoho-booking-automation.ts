@@ -1363,10 +1363,16 @@ async function syncFinanceRecord(
     const paymentStatus = params.newBalanceDue <= 0 ? 'Full Paid' : 'Advance Paid';
 
     // BASE CLIENT REVENUE PAYLOAD (Client payments only)
+    const formattedStartDate = parseToZohoDate(params.travelStartDate);
+    const formattedEndDate = parseToZohoDate(params.travelEndDate);
+
     const finPayload: Record<string, any> = {
       Name: `${params.customerName} - ${params.destination} Tour`,
+      Enquiry_ID: params.itineraryId || undefined,
       Booking_ID: String(dealId),
       Email: params.customerEmail || undefined,
+      ...(formattedStartDate ? { Start_Date: formattedStartDate } : {}),
+      ...(formattedEndDate ? { End_Date: formattedEndDate } : {}),
       Total_Receivable_Amount: params.totalQuotationAmount,
       Total_Amount_Received: params.newTotalPaid,
       Balance_Receivable: params.newBalanceDue,

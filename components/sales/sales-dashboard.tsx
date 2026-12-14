@@ -1300,15 +1300,17 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
                                 )
                               )}
 
-                              <button
-                                type="button"
-                                onClick={() => openPayLinkModal(lead)}
-                                className="h-8 px-2.5 rounded-lg bg-emerald-950/70 hover:bg-emerald-900/70 border border-emerald-700/50 text-emerald-300 font-bold text-[11px] inline-flex items-center gap-1 cursor-pointer"
-                                title="Generate Personal Razorpay Payment Link & Send Invoice"
-                              >
-                                <CreditCard className="w-3.5 h-3.5" />
-                                <span>Pay Link</span>
-                              </button>
+                              {(lead.itineraries.length > 0 || lead.isHandedOver) && (
+                                <button
+                                  type="button"
+                                  onClick={() => openPayLinkModal(lead)}
+                                  className="h-8 px-2.5 rounded-lg bg-emerald-950/70 hover:bg-emerald-900/70 border border-emerald-700/50 text-emerald-300 font-bold text-[11px] inline-flex items-center gap-1 cursor-pointer"
+                                  title="Generate Personal Razorpay Payment Link & Send Invoice"
+                                >
+                                  <CreditCard className="w-3.5 h-3.5" />
+                                  <span>Pay Link</span>
+                                </button>
+                              )}
 
                               <button
                                 type="button"
