@@ -34,15 +34,17 @@ export async function POST(req: NextRequest) {
     }
 
     const body = await req.json().catch(() => null);
-    if (!body || !body.leadId) {
+    if (!body) {
       return NextResponse.json(
-        { success: false, error: 'Missing required field: leadId.' },
+        { success: false, error: 'Missing request payload.' },
         { status: 400 }
       );
     }
 
-    const leadId = String(body.leadId).trim();
-    const inquiryId = String(body.inquiryId || leadId).trim();
+    const rawLeadId = String(body.leadId || '').trim();
+    const isManualQuickLink = Boolean(body.isManualQuickLink) || !rawLeadId || rawLeadId === 'MANUAL';
+    const leadId = isManualQuickLink ? '' : rawLeadId;
+    const inquiryId = String(body.inquiryId || (isManualQuickLink ? `QUICK-${Date.now().toString().slice(-6)}` : leadId)).trim();
     const fullName = String(body.fullName || 'Valued Traveler').trim();
     const email = String(body.email || '').trim();
     const phone = String(body.phone || '').trim();
@@ -148,20 +150,22 @@ export async function POST(req: NextRequest) {
       createdAt: new Date(),
     });
 
-    // Update Zoho Lead quotation amount if provided + log note (non-blocking)
-    if (totalAmount > 0) {
-      updateZohoLeadCalculations(leadId, {
-        Final_Quotation_Amount: totalAmount,
-      }).catch(() => {});
-    }
+    // Update Zoho Lead quotation amount if provided + log note (only for real Zoho Leads)
+    if (leadId && /^\d+$/.test(leadId)) {
+      if (totalAmount > 0) {
+        updateZohoLeadCalculations(leadId, {
+          Final_Quotation_Amount: totalAmount,
+        }).catch(() => {});
+      }
 
-    addZohoLeadNote(
-      leadId,
-      `Razorpay ${typeLabel} Link Generated`,
-      `Generated personal Razorpay link for ${formatINR(linkAmount)} (Total Package: ${formatINR(
-        totalAmount > 0 ? totalAmount : linkAmount
-      )}).\nLink: ${createdLink.short_url}\nReference: ${referenceId}`
-    ).catch(() => {});
+      addZohoLeadNote(
+        leadId,
+        `Razorpay ${typeLabel} Link Generated`,
+        `Generated personal Razorpay link for ${formatINR(linkAmount)} (Total Package: ${formatINR(
+          totalAmount > 0 ? totalAmount : linkAmount
+        )}).\nLink: ${createdLink.short_url}\nReference: ${referenceId}`
+      ).catch(() => {});
+    }
 
     // Send Proforma Invoice + Payment Link Email if requested
     let emailSent = false;

@@ -112,6 +112,23 @@ export async function POST(req: NextRequest) {
 
     const todayIso = new Date().toISOString().split('T')[0];
 
+    // QUICK / MANUAL LINK PATH: No Zoho Lead or Finance ID attached -> just send confirmation emails
+    if (!zohoLeadId && !zohoFinanceId) {
+      if (customerEmail) {
+        sendEmail({
+          to: customerEmail,
+          subject: `Payment Received (${formatINR(paidAmount)}) — ${destination}`,
+          html: `<p>Hi <strong>${customerName}</strong>,</p><p>We have received your payment of <strong>${formatINR(paidAmount)}</strong> for <strong>${destination}</strong>.</p><p>Razorpay Reference: ${paymentId || paymentLinkId}</p>`,
+        }).catch(() => {});
+      }
+      sendEmail({
+        to: ADMIN_NOTIFICATION_EMAIL,
+        subject: `[Quick Link Paid] ${customerName} paid ${formatINR(paidAmount)}`,
+        html: `<p><strong>Client:</strong> ${customerName} (${inquiryId})</p><p><strong>Purpose:</strong> ${destination}</p><p><strong>Amount Paid:</strong> ${formatINR(paidAmount)}</p><p><strong>Razorpay ID:</strong> ${paymentId || paymentLinkId}</p>`,
+      }).catch(() => {});
+      return NextResponse.json({ success: true, quickLink: true, paidAmount });
+    }
+
     // FAST PATH: If link was generated from Zoho CRM Finance Module (2nd / 3rd Installment)
     if (zohoFinanceId) {
       try {

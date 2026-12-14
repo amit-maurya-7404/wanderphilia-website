@@ -241,6 +241,57 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
   const [confirmOptions, setConfirmOptions] = useState<any[]>([]);
   const [loadingConfirmOptions, setLoadingConfirmOptions] = useState<string | null>(null);
 
+  // Quick / Random Manual Payment Link Modal State
+  const [quickPayOpen, setQuickPayOpen] = useState<boolean>(false);
+  const [quickPayName, setQuickPayName] = useState<string>('');
+  const [quickPayEmail, setQuickPayEmail] = useState<string>('');
+  const [quickPayPhone, setQuickPayPhone] = useState<string>('');
+  const [quickPayDesc, setQuickPayDesc] = useState<string>('Custom Trip Payment');
+  const [quickPayAmount, setQuickPayAmount] = useState<string>('');
+  const [quickPaySendEmail, setQuickPaySendEmail] = useState<boolean>(true);
+  const [quickPayLoading, setQuickPayLoading] = useState<boolean>(false);
+  const [quickPayResult, setQuickPayResult] = useState<{ shortUrl: string; emailSent: boolean } | null>(null);
+
+  const handleGenerateQuickPayLink = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const amt = Number(quickPayAmount);
+    if (!quickPayName.trim() || !Number.isFinite(amt) || amt < 1) {
+      showToast('error', 'Enter client name and valid amount.');
+      return;
+    }
+    setQuickPayLoading(true);
+    try {
+      const res = await fetch('/api/sales/payment-link', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-sales-token': getSalesToken(),
+        },
+        body: JSON.stringify({
+          isManualQuickLink: true,
+          fullName: quickPayName.trim(),
+          email: quickPayEmail.trim(),
+          phone: quickPayPhone.trim(),
+          destination: quickPayDesc.trim() || 'Wanderphilia Trip',
+          totalAmount: amt,
+          linkAmount: amt,
+          paymentType: 'advance',
+          sendEmail: quickPaySendEmail && Boolean(quickPayEmail.trim()),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.error || 'Failed to create quick payment link.');
+      }
+      setQuickPayResult({ shortUrl: data.shortUrl, emailSent: Boolean(data.emailSent) });
+      showToast('success', 'Quick Razorpay Payment Link created!');
+    } catch (err: any) {
+      showToast('error', err?.message || 'Could not create quick payment link.');
+    } finally {
+      setQuickPayLoading(false);
+    }
+  };
+
   const showToast = useCallback((type: 'success' | 'error', text: string) => {
     setToastMsg({ type, text });
     setTimeout(() => setToastMsg(null), 4000);
@@ -716,6 +767,24 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <button
+              type="button"
+              onClick={() => {
+                setQuickPayName('');
+                setQuickPayEmail('');
+                setQuickPayPhone('');
+                setQuickPayDesc('Custom Trip Payment');
+                setQuickPayAmount('');
+                setQuickPaySendEmail(true);
+                setQuickPayResult(null);
+                setQuickPayOpen(true);
+              }}
+              className="h-11 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-black text-xs flex items-center gap-1.5 shadow-lg shadow-emerald-600/20 transition-all cursor-pointer"
+            >
+              <CreditCard className="w-4 h-4" />
+              <span>+ Quick Pay Link</span>
+            </button>
+
             <button
               type="button"
               onClick={handleExportCSV}
@@ -1827,6 +1896,188 @@ export function SalesDashboard({ onOpenGenerator, onSessionExpired }: SalesDashb
             fetchDashboardData(true);
           }}
         />
+      )}
+
+      {/* QUICK / MANUAL RANDOM PAYMENT LINK MODAL */}
+      {quickPayOpen && (
+        <div
+          onClick={() => setQuickPayOpen(false)}
+          className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4"
+        >
+          <div
+            onClick={e => e.stopPropagation()}
+            className="bg-slate-900 border border-slate-700 rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4"
+          >
+            <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div>
+                <h3 className="text-base font-black text-white flex items-center gap-2">
+                  <CreditCard className="w-4 h-4 text-emerald-400" />
+                  Quick / Random Payment Link
+                </h3>
+                <p className="text-xs text-slate-400 mt-0.5">
+                  Generate a custom Razorpay link for anyone without a Zoho Lead
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setQuickPayOpen(false)}
+                className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {quickPayResult ? (
+              <div className="space-y-4">
+                <div className="p-4 rounded-2xl bg-emerald-950/40 border border-emerald-500/40 space-y-2">
+                  <div className="text-xs font-bold text-emerald-300 flex items-center gap-1.5">
+                    <CheckCircle2 className="w-4 h-4" />
+                    Link Ready ({formatINR(Number(quickPayAmount))})
+                  </div>
+                  <div className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-orange-300 break-all">
+                    {quickPayResult.shortUrl}
+                  </div>
+                  {quickPayResult.emailSent && (
+                    <p className="text-[11px] text-emerald-300">
+                      Invoice &amp; Link emailed to <strong>{quickPayEmail}</strong>.
+                    </p>
+                  )}
+                </div>
+
+                <div className="flex flex-wrap justify-end gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      navigator.clipboard.writeText(quickPayResult.shortUrl);
+                      showToast('success', 'Payment link copied!');
+                    }}
+                    className="h-10 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer"
+                  >
+                    <Copy className="w-3.5 h-3.5" />
+                    Copy Link
+                  </button>
+                  {quickPayPhone && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const clean = quickPayPhone.replace(/[^\d]/g, '');
+                        const wa = clean.length === 10 ? `91${clean}` : clean;
+                        const msg = `Hi ${quickPayName},\n\nHere is your *Wanderphilia* payment link for *${quickPayDesc}*:\n\n*Amount:* ${formatINR(Number(quickPayAmount))}\n*Pay Securely:* ${quickPayResult.shortUrl}`;
+                        window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+                      }}
+                      className="h-10 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white inline-flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Send className="w-3.5 h-3.5" />
+                      WhatsApp
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setQuickPayOpen(false)}
+                    className="h-10 px-4 rounded-xl bg-slate-950 border border-slate-700 text-xs font-semibold text-slate-300 cursor-pointer"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <form onSubmit={handleGenerateQuickPayLink} className="space-y-3">
+                <div>
+                  <label className="block text-xs font-semibold text-slate-300 mb-1">Client Name*</label>
+                  <input
+                    type="text"
+                    required
+                    value={quickPayName}
+                    onChange={e => setQuickPayName(e.target.value)}
+                    placeholder="e.g. Rahul Sharma"
+                    className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-emerald-500"
+                  />
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-300 mb-1">Amount (INR)*</label>
+                    <input
+                      type="number"
+                      min={1}
+                      required
+                      value={quickPayAmount}
+                      onChange={e => setQuickPayAmount(e.target.value)}
+                      placeholder="e.g. 15000"
+                      className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-emerald-500/60 text-xs text-white font-bold focus:outline-none focus:border-emerald-400"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-300 mb-1">Phone (Optional)</label>
+                    <input
+                      type="text"
+                      value={quickPayPhone}
+                      onChange={e => setQuickPayPhone(e.target.value)}
+                      placeholder="9876543210"
+                      className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-emerald-500"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold text-slate-300 mb-1">Email (Optional — sends Invoice PDF)</label>
+                  <input
+                    type="email"
+                    value={quickPayEmail}
+                    onChange={e => setQuickPayEmail(e.target.value)}
+                    placeholder="client@email.com"
+                    className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-emerald-500"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold text-slate-300 mb-1">Purpose / Trip Name</label>
+                  <input
+                    type="text"
+                    value={quickPayDesc}
+                    onChange={e => setQuickPayDesc(e.target.value)}
+                    placeholder="e.g. Rajasthan Trip Advance"
+                    className="w-full h-10 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:outline-none focus:border-emerald-500"
+                  />
+                </div>
+                {quickPayEmail.trim() && (
+                  <label className="flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={quickPaySendEmail}
+                      onChange={e => setQuickPaySendEmail(e.target.checked)}
+                      className="rounded border-slate-600"
+                    />
+                    <span>Send Invoice PDF + Link via Email</span>
+                  </label>
+                )}
+                <div className="flex justify-end gap-2 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setQuickPayOpen(false)}
+                    className="h-10 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300 cursor-pointer"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={quickPayLoading}
+                    className="h-10 px-5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white text-xs font-black flex items-center gap-2 cursor-pointer disabled:opacity-50"
+                  >
+                    {quickPayLoading ? (
+                      <>
+                        <RefreshCw className="w-3.5 h-3.5 animate-spin" />
+                        <span>Generating...</span>
+                      </>
+                    ) : (
+                      <>
+                        <CreditCard className="w-3.5 h-3.5" />
+                        <span>Generate Link</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </form>
+            )}
+          </div>
+        </div>
       )}
     </div>
   );
