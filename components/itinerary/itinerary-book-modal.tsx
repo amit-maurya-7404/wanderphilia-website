@@ -527,28 +527,34 @@ export function ItineraryBookModal({
 
                 {/* Complete Pricing Breakdown Summary Strip */}
                 <div className="pt-2 border-t border-white/20 space-y-1.5 text-xs">
-                  {perAdultPrice > 0 && (effectiveGstPct > 0 || effectiveTcsPct > 0) && (() => {
-                    const perPersonGst = Math.round(perAdultPrice * (effectiveGstPct / 100));
-                    const perPersonTcs = effectiveTcsPct > 0 ? Math.round(perAdultPrice * (effectiveTcsPct / 100)) : 0;
-                    const perPersonTotal = perAdultPrice + perPersonGst + perPersonTcs;
-                    return (
-                      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-amber-100/95 font-medium">
-                        <span>Per Person: <strong className="text-white font-bold">₹{perAdultPrice.toLocaleString('en-IN')}</strong></span>
-                        <span className="text-white/40">+</span>
-                        <span>{effectiveGstPct}% GST: <strong className="text-white font-bold">₹{perPersonGst.toLocaleString('en-IN')}</strong></span>
-                        {perPersonTcs > 0 && (
-                          <>
+                  {(effectiveGstPct > 0 || effectiveTcsPct > 0) &&
+                    [
+                      { label: 'Per Adult', suffix: 'pp', price: perAdultPrice },
+                      { label: 'Per Kid', suffix: 'per kid', price: perKidPrice || 0 },
+                    ]
+                      .filter((row) => row.price > 0)
+                      .map((row) => {
+                        const rowGst = Math.round(row.price * (effectiveGstPct / 100));
+                        const rowTcs = effectiveTcsPct > 0 ? Math.round(row.price * (effectiveTcsPct / 100)) : 0;
+                        const rowTotal = row.price + rowGst + rowTcs;
+                        return (
+                          <div key={row.label} className="flex flex-wrap items-center gap-x-2 gap-y-1 text-amber-100/95 font-medium">
+                            <span>{row.label}: <strong className="text-white font-bold">₹{row.price.toLocaleString('en-IN')}</strong></span>
                             <span className="text-white/40">+</span>
-                            <span>{effectiveTcsPct}% TCS: <strong className="text-white font-bold">₹{perPersonTcs.toLocaleString('en-IN')}</strong></span>
-                          </>
-                        )}
-                        <span className="text-white/40">=</span>
-                        <span className="inline-flex items-center gap-1 bg-white/15 text-amber-200 border border-white/25 px-2 py-0.5 rounded-full font-bold">
-                          ₹{perPersonTotal.toLocaleString('en-IN')}/- pp
-                        </span>
-                      </div>
-                    );
-                  })()}
+                            <span>{effectiveGstPct}% GST: <strong className="text-white font-bold">₹{rowGst.toLocaleString('en-IN')}</strong></span>
+                            {rowTcs > 0 && (
+                              <>
+                                <span className="text-white/40">+</span>
+                                <span>{effectiveTcsPct}% TCS: <strong className="text-white font-bold">₹{rowTcs.toLocaleString('en-IN')}</strong></span>
+                              </>
+                            )}
+                            <span className="text-white/40">=</span>
+                            <span className="inline-flex items-center gap-1 bg-white/15 text-amber-200 border border-white/25 px-2 py-0.5 rounded-full font-bold">
+                              ₹{rowTotal.toLocaleString('en-IN')}/- {row.suffix}
+                            </span>
+                          </div>
+                        );
+                      })}
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
                     <div className="text-amber-200/95 font-medium">
                       Total (without GST): <strong className="text-white font-bold">₹{resolvedBaseAmount.toLocaleString('en-IN')}</strong>
