@@ -11,7 +11,7 @@ const DISK_CACHE_PATH = path.join(process.cwd(), 'data', 'zoho-master-data.json'
 
 let cachedMasterData: any = null;
 let lastCacheTime = 0;
-const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes in memory
+const CACHE_TTL_MS = 2 * 60 * 1000; // 2 minutes in memory
 
 function loadDiskCache(): any | null {
   try {
@@ -42,19 +42,9 @@ export async function GET(req: NextRequest) {
   try {
     const isRefresh = req.nextUrl.searchParams.has('refresh');
 
-    // Return in-memory cache if fresh
+    // Return in-memory cache if fresh (unless ?refresh is requested)
     if (!isRefresh && cachedMasterData && Date.now() - lastCacheTime < CACHE_TTL_MS) {
       return NextResponse.json(cachedMasterData);
-    }
-
-    // Return disk cache immediately if not a hard refresh and memory is cold
-    if (!isRefresh && !cachedMasterData) {
-      const diskData = loadDiskCache();
-      if (diskData) {
-        cachedMasterData = diskData;
-        lastCacheTime = Date.now();
-        return NextResponse.json(diskData);
-      }
     }
 
     const token = await getZohoAccessToken();

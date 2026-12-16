@@ -4273,11 +4273,11 @@ export default function SheetItineraryPage() {
   };
 
   // Fetch Master Data directly from Zoho CRM Custom Modules (Activities_and_Experiences, Hotel, Vehicles)
-  const handleFetchZohoMasterData = async () => {
+  const handleFetchZohoMasterData = async (forceRefresh = false) => {
     setLoadingZohoMaster(true);
     setZohoMasterError(null);
     try {
-      const res = await fetch(`/api/zoho/master-data?_t=${Date.now()}`);
+      const res = await fetch(`/api/zoho/master-data?_t=${Date.now()}${forceRefresh === true ? '&refresh=1' : ''}`);
       const data = await res.json();
       if (!res.ok || !data.success) throw new Error(data.error || 'Failed to fetch Zoho master data');
 
@@ -7160,7 +7160,7 @@ export default function SheetItineraryPage() {
                 </div>
 
                 <Button
-                  onClick={handleFetchZohoMasterData}
+                  onClick={() => handleFetchZohoMasterData(true)}
                   disabled={loadingZohoMaster}
                   size="sm"
                   className="h-9 px-4 bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs rounded-xl shrink-0 shadow-xs flex items-center justify-center gap-2"
