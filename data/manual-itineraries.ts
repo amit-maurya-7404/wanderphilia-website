@@ -13414,6 +13414,27 @@ export function itineraryDocumentToManualItinerary(itinerary: ItineraryDocument)
     tcsAmount = 0;
   }
 
+  // Guard against tax-inclusive perAdultPrice (from sales generator) causing double GST
+  let normalizedPerAdultPrice = perAdultPrice;
+  if (
+    normalizedPerAdultPrice &&
+    normalizedPerAdultPrice > 0 &&
+    adults > 0 &&
+    baseAmount &&
+    baseAmount > 0 &&
+    finalQuotationAmount &&
+    finalQuotationAmount > baseAmount &&
+    (!perKidPrice || perKidPrice <= 0)
+  ) {
+    const adultSum = normalizedPerAdultPrice * adults;
+    if (
+      Math.abs(adultSum - finalQuotationAmount) <= 50 &&
+      Math.abs(adultSum - baseAmount) > 50
+    ) {
+      normalizedPerAdultPrice = Math.round(baseAmount / adults);
+    }
+  }
+
   const manualDayPlans: ManualDayPlan[] = (itinerary.dayPlans || []).map((dp, idx) => {
     let cleanTitle = dp.title || '';
     cleanTitle = cleanTitle.replace(/^Day\s*\d+\s*[|:–-]\s*/i, '');
@@ -13654,7 +13675,7 @@ export function itineraryDocumentToManualItinerary(itinerary: ItineraryDocument)
     finalQuotationAmount,
     baseQuotationAmount: itinerary.baseQuotationAmount ?? itinerary.rawZohoData?.baseQuotationAmount,
     marginPercentage: itinerary.marginPercentage ?? itinerary.rawZohoData?.marginPercentage,
-    perAdultPrice,
+    perAdultPrice: normalizedPerAdultPrice,
     perKidPrice,
     adults,
     kids,

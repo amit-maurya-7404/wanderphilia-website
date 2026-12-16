@@ -151,6 +151,26 @@ export function ItineraryBookModal({
 
   const resolvedGrandTotal = totalQuotationAmount || (resolvedBaseAmount + resolvedGstAmount + resolvedTcsAmount);
 
+  // Guard against tax-inclusive perAdultPrice causing double GST in display
+  const effectivePerAdultBase = (() => {
+    if (
+      perAdultPrice > 0 &&
+      adults > 0 &&
+      resolvedBaseAmount > 0 &&
+      resolvedGrandTotal > resolvedBaseAmount &&
+      (!perKidPrice || perKidPrice <= 0)
+    ) {
+      const adultSum = perAdultPrice * adults;
+      if (
+        Math.abs(adultSum - resolvedGrandTotal) <= 50 &&
+        Math.abs(adultSum - resolvedBaseAmount) > 50
+      ) {
+        return Math.round(resolvedBaseAmount / adults);
+      }
+    }
+    return perAdultPrice;
+  })();
+
   // Compute default payment type based on current paid stage
   const getDefaultPaymentType = (): ItineraryPaymentType => {
     if (initialPaymentType) {
@@ -517,7 +537,7 @@ export function ItineraryBookModal({
                   <span>Guest: <strong className="text-white font-bold">{clientDisplayName}</strong></span>
                   <span>•</span>
                   <span>
-                    Rate: <strong className="text-white font-bold">₹{perAdultPrice.toLocaleString('en-IN')}/adult</strong>
+                    Rate: <strong className="text-white font-bold">₹{effectivePerAdultBase.toLocaleString('en-IN')}/adult</strong>
                     {perKidPrice && perKidPrice > 0 ? (
                       <span> + <strong className="text-white font-bold">₹{perKidPrice.toLocaleString('en-IN')}/kid</strong></span>
                     ) : null}
@@ -529,7 +549,7 @@ export function ItineraryBookModal({
                 <div className="pt-2 border-t border-white/20 space-y-1.5 text-xs">
                   {(effectiveGstPct > 0 || effectiveTcsPct > 0) &&
                     [
-                      { label: 'Per Adult', suffix: 'pp', price: perAdultPrice },
+                      { label: 'Per Adult', suffix: 'pp', price: effectivePerAdultBase },
                       { label: 'Per Kid', suffix: 'per kid', price: perKidPrice || 0 },
                     ]
                       .filter((row) => row.price > 0)
