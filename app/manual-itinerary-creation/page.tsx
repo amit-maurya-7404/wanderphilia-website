@@ -37,7 +37,11 @@ import { Textarea } from '@/components/ui/textarea';
 
 interface ManualDayPlan {
   dayNumber: number;
+  date?: string;
   title: string;
+  route?: string;
+  durationNote?: string;
+  intro?: string;
   fromCity: string;
   enRouteStops: string[];
   toCity: string;
@@ -46,6 +50,7 @@ interface ManualDayPlan {
   dinner: boolean;
   guidedTour: boolean;
   sightseeingPoints: string[];
+  sections?: Array<{ title: string; items: string[] }>;
 }
 
 interface HotelItem {
@@ -180,6 +185,11 @@ export default function ManualItineraryCreationPage() {
   const [finalQuotation, setFinalQuotation] = useState<string>('');
   const [perAdultPrice, setPerAdultPrice] = useState<string>('');
   const [perKidPrice, setPerKidPrice] = useState<string>('');
+  const [gstPercentage, setGstPercentage] = useState<string>('5');
+  const [tcsPercentage, setTcsPercentage] = useState<string>('0');
+  const [childPricingNote, setChildPricingNote] = useState<string>('');
+  const [highlights, setHighlights] = useState<string[]>([]);
+  const [routeSummary, setRouteSummary] = useState<string>('');
   const [advanceAmount, setAdvanceAmount] = useState<string>('');
   const [balanceAmount, setBalanceAmount] = useState<string>('');
   const [specialRequirements, setSpecialRequirements] = useState('');
@@ -635,9 +645,23 @@ export default function ManualItineraryCreationPage() {
 
       if (data.adults !== undefined) setAdults(Number(data.adults));
       if (data.kids !== undefined) setKids(Number(data.kids));
+      if (Array.isArray(data.pricing?.kidsDetails) && data.pricing.kidsDetails.length > 0) {
+        setKidsDetails(
+          data.pricing.kidsDetails.map((kd: any, idx: number) => ({
+            childIndex: idx + 1,
+            age: Number(kd.age) || 5,
+            bedType: kd.bedType === 'extra_bed' ? 'extra_bed' : 'without_bed',
+            notes: kd.notes || (kd.isComplimentary ? 'FOC (complimentary)' : '')
+          }))
+        );
+      }
 
       if (data.vehicleType) setVehicleType(data.vehicleType);
       if (data.mealPlan) handleMealPlanChange(data.mealPlan);
+      if (data.routeSummary) setRouteSummary(data.routeSummary);
+      if (Array.isArray(data.highlights) && data.highlights.length > 0) {
+        setHighlights(data.highlights.map((h: any) => String(h).trim()).filter(Boolean));
+      }
 
       // Day Plans
       const incomingDays = (Array.isArray(data.dayPlans) && data.dayPlans.length > 0)
@@ -653,7 +677,11 @@ export default function ManualItineraryCreationPage() {
 
           return {
             dayNumber: dp.day || dp.dayNumber || idx + 1,
+            date: dp.date || undefined,
             title: dp.title || `Day ${idx + 1} — Exploration`,
+            route: dp.route || undefined,
+            durationNote: dp.durationNote || undefined,
+            intro: dp.intro || undefined,
             fromCity: dp.fromCity || '',
             enRouteStops: Array.isArray(dp.enRouteStops) ? dp.enRouteStops : [],
             toCity: dp.toCity || dp.stayLocation || destination || '',
@@ -661,7 +689,8 @@ export default function ManualItineraryCreationPage() {
             lunch: Boolean(dp.meals?.lunch),
             dinner: Boolean(dp.meals?.dinner),
             guidedTour: dp.guidedTour !== undefined ? Boolean(dp.guidedTour) : true,
-            sightseeingPoints: cleanPoints.length > 0 ? cleanPoints : ['Sightseeing & local exploration.']
+            sightseeingPoints: cleanPoints.length > 0 ? cleanPoints : ['Sightseeing & local exploration.'],
+            sections: Array.isArray(dp.sections) && dp.sections.length > 0 ? dp.sections : undefined
           };
         });
         setManualDays(mappedDays);
@@ -690,11 +719,22 @@ export default function ManualItineraryCreationPage() {
         setCustomMoments(data.moments);
       }
 
-      // Costing
+      // Inclusions & Exclusions
+      if (Array.isArray(data.inclusions) && data.inclusions.length > 0) {
+        setInclusions(data.inclusions.map((s: any) => String(s).trim()).filter(Boolean));
+      }
+      if (Array.isArray(data.exclusions) && data.exclusions.length > 0) {
+        setExclusions(data.exclusions.map((s: any) => String(s).trim()).filter(Boolean));
+      }
+
+      // Costing & Taxes
       if (data.pricing?.baseAmount) setBaseQuotation(String(data.pricing.baseAmount));
       if (data.pricing?.finalQuotationAmount) setFinalQuotation(String(data.pricing.finalQuotationAmount));
       if (data.pricing?.perAdultPrice) setPerAdultPrice(String(data.pricing.perAdultPrice));
       if (data.pricing?.perKidPrice) setPerKidPrice(String(data.pricing.perKidPrice));
+      if (data.pricing?.gstPercentage !== undefined) setGstPercentage(String(data.pricing.gstPercentage));
+      if (data.pricing?.tcsPercentage !== undefined) setTcsPercentage(String(data.pricing.tcsPercentage));
+      if (data.pricing?.childPricingNote) setChildPricingNote(String(data.pricing.childPricingNote));
       if (data.pricing?.advanceAmount) setAdvanceAmount(String(data.pricing.advanceAmount));
 
       setMultimodalSummary(`Successfully parsed ${incomingDays.length} days and details into the form!`);
@@ -746,7 +786,11 @@ export default function ManualItineraryCreationPage() {
       creationMode: 'manual',
       manualDayPlans: manualDays.map(md => ({
         dayNumber: md.dayNumber,
+        date: md.date,
         title: md.title,
+        route: md.route,
+        durationNote: md.durationNote,
+        intro: md.intro,
         fromCity: md.fromCity,
         enRouteStops: md.enRouteStops,
         toCity: md.toCity,
@@ -756,9 +800,12 @@ export default function ManualItineraryCreationPage() {
         lunch: md.lunch,
         dinner: md.dinner,
         guidedTour: md.guidedTour,
-        sightseeingPoints: md.sightseeingPoints.filter(p => p && p.trim())
+        sightseeingPoints: md.sightseeingPoints.filter(p => p && p.trim()),
+        sections: md.sections
       })),
       moments: customMoments.filter(m => m && m.trim()),
+      highlights: highlights.filter(h => h && h.trim()),
+      routeSummary: routeSummary || undefined,
       inclusions: inclusions.filter(s => s && s.trim()),
       exclusions: exclusions.filter(s => s && s.trim()),
       baseQuotationAmount: baseQuotation ? Number(baseQuotation) : undefined,
@@ -766,6 +813,12 @@ export default function ManualItineraryCreationPage() {
       finalQuotationAmount: finalQuotation ? Number(finalQuotation) : undefined,
       perAdultPrice: perAdultPrice ? Number(perAdultPrice) : undefined,
       perKidPrice: perKidPrice ? Number(perKidPrice) : undefined,
+      gstPercentage: gstPercentage !== '' ? Number(gstPercentage) : 5,
+      tcsPercentage: tcsPercentage !== '' ? Number(tcsPercentage) : 0,
+      gstAmount: baseQuotation ? Math.round(Number(baseQuotation) * ((Number(gstPercentage) || 0) / 100)) : undefined,
+      tcsAmount: baseQuotation && Number(tcsPercentage) > 0 ? Math.round(Number(baseQuotation) * (Number(tcsPercentage) / 100)) : 0,
+      childPricingNote: childPricingNote || undefined,
+      showWithoutTaxesInProposal: true,
       advanceAmountPaid: advanceAmount ? Number(advanceAmount) : undefined,
       balancePendingAmount: balanceAmount ? Number(balanceAmount) : undefined,
       specialRequirements,
@@ -1791,6 +1844,69 @@ export default function ManualItineraryCreationPage() {
                 className="bg-slate-950 border border-amber-500/50 text-xs text-amber-300 rounded-xl h-9 font-mono font-black"
               />
             </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 border-t border-slate-800/80">
+            <div>
+              <label className="block text-xs font-bold text-slate-300 mb-1">
+                GST (%)
+              </label>
+              <Input
+                type="number"
+                value={gstPercentage}
+                onChange={e => setGstPercentage(e.target.value)}
+                className="bg-slate-950 border border-slate-700 text-xs text-white rounded-xl h-9 font-mono"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-bold text-slate-300 mb-1">
+                TCS (%) (2% for International)
+              </label>
+              <Input
+                type="number"
+                value={tcsPercentage}
+                onChange={e => setTcsPercentage(e.target.value)}
+                className="bg-slate-950 border border-slate-700 text-xs text-white rounded-xl h-9 font-mono"
+              />
+            </div>
+            <div className="flex flex-col justify-end">
+              <Button
+                type="button"
+                onClick={() => {
+                  const aCount = Number(adults) || 0;
+                  const kCount = Number(kids) || 0;
+                  const aPrice = Number(perAdultPrice) || 0;
+                  const kPrice = Number(perKidPrice) || 0;
+                  const calcBase = aPrice * aCount + kPrice * kCount || Number(baseQuotation) || 0;
+                  const gPct = Number(gstPercentage) || 0;
+                  const tPct = Number(tcsPercentage) || 0;
+                  const gAmt = Math.round(calcBase * (gPct / 100));
+                  const tAmt = tPct > 0 ? Math.round(calcBase * (tPct / 100)) : 0;
+                  const grand = calcBase + gAmt + tAmt;
+                  if (calcBase > 0) {
+                    setBaseQuotation(String(calcBase));
+                    setFinalQuotation(String(grand));
+                    setAdvanceAmount(String(Math.round(grand * 0.1)));
+                  }
+                }}
+                className="h-9 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold rounded-xl"
+              >
+                Auto-Calculate Base + GST + TCS
+              </Button>
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-slate-300 mb-1">
+              Child &amp; Pricing Note (Shown on Quotation Card)
+            </label>
+            <Input
+              type="text"
+              placeholder="e.g. 2 Adults × ₹68,495/- + 1 Child (5 yrs) × ₹25,459/- + 1 Infant FOC (+ 5% GST & 2% TCS extra)"
+              value={childPricingNote}
+              onChange={e => setChildPricingNote(e.target.value)}
+              className="bg-slate-950 border border-slate-700 text-xs text-slate-200 rounded-xl h-9"
+            />
           </div>
         </div>
 

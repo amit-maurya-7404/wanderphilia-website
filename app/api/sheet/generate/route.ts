@@ -372,18 +372,28 @@ export async function POST(req: NextRequest) {
 
         return {
           day: mdp.dayNumber || idx + 1,
+          date: mdp.date ? String(mdp.date).trim() : undefined,
           title: dayTitle,
-          description: dayDesc,
+          route: mdp.route ? String(mdp.route).trim() : undefined,
+          durationNote: mdp.durationNote ? String(mdp.durationNote).trim() : undefined,
+          intro: mdp.intro ? String(mdp.intro).trim() : undefined,
+          description: mdp.intro ? String(mdp.intro).trim() : dayDesc,
           stayLocation: toCity || fromCity || '',
           meals: mealsStr,
           activities: cleanPoints.length > 0 ? cleanPoints.slice(0, 4) : [dayTitle],
-          timeline: timeline.length > 0 ? timeline : [dayTitle]
+          timeline: timeline.length > 0 ? timeline : [dayTitle],
+          sections: Array.isArray(mdp.sections) && mdp.sections.length > 0 ? mdp.sections : undefined
         };
       });
 
-      const customHighlights = rawBody.manualDayPlans
-        .map((mdp: any) => mdp.title ? String(mdp.title).replace(/^Day\s*\d+\s*[|:–-]\s*/i, '').trim() : '')
-        .filter(Boolean);
+      const providedHighlights = Array.isArray(rawBody.highlights)
+        ? rawBody.highlights.map((h: any) => String(h).trim()).filter(Boolean)
+        : [];
+      const customHighlights = providedHighlights.length > 0
+        ? providedHighlights
+        : rawBody.manualDayPlans
+            .map((mdp: any) => mdp.title ? String(mdp.title).replace(/^Day\s*\d+\s*[|:–-]\s*/i, '').trim() : '')
+            .filter(Boolean);
       if (customHighlights.length > 0) {
         resolvedHighlights = customHighlights.slice(0, 8);
       }
@@ -437,6 +447,26 @@ export async function POST(req: NextRequest) {
       ? Number(perKidPrice || rawBody.perKidPrice)
       : (aiContent.perKidPrice || perKidPrice);
 
+    const isIntlDest = String(destinationType || '').toLowerCase().includes('international');
+    const effectiveGstPct = (isManual && rawBody.gstPercentage !== undefined && rawBody.gstPercentage !== '')
+      ? Number(rawBody.gstPercentage)
+      : (aiContent.gstPercentage ?? 5);
+    const effectiveTcsPct = (isManual && rawBody.tcsPercentage !== undefined && rawBody.tcsPercentage !== '')
+      ? Number(rawBody.tcsPercentage)
+      : (isManual ? (isIntlDest ? 2 : 0) : (aiContent.tcsPercentage ?? 0));
+
+    const effectiveGstAmount = (isManual && rawBody.gstAmount !== undefined && rawBody.gstAmount !== '')
+      ? Number(rawBody.gstAmount)
+      : (effectiveBaseQuotation ? Math.round(effectiveBaseQuotation * (effectiveGstPct / 100)) : aiContent.gstAmount);
+    const effectiveTcsAmount = (isManual && rawBody.tcsAmount !== undefined && rawBody.tcsAmount !== '')
+      ? Number(rawBody.tcsAmount)
+      : (effectiveBaseQuotation && effectiveTcsPct > 0 ? Math.round(effectiveBaseQuotation * (effectiveTcsPct / 100)) : aiContent.tcsAmount);
+
+    const computedFinalFromBase = effectiveBaseQuotation
+      ? (effectiveBaseQuotation + (effectiveGstAmount || 0) + (effectiveTcsAmount || 0))
+      : undefined;
+    const resolvedFinalQuotation = effectiveFinalQuotation || computedFinalFromBase;
+
     // 4. Assemble Itinerary Document
     const itineraryDoc: ItineraryDocument = {
       id: uniqueId,
@@ -446,6 +476,7 @@ export async function POST(req: NextRequest) {
       subTitle: travelStyle || aiContent.subTitle,
       description: aiContent.description,
       destination: destination || aiContent.destination,
+      routeSummary: rawBody.routeSummary ? String(rawBody.routeSummary).trim() : undefined,
       travelStyle: travelStyle || aiContent.travelStyle || 'Family Trip',
       tripType: tripType || aiContent.tripType || 'Customised Trip',
       noOfDays: noOfDays || aiContent.noOfDays || 5,
@@ -455,7 +486,7 @@ export async function POST(req: NextRequest) {
       hotelName: primaryHotel,
       roomCategory: primaryRoom,
       mealPlan: mealPlan || aiContent.mealPlan,
-      finalQuotationAmount: effectiveFinalQuotation,
+      finalQuotationAmount: resolvedFinalQuotation,
       baseQuotationAmount: effectiveBaseQuotation,
       marginPercentage,
       perAdultPrice: effectivePerAdultPrice,
@@ -464,12 +495,14 @@ export async function POST(req: NextRequest) {
       kids,
       kidsDetails: rawBody.kidsDetails || rawBody.childrenDetails || [],
       childrenDetails: rawBody.childrenDetails || rawBody.kidsDetails || [],
+      childPricingNote: rawBody.childPricingNote ? String(rawBody.childPricingNote).trim() : undefined,
+      showWithoutTaxesInProposal: rawBody.showWithoutTaxesInProposal !== undefined ? Boolean(rawBody.showWithoutTaxesInProposal) : true,
       hotels,
-      baseAmount: aiContent.baseAmount,
-      gstPercentage: aiContent.gstPercentage || 5,
-      tcsPercentage: aiContent.tcsPercentage || 0,
-      gstAmount: aiContent.gstAmount,
-      tcsAmount: aiContent.tcsAmount,
+      baseAmount: effectiveBaseQuotation,
+      gstPercentage: effectiveGstPct,
+      tcsPercentage: effectiveTcsPct,
+      gstAmount: effectiveGstAmount,
+      tcsAmount: effectiveTcsAmount,
       advanceAmountPaid,
       balancePendingAmount,
       enableOnlineBooking: true,

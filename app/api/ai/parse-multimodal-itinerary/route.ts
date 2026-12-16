@@ -131,13 +131,18 @@ CRITICAL EXTRACTION REQUIREMENTS:
    - NEVER summarize, condense, shorten, paraphrase, or rewrite the user's day-by-day text!
    - For each day:
      - "day": integer (1, 2, ...)
+     - "date": date string if mentioned in source (e.g. "06 Jan", "18 Dec"), else ""
      - "title": Preserve the EXACT day heading/title from the source text (e.g., if the input has "DAY 1\nArrival in Bagdogra. Transfer to Phuentsholing.", use "Day 1 — Arrival in Bagdogra. Transfer to Phuentsholing."). Do NOT invent a new title if one is already given.
+     - "route": concise route arrow string (e.g. "Phu Quoc Airport → Phu Quoc Hotel")
+     - "durationNote": transfer/guide mode badge if mentioned (e.g. "Driver Only (Airport Transfer)", "SIC Tour (Full Day)", "Driver + Guide")
+     - "intro": concise 1-2 sentence luxury overview of that day's flow
      - "fromCity": starting city
      - "toCity": destination or night stay city
      - "enRouteStops": string array of stops en route
      - "meals": { "breakfast": boolean, "lunch": boolean, "dinner": boolean }
      - "guidedTour": boolean
      - "sightseeingPoints": array of strings containing the COMPLETE, WORD-FOR-WORD, VERBATIM sentences/lines/bullets from that day's write-up in the source text. Keep EVERY sentence and detail intact (including full narrative sentences, timings, hotel check-in, and overnight stay lines). Only split multi-sentence paragraphs into individual sentences/lines for clean bullet display—DO NOT omit, shorten, or reword anything!
+     - "sections": optional array of { "title": string, "items": string[] } for special ticket notes or caveats mentioned for that day
 
 2. HOTEL STAYS (CRITICAL - EXTRACT EVERY PROPERTY AND NIGHTS):
    - Extract all accommodation properties into "hotelStays" array:
@@ -173,20 +178,23 @@ CRITICAL EXTRACTION REQUIREMENTS:
        - "hotelName", "rating", "checkIn", "checkOut", "nights", "roomsCount", "roomCategory", "totalCost", "inclusions", "note"
 
 6. PAX & PRICING BREAKDOWN:
-   - Accurately detect pricing:
-     - If "22,250/- per person" or "Costing Per Person: 28,590/-" is given:
-       - "perAdultPrice": number (e.g. 28590)
-       - "perKidPrice": number or null
-       - "baseAmount": perAdultPrice * adults (e.g. 85770)
-       - "finalQuotationAmount": total package price without GST (e.g. 85770)
-       - "advanceAmount": number or null
-   - "adults": number (e.g. 3)
-   - "kids": number (e.g. 0)
-   - "kidsDetails": array of { "age": number, "notes": string, "isComplimentary": boolean, "price": number }
+   - Accurately detect pax counts and pricing (NEVER confuse "4 Star" with 4 adults!):
+     - "adults": integer count of paying adults (default 2 if unclear)
+     - "kids": integer count of paying kids (e.g. child with/without extra bed who has a price; do NOT include FOC infants in paying "kids" count if they are free, list them in "kidsDetails" with isComplimentary: true)
+     - "perAdultPrice": number (e.g. 68495)
+     - "perKidPrice": number or null (e.g. 25459)
+     - "baseAmount": (perAdultPrice * adults) + ((perKidPrice || 0) * kids)
+     - "gstPercentage": 5
+     - "tcsPercentage": 2 for International destinations, 0 for India
+     - "childPricingNote": clear summary string (e.g. "2 Adults × ₹68,495/- + 1 Child (5 yrs, no extra bed) × ₹25,459/- + 1 Infant (1 yr) FOC = ₹1,62,449/- (+ 5% GST & 2% TCS extra).")
+     - "advanceAmount": number or null
+   - "kidsDetails": array of { "age": number, "bedType": "extra_bed" | "without_bed", "notes": string, "isComplimentary": boolean, "price": number }
 
-7. VEHICLE & MEAL PLAN:
-   - "vehicleType": Exact vehicle (e.g. "Comfortable Sedan Swift Dzire for the whole trip from Chandigarh - Chandigarh", "Dedicated Private Mountain Vehicle")
-   - "mealPlan": Exact meal plan (e.g. "Jain Breakfast & Dinner (Except Day 1 Breakfast & Day 7 Dinner)", "Daily Breakfast & Dinner")
+7. VEHICLE, MEAL PLAN, HIGHLIGHTS & ROUTE SUMMARY:
+   - "vehicleType": Exact vehicle (e.g. "Van Transfers + SIC Coach & Express Speedboat Tours", "Dedicated Private AC Vehicle")
+   - "mealPlan": Exact meal plan (e.g. "Daily Breakfast (Except Day 1) + Hon Thom Buffet Lunch + Hoi An Local Dinner")
+   - "routeSummary": concise night split (e.g. "3N Phu Quoc | 3N Da Nang | 1N Hanoi")
+   - "highlights": array of 5-7 concise key highlights of the package
 
 8. INCLUSIONS & EXCLUSIONS:
    - "inclusions": Comprehensive string array matching the package
@@ -211,7 +219,7 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
 
     // 4. Send to Groq AI
     const groqApiKey = process.env.GROQ_API_KEY || '';
-    const groqModels = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.8-27b'];
+    const groqModels = ['openai/gpt-oss-120b', 'llama-3.3-70b-versatile', 'openai/gpt-oss-20b', 'qwen/qwen3.8-27b'];
 
     for (const model of groqModels) {
       try {
@@ -300,7 +308,7 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
         results.push({
           day: dayNum,
           title: titleLine.replace(/^Day\s*\d+\s*[–—:-]*\s*/i, `Day ${dayNum} – `),
-          fromCity: fromCity || (dayNum === 1 ? 'Chandigarh' : ''),
+          fromCity: fromCity || '',
           toCity: toCity || 'Destination',
           enRouteStops: [],
           meals: {
@@ -397,13 +405,28 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
       }
       parsedResult.moments = cleanMoments;
 
-      // 3. Ensure Pricing is fully synchronized whether nested in pricing or flat at root
+      // 3. Ensure Pricing & Taxes are fully synchronized whether nested in pricing or flat at root
       const rawPerAdult = Number(parsedResult.pricing?.perAdultPrice || parsedResult.perAdultPrice) || 0;
       const rawPerKid = Number(parsedResult.pricing?.perKidPrice || parsedResult.perKidPrice) || 0;
-      const adults = Number(parsedResult.pricing?.adults || parsedResult.adults || 3);
-      const kids = Number(parsedResult.pricing?.kids || parsedResult.kids || 0);
-      const baseCalc = rawPerAdult * adults;
-      const finalCalc = Number(parsedResult.pricing?.finalQuotationAmount || parsedResult.finalQuotationAmount) || baseCalc;
+      const adults = Number(parsedResult.pricing?.adults ?? parsedResult.adults ?? 2) || 2;
+      const kids = Number(parsedResult.pricing?.kids ?? parsedResult.kids ?? 0) || 0;
+      const computedBase = (rawPerAdult * adults) + (rawPerKid * kids);
+      const rawBase = Number(parsedResult.pricing?.baseAmount || parsedResult.baseAmount) || 0;
+      const baseCalc = computedBase > 0 ? computedBase : rawBase;
+
+      const isIntl = String(parsedResult.destinationType || '').toLowerCase().includes('international');
+      const gstPercentage = parsedResult.pricing?.gstPercentage !== undefined
+        ? Number(parsedResult.pricing.gstPercentage)
+        : (parsedResult.gstPercentage !== undefined ? Number(parsedResult.gstPercentage) : 5);
+      const tcsPercentage = parsedResult.pricing?.tcsPercentage !== undefined
+        ? Number(parsedResult.pricing.tcsPercentage)
+        : (parsedResult.tcsPercentage !== undefined ? Number(parsedResult.tcsPercentage) : (isIntl ? 2 : 0));
+
+      const gstAmount = baseCalc > 0 ? Math.round(baseCalc * (gstPercentage / 100)) : 0;
+      const tcsAmount = baseCalc > 0 && tcsPercentage > 0 ? Math.round(baseCalc * (tcsPercentage / 100)) : 0;
+      const finalCalc = baseCalc > 0
+        ? (baseCalc + gstAmount + tcsAmount)
+        : (Number(parsedResult.pricing?.finalQuotationAmount || parsedResult.finalQuotationAmount) || 0);
       const advCalc = Number(parsedResult.pricing?.advanceAmount || parsedResult.advanceAmount) || (finalCalc > 0 ? Math.round(finalCalc * 0.1) : 0);
 
       parsedResult.pricing = {
@@ -412,12 +435,24 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
         perAdultPrice: rawPerAdult > 0 ? rawPerAdult : null,
         perKidPrice: rawPerKid > 0 ? rawPerKid : null,
         baseAmount: baseCalc > 0 ? baseCalc : null,
+        gstPercentage,
+        gstAmount,
+        tcsPercentage,
+        tcsAmount,
         finalQuotationAmount: finalCalc > 0 ? finalCalc : null,
         advanceAmount: advCalc > 0 ? advCalc : null,
-        kidsDetails: parsedResult.kidsDetails || []
+        childPricingNote: parsedResult.pricing?.childPricingNote || parsedResult.childPricingNote || '',
+        kidsDetails: parsedResult.kidsDetails || parsedResult.pricing?.kidsDetails || []
       };
+      parsedResult.adults = adults;
+      parsedResult.kids = kids;
       parsedResult.perAdultPrice = rawPerAdult;
+      parsedResult.perKidPrice = rawPerKid;
       parsedResult.baseAmount = baseCalc;
+      parsedResult.gstPercentage = gstPercentage;
+      parsedResult.gstAmount = gstAmount;
+      parsedResult.tcsPercentage = tcsPercentage;
+      parsedResult.tcsAmount = tcsAmount;
       parsedResult.finalQuotationAmount = finalCalc;
 
       // 4. Fallback for hotelStays if AI missed it
