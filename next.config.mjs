@@ -6,7 +6,7 @@ const nextConfig = {
   outputFileTracingExcludes: {
     '*': ['./public/**/*'],
   },
-  serverExternalPackages: ['jspdf', 'fflate'],
+  serverExternalPackages: ['jspdf', 'fflate', 'pdf-parse', 'pdfjs-dist', 'tesseract.js'],
   images: {
     formats: ['image/avif', 'image/webp'],
     remotePatterns: [

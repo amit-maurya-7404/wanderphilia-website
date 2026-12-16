@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
 
     // 1. Process all attached files (PDFs and Images)
     for (const entry of fileEntries) {
-      if (!entry || !(entry instanceof Blob)) continue;
+      if (!entry || typeof (entry as any).arrayBuffer !== 'function') continue;
 
       const file = entry as File;
       const fileName = file.name || 'unnamed-file';
@@ -99,7 +99,9 @@ export async function POST(req: NextRequest) {
       return NextResponse.json(
         {
           success: false,
-          error: 'Please provide instructions or upload at least one PDF/Image file.'
+          error: errors.length > 0
+            ? errors.join(' | ')
+            : 'Please provide instructions or upload at least one PDF/Image file.'
         },
         { status: 400 }
       );
