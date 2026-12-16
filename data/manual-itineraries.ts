@@ -13376,18 +13376,36 @@ export function itineraryDocumentToManualItinerary(itinerary: ItineraryDocument)
   const gstPercentage = itinerary.gstPercentage !== undefined ? itinerary.gstPercentage : 5;
   const tcsPercentage = isIntl ? (itinerary.tcsPercentage !== undefined ? itinerary.tcsPercentage : 2) : 0;
 
+  const taxMultiplier = 1 + (gstPercentage + tcsPercentage) / 100;
   let baseAmount = itinerary.baseAmount ?? itinerary.rawZohoData?.Base_Amount ?? itinerary.rawZohoData?.baseAmount;
-  if (baseAmount === undefined && finalQuotationAmount) {
-    const taxMultiplier = 1 + (gstPercentage + tcsPercentage) / 100;
-    baseAmount = Math.round(finalQuotationAmount / taxMultiplier);
+  let gstAmount = itinerary.gstAmount ?? itinerary.rawZohoData?.GST_Amount ?? itinerary.rawZohoData?.gstAmount;
+  let tcsAmount = itinerary.tcsAmount ?? itinerary.rawZohoData?.TCS_Amount;
+
+  // Guard against B2B base cost (pre-margin) mistakenly saved as client baseAmount
+  if (finalQuotationAmount && finalQuotationAmount > 0) {
+    const expectedBase = Math.round(finalQuotationAmount / taxMultiplier);
+    if (baseAmount === undefined || Math.abs(baseAmount - expectedBase) > 50) {
+      const leadBase = Number((itinerary.leadDetails as any)?.baseAmount);
+      if (leadBase > 0 && Math.abs(leadBase - expectedBase) <= 50) {
+        baseAmount = leadBase;
+        gstAmount = Number((itinerary.leadDetails as any)?.gstAmount) || Math.round(baseAmount * (gstPercentage / 100));
+        tcsAmount = tcsPercentage > 0
+          ? (Number((itinerary.leadDetails as any)?.tcsAmount) || Math.round(baseAmount * (tcsPercentage / 100)))
+          : 0;
+      } else {
+        baseAmount = expectedBase;
+        gstAmount = Math.round(baseAmount * (gstPercentage / 100));
+        tcsAmount = tcsPercentage > 0 ? Math.round(baseAmount * (tcsPercentage / 100)) : 0;
+      }
+    }
   }
 
-  let gstAmount = itinerary.gstAmount ?? itinerary.rawZohoData?.GST_Amount ?? itinerary.rawZohoData?.gstAmount;
+  if (baseAmount === undefined && finalQuotationAmount) {
+    baseAmount = Math.round(finalQuotationAmount / taxMultiplier);
+  }
   if (gstAmount === undefined && baseAmount) {
     gstAmount = Math.round(baseAmount * (gstPercentage / 100));
   }
-
-  let tcsAmount = itinerary.tcsAmount ?? itinerary.rawZohoData?.TCS_Amount;
   if (tcsAmount === undefined && baseAmount && tcsPercentage > 0) {
     tcsAmount = Math.round(baseAmount * (tcsPercentage / 100));
   } else if (tcsPercentage === 0) {

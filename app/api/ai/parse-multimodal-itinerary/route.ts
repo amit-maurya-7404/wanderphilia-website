@@ -128,8 +128,11 @@ export async function POST(req: NextRequest) {
 Your mission is to parse the user's uploaded travel documents, flight screenshots, rate vouchers, supplier write-ups, and natural language instructions into a 100% structured, production-ready Luxury Itinerary JSON.
 
 CRITICAL EXTRACTION REQUIREMENTS:
-1. SIGHTSEEING & DAY PLANS (STRICT VERBATIM PRESERVATION — NO SUMMARIZING OR SHORTENING):
-   - Extract every day from Day 1 to Day N (do NOT skip or merge any days!).
+1. SIGHTSEEING & DAY PLANS (STRICT VERBATIM PRESERVATION — NO MERGING OR SPLITTING DAYS):
+   - Extract EVERY day from Day 1 to Day N in exact chronological order.
+   - TABLE-BASED PDFs: If the source is a table where each day has a row number and date (e.g. "1 | PHU QUOC ARRIVAL (06 JAN)", "2 | VINPEARL (07 JAN)", ..., "8 | DEPARTURE (13 JAN)"):
+     - Each unique Day number / Date MUST be its own separate day object! NEVER merge two different dates (e.g. 06 JAN and 07 JAN) into one day!
+     - Conversely, if one day has two sub-rows (e.g. morning airport transfer + afternoon arrival/city tour on the SAME date like 09 JAN or 12 JAN), keep them TOGETHER in that single day! Do NOT split one date into two days!
    - NEVER summarize, condense, shorten, paraphrase, or rewrite the user's day-by-day text!
    - For each day:
      - "day": integer (1, 2, ...)
@@ -211,6 +214,7 @@ CRITICAL EXTRACTION REQUIREMENTS:
    - "startDate": string or ""
    - "endDate": string or ""
    - "leadTraveler": { "name": string, "phone": string, "email": string, "departureCity": string }
+     - IMPORTANT: Always check the document title, header, and filename for the guest name (e.g., "Mr Shashwat x6 Vietnam..." -> "Mr. Shashwat", "Mrs. Amrita..." -> "Mrs. Amrita"). Never return empty if a name is present!
 
 Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap in markdown quotes if possible, or use standard JSON.`;
 
@@ -283,11 +287,12 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
         const dayNum = headerMatch[1] ? parseInt(headerMatch[1], 10) : autoDayNum;
         autoDayNum = dayNum + 1;
 
-        const lines = trimmed.split('\n').map(l => l.trim()).filter(Boolean);
+        const cleanSec = trimmed.split(/\n\s*(?:Inclusions?|Exclusions?|Costing|Pricing|Hotels?|Stay\s*Details|Terms(?:\s*&\s*Conditions)?|Cancellation\s*Policy|Payment\s*Terms)\s*[:\-–]?/i)[0].trim();
+        const lines = cleanSec.split('\n').map(l => l.trim()).filter(Boolean);
         const titleLine = lines[0] || `Day ${dayNum}`;
 
         let toCity = '';
-        const stayMatch = trimmed.match(/NIGHT\s*STAY\s*:\s*([A-Za-z\s\/]+)/i);
+        const stayMatch = cleanSec.match(/(?:NIGHT\s*STAY|Stay)\s*:\s*([A-Za-z\s\/]+)/i);
         if (stayMatch) {
           toCity = stayMatch[1].trim();
         }
@@ -295,17 +300,18 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
         let fromCity = '';
         const arrowMatch = titleLine.match(/(.+?)\s*(?:→|->|to)\s*(.+)/i);
         if (arrowMatch) {
-          fromCity = arrowMatch[1].replace(/^Day\s*\d+\s*[–—:-]*\s*/i, '').trim();
+          fromCity = arrowMatch[1].replace(/^Day\s*\d+\s*[–—|:-]*\s*/i, '').trim();
           if (!toCity) toCity = arrowMatch[2].replace(/\|.*/, '').trim();
         }
 
         const points: string[] = [];
-        lines.slice(1).forEach(l => {
-          if (/^(approx|night stay|from apple|welcome to|a day straight|every journey|start early|wake up|\*?Stay Details|\*?Inclusions|\*?Costing|\*?Hotels)/i.test(l)) return;
+        for (const l of lines.slice(1)) {
+          if (/^(?:Inclusions?|Exclusions?|Costing|Pricing|Hotels?|Stay\s*Details|Terms|Cancellation|Payment)\s*[:\-–]?$/i.test(l)) break;
+          if (/^(approx|night stay|stay:|meals:|from apple|welcome to|a day straight|every journey|start early|wake up|\*?Stay Details|\*?Inclusions|\*?Costing|\*?Hotels)/i.test(l)) continue;
           if (l.length > 8) {
             points.push(l.replace(/^[-*•\d\.\)]\s*/, '').trim());
           }
-        });
+        }
 
         results.push({
           day: dayNum,
@@ -408,10 +414,35 @@ Respond ONLY with a valid, clean JSON object matching this schema. Do not wrap i
       parsedResult.moments = cleanMoments;
 
       // 3. Ensure Pricing & Taxes are fully synchronized whether nested in pricing or flat at root
-      const rawPerAdult = Number(parsedResult.pricing?.perAdultPrice || parsedResult.perAdultPrice) || 0;
-      const rawPerKid = Number(parsedResult.pricing?.perKidPrice || parsedResult.perKidPrice) || 0;
+      // Deterministic regex fallback if AI missed leadTraveler.name or perAdultPrice / perKidPrice
+      if (!parsedResult.leadTraveler?.name || /^valued\s*guest$/i.test(parsedResult.leadTraveler.name)) {
+        const nameMatch = compiledInputText.match(/\b((?:Mr\.?|Mrs\.?|Ms\.?|Dr\.?)\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)/);
+        if (nameMatch) {
+          parsedResult.leadTraveler = { ...(parsedResult.leadTraveler || {}), name: nameMatch[1].replace(/^(Mr|Mrs|Ms|Dr)\s+/i, '$1. ').trim() };
+        }
+      }
+
+      let rawPerAdult = Number(parsedResult.pricing?.perAdultPrice || parsedResult.perAdultPrice) || 0;
+      let rawPerKid = Number(parsedResult.pricing?.perKidPrice || parsedResult.perKidPrice) || 0;
+      if (rawPerAdult === 0) {
+        const adultPriceMatch = compiledInputText.match(/Adults?\s*[:\-–]\s*(?:₹|INR|Rs\.?)?\s*([\d,]+)\s*(?:INR|\/-)?/i)
+          || compiledInputText.match(/([\d,]+)\s*(?:INR|\/-)?\s*(?:per\s*adult|\/\s*1\s*pax|per\s*person)/i);
+        if (adultPriceMatch) {
+          rawPerAdult = parseInt(adultPriceMatch[1].replace(/,/g, ''), 10) || 0;
+        }
+      }
+      if (rawPerKid === 0) {
+        const kidPriceMatch = compiledInputText.match(/Child(?:ren)?[^:\n]*[:\-–]\s*(?:₹|INR|Rs\.?)?\s*([\d,]+)\s*(?:INR|\/-)?/i);
+        if (kidPriceMatch) {
+          rawPerKid = parseInt(kidPriceMatch[1].replace(/,/g, ''), 10) || 0;
+        }
+      }
+
       const adults = Number(parsedResult.pricing?.adults ?? parsedResult.adults ?? 2) || 2;
-      const kids = Number(parsedResult.pricing?.kids ?? parsedResult.kids ?? 0) || 0;
+      let kids = Number(parsedResult.pricing?.kids ?? parsedResult.kids ?? 0) || 0;
+      if (kids === 0 && rawPerKid > 0) {
+        kids = 1;
+      }
       const computedBase = (rawPerAdult * adults) + (rawPerKid * kids);
       const rawBase = Number(parsedResult.pricing?.baseAmount || parsedResult.baseAmount) || 0;
       const baseCalc = computedBase > 0 ? computedBase : rawBase;

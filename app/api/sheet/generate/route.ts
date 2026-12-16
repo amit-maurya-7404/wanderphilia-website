@@ -457,15 +457,16 @@ export async function POST(req: NextRequest) {
 
     const effectiveGstAmount = (isManual && rawBody.gstAmount !== undefined && rawBody.gstAmount !== '')
       ? Number(rawBody.gstAmount)
-      : (effectiveBaseQuotation ? Math.round(effectiveBaseQuotation * (effectiveGstPct / 100)) : aiContent.gstAmount);
+      : (isManual && effectiveBaseQuotation ? Math.round(effectiveBaseQuotation * (effectiveGstPct / 100)) : aiContent.gstAmount);
     const effectiveTcsAmount = (isManual && rawBody.tcsAmount !== undefined && rawBody.tcsAmount !== '')
       ? Number(rawBody.tcsAmount)
-      : (effectiveBaseQuotation && effectiveTcsPct > 0 ? Math.round(effectiveBaseQuotation * (effectiveTcsPct / 100)) : aiContent.tcsAmount);
+      : (isManual && effectiveBaseQuotation && effectiveTcsPct > 0 ? Math.round(effectiveBaseQuotation * (effectiveTcsPct / 100)) : aiContent.tcsAmount);
 
-    const computedFinalFromBase = effectiveBaseQuotation
+    const computedFinalFromBase = isManual && effectiveBaseQuotation
       ? (effectiveBaseQuotation + (effectiveGstAmount || 0) + (effectiveTcsAmount || 0))
       : undefined;
     const resolvedFinalQuotation = effectiveFinalQuotation || computedFinalFromBase;
+    const resolvedClientBaseAmount = isManual ? effectiveBaseQuotation : aiContent.baseAmount;
 
     // 4. Assemble Itinerary Document
     const itineraryDoc: ItineraryDocument = {
@@ -498,7 +499,7 @@ export async function POST(req: NextRequest) {
       childPricingNote: rawBody.childPricingNote ? String(rawBody.childPricingNote).trim() : undefined,
       showWithoutTaxesInProposal: rawBody.showWithoutTaxesInProposal !== undefined ? Boolean(rawBody.showWithoutTaxesInProposal) : true,
       hotels,
-      baseAmount: effectiveBaseQuotation,
+      baseAmount: resolvedClientBaseAmount,
       gstPercentage: effectiveGstPct,
       tcsPercentage: effectiveTcsPct,
       gstAmount: effectiveGstAmount,
