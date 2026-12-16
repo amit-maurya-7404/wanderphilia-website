@@ -10360,6 +10360,255 @@ export const vietnamShashwatManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const vietnamShashwatRevisedManualItinerary: ManualItinerary = {
+  id: 'vietnam-shashwat-revised',
+  slug: 'vietnam-shashwat-revised',
+  title: '8 Days Phu Quoc, Da Nang & Hanoi Family Escape Specially Curated for Mr. Shashwat',
+  subtitle: '8D7N Phu Quoc, VinWonders & Island Tour, Da Nang, Ba Na Hills Golden Bridge, Hoi An & Hanoi (06 Jan – 13 Jan)',
+  duration: '7 Nights / 8 Days | 06 Jan – 13 Jan',
+  numNights: 7,
+  numDays: 8,
+  dates: '06 Jan – 13 Jan',
+  route: 'Phu Quoc (3N) → Da Nang (3N) → Ba Na Hills → Hoi An → Hanoi (1N)',
+  routeSummary: '3N Phu Quoc | 3N Da Nang | 1N Hanoi',
+  destination: 'Vietnam',
+  travelStyle: '4-Star Curated Island, Coastal & Heritage Family Escape',
+  tripType: 'Customised Family Holiday (4 Adults + 2 Kids: 5 yrs & 1 yr)',
+  leadName: 'Mr. Shashwat',
+  vehicleType: 'Van Transfers + SIC Coach & Express Speedboat Tours',
+  mealPlan: 'Daily Breakfast (Except Day 1) + Hon Thom Buffet Lunch (Day 3) + Hoi An Local Dinner (Day 6)',
+  heroImage: '/images/vietnam-highlights.png',
+  galleryImages: [
+    '/images/vietnam-highlights.png',
+    '/images/vietnam-beauty.png',
+    '/images/vietnam-best.png',
+    '/images/vietnam-wonders.png',
+    '/images/vietnam-dreamy.png',
+    '/images/vietnam/da-nang-coast.jpg',
+    '/images/vietnam/hanoi-heritage.jpg'
+  ],
+  moments: [
+    'Vinpearl Safari Open Zoo, VinWonders Theme & Water Park & Grand World Phu Quoc',
+    'Phu Quoc Joining Speedboat Tour: Gam Ghi, Xuong & May Rut Islands with Hon Thom Buffet Lunch',
+    'World’s Longest Over-Sea Hon Thom Cable Car, Aquatopia Water Park & Kiss Bridge at Sunset Town',
+    'Ba Na Hills Scenic Cable Car, Iconic Golden Bridge, French Village & Fantasy Park',
+    'Linh Ung Pagoda (Lady Buddha), Coconut Forest Basket Boat Ride & Hoi An Lantern Walk with Dinner',
+    'Hanoi City Tour: Temple of Literature, Hoan Kiem Lake, Ngoc Son Temple, Old Quarter & Train Street'
+  ],
+  highlights: [
+    '3N Phu Quoc (Tahiti Beach Hotel — Deluxe Partial Sea View) + 3N Da Nang (Maximilian Hotel — Deluxe) + 1N Hanoi (Sunway Hotel — Superior)',
+    'Transfer on Van with English-Speaking Guide (As Mentioned)',
+    'VinWonders Phu Quoc, Vinpearl Safari & Grand World Visit',
+    'SIC Island Tour with Hon Thom Cable Car, Aquatopia Water Park & Buffet Lunch',
+    'SIC Ba Na Hills Tour with Cable Car & Golden Bridge (No Lunch)',
+    'SIC Linh Ung Pagoda, Coconut Forest & Hoi An Ancient Town with Local Dinner',
+    'Guided Hanoi City Tour (Temple of Literature, Hoan Kiem Lake, Ngoc Son Temple, Old Quarter & Train Street)'
+  ],
+  accommodations: [
+    { city: 'Phu Quoc', nights: 3, hotelName: 'Tahiti Beach Hotel / Similar (4-Star)', roomCategory: 'Deluxe Partial Sea View' },
+    { city: 'Da Nang', nights: 3, hotelName: 'Maximilian Hotel / Similar (4-Star)', roomCategory: 'Deluxe Room' },
+    { city: 'Hanoi', nights: 1, hotelName: 'Sunway Hotel / Similar (4-Star)', roomCategory: 'Superior Room (Garden Flower fully booked)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '06 Jan',
+      title: 'Day 1 | 06 Jan — Phu Quoc Arrival',
+      route: 'Phu Quoc Airport (PQC) → Phu Quoc Hotel',
+      durationNote: 'Driver Only (Airport Transfer)',
+      intro: 'Upon arrival in Phu Quoc, transfer to your hotel for check-in (early check-in not included). Overnight stay in Phu Quoc.',
+      timeline: [
+        'Upon arrival at Phu Quoc Airport, meet your driver.',
+        'Transfer to Tahiti Beach Hotel / Similar for check-in (early check-in not included).',
+        'Evening free at leisure. Overnight in Phu Quoc.'
+      ],
+      stayLocation: 'Phu Quoc (Tahiti Beach Hotel — Deluxe Partial Sea View)',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: '07 Jan',
+      title: 'Day 2 | 07 Jan — Vinpearl Safari, VinWonders & Grand World',
+      route: 'Phu Quoc Hotel → Vinpearl Safari → VinWonders → Grand World → Hotel',
+      durationNote: 'Driver Only (Full Day)',
+      intro: 'After breakfast, enjoy a full day exploring Phu Quoc’s top attractions: Vinpearl Safari, VinWonders Phu Quoc, and Grand World before returning to your hotel.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Explore Vinpearl Safari, including the open zoo and a shared safari bus ride through the semi-wild area.',
+        'Visit VinWonders Phu Quoc, featuring themed zones, exciting rides, a water park, and the Sea Shell Aquarium.',
+        'Discover Grand World, a vibrant entertainment and cultural complex (Tinh Hoa Show, Venice boat ride, and Teddy Bear Museum are excluded).',
+        'Return to the hotel after the tour. Overnight in Phu Quoc.'
+      ],
+      sections: [
+        {
+          title: 'Important Ticket Note:',
+          items: [
+            'Entrance tickets only; internal buggy rides, coin-operated games, Fast Pass, and other optional services are excluded.'
+          ]
+        }
+      ],
+      stayLocation: 'Phu Quoc (Tahiti Beach Hotel — Deluxe Partial Sea View)',
+      image: '/images/vietnam-wonders.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: '08 Jan',
+      title: 'Day 3 | 08 Jan — Phu Quoc Island Tour, Hon Thom Cable Car & Sunset Town',
+      route: 'Phu Quoc → Gam Ghi, Xuong & May Rut Islands → Hon Thom → Sunset Town',
+      durationNote: 'SIC Tour (08:00 AM · Includes Buffet Lunch)',
+      intro: 'After breakfast, embark on a joining speedboat tour to Gam Ghi, Xuong, and May Rut Islands, enjoy a buffet lunch on Hon Thom Island, ride the over-sea cable car to Aquatopia Water Park, and visit Kiss Bridge.',
+      timeline: [
+        'Breakfast at the hotel.',
+        '08:00: Embark on a joining speedboat tour to Gam Ghi Island (coral reef views), Xuong Island (scenic seascapes), and May Rut Island (swimming and relaxation).',
+        'Have a Buffet Lunch on Hon Thom Island.',
+        'Ride the Hon Thom Cable Car — the world’s longest over-sea cable car — and enjoy water slides and attractions at Aquatopia Water Park.',
+        'Visit Kiss Bridge and Sunset Town, famous for their striking architecture and panoramic sea views.',
+        'Return to the hotel after the tour. Overnight in Phu Quoc.'
+      ],
+      stayLocation: 'Phu Quoc (Tahiti Beach Hotel — Deluxe Partial Sea View)',
+      image: '/images/vietnam-dreamy.png',
+      meals: 'Breakfast & Buffet Lunch'
+    },
+    {
+      day: 4,
+      date: '09 Jan',
+      title: 'Day 4 | 09 Jan — Phu Quoc to Da Nang Arrival',
+      route: 'Phu Quoc Hotel → Phu Quoc Airport → Da Nang Airport → Da Nang Hotel',
+      durationNote: 'Driver Only (Both Airport Transfers)',
+      intro: 'After breakfast, transfer to Phu Quoc Airport for your flight to Da Nang. Upon arrival in Da Nang, transfer to your hotel for check-in (early check-in not included).',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Transfer to Phu Quoc Airport for the flight to Da Nang (flight ticket excluded).',
+        'Upon arrival in Da Nang, transfer to Maximilian Hotel / Similar for check-in (early check-in not included).',
+        'Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Maximilian Hotel — Deluxe)',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 5,
+      date: '10 Jan',
+      title: 'Day 5 | 10 Jan — Ba Na Hills & Golden Bridge',
+      route: 'Da Nang → Ba Na Hills → Da Nang',
+      durationNote: 'SIC Tour (Full Day)',
+      intro: 'Following breakfast, depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views, Golden Bridge, French Village, and Fantasy Park.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views.',
+        'Visit the iconic Golden Bridge, explore the charming French Village, and enjoy the attractions at Fantasy Park (Exclusions: Debay Wine Cellar, Wax Museum, Alpine Coaster, and 10D Movie).',
+        'Return to Da Nang and enjoy your evening at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Maximilian Hotel — Deluxe)',
+      image: '/images/vietnam-highlights.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: '11 Jan',
+      title: 'Day 6 | 11 Jan — Da Nang, Coconut Forest & Hoi An Ancient Town',
+      route: 'Da Nang → Linh Ung Pagoda → Coconut Forest → Hoi An → Da Nang',
+      durationNote: 'SIC Tour (With Local Dinner)',
+      intro: 'After breakfast, explore Da Nang and Hoi An Ancient Town: Linh Ung Pagoda (Lady Buddha), Coconut Forest basket boat ride, Hoi An walking tour, and a local dinner on SIC tour.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Visit Linh Ung Pagoda, home to the impressive Lady Buddha statue overlooking the sea.',
+        'Continue to Coconut Forest to take a traditional basket boat ride.',
+        'Explore Hoi An Ancient Town on a walking tour, visiting the iconic Japanese Covered Bridge, Phuc Kien Assembly Hall, and Tan Ky Ancient House.',
+        'Stroll through the charming lantern-lit streets and picturesque riverside atmosphere, and have a local dinner on SIC tour.',
+        'Return to Da Nang in the evening and enjoy your leisure time. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Maximilian Hotel — Deluxe)',
+      image: '/images/vietnam-beauty.png',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 7,
+      date: '12 Jan',
+      title: 'Day 7 | 12 Jan — Da Nang to Hanoi Arrival & City Tour',
+      route: 'Da Nang Hotel → Da Nang Airport → Hanoi Airport → Hanoi City Tour → Hotel',
+      durationNote: 'Driver (Da Nang Airport) + Driver & Guide (Hanoi)',
+      intro: 'After breakfast, transfer to Da Nang Airport for your flight to Hanoi. Upon arrival in Hanoi, meet your guide, explore the city’s highlights, and check in to your hotel.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Transfer to Da Nang Airport for the flight to Hanoi (flight ticket excluded).',
+        'Upon arrival in Hanoi, meet your guide and begin exploring the city’s highlights.',
+        'Discover the Temple of Literature, Vietnam’s first national university.',
+        'Enjoy scenic Hoan Kiem Lake, visit Ngoc Son Temple, and explore the vibrant Old Quarter.',
+        'Visit the famous Train Street (access is subject to local authority on the day; drinks paid on your own).',
+        'Transfer to Sunway Hotel / Similar for check-in (early check-in not included) and enjoy your evening at leisure. Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi (Sunway Hotel — Superior)',
+      image: '/images/vietnam/hanoi-heritage.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 8,
+      date: '13 Jan',
+      title: 'Day 8 | 13 Jan — Departure from Hanoi',
+      route: 'Hanoi Hotel → Hanoi Airport (HAN)',
+      durationNote: 'Driver Only (Airport Transfer)',
+      intro: 'After breakfast and check-out (late check-out not included), transfer to Hanoi Airport for your departure flight home.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'After check-out (late check-out not included), transfer to the airport for your departure flight.'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/vietnam-best.png',
+      meals: 'Breakfast',
+      signOff: 'Wishing Mr. Shashwat & family a wonderful Phu Quoc, Da Nang & Hanoi holiday with Wanderphilia! 🇻🇳✈️'
+    }
+  ],
+  inclusions: [
+    '7 Nights 4-Star Hotel Accommodation: 3N Phu Quoc (Tahiti Beach Hotel — Deluxe Partial Sea View), 3N Da Nang (Maximilian Hotel — Deluxe) & 1N Hanoi (Sunway Hotel — Superior)',
+    'Transfer on Van',
+    'Daily breakfast at the hotel (except Day 1)',
+    'VinWonders Phu Quoc & Vinpearl Safari',
+    'Grand World Phu Quoc (Tinh Hoa Show, Venice boat ride & Teddy Bear Museum excluded)',
+    'SIC Island Tour with Hon Thom Cable Car and Buffet Lunch',
+    'SIC Tour Ba Na Hills (no lunch)',
+    'SIC Linh Ung Pagoda – Coconut Forest – Hoi An Ancient Town with local dinner',
+    'Hanoi City Tour (Temple of Literature, Hoan Kiem Lake, Ngoc Son Temple, Old Quarter & Train Street)',
+    'English-speaking guide as mentioned',
+    'Drinking water on tour (2 bottles/pax/day)',
+    'Government tax & service charge'
+  ],
+  exclusions: [
+    'All Flight tickets, meals NOT mentioned',
+    'Tipping for driver and guide (5 USD/pax/day with tour guide on PVT tour)',
+    'Lunch (except Day 3 Buffet Lunch) & Dinner with transfer (except Day 6 Hoi An local dinner)',
+    'Vietnam E-Visa fees',
+    'Debay Wine Cellar, Wax Museum, Alpine Coaster & 10D Movie at Ba Na Hills; Tinh Hoa Show, Venice boat ride & Teddy Bear Museum at Grand World; internal buggy rides, Fast Pass & coin-operated games',
+    'Train Street drinks & Child (1 yr) extra expenses onsite (to be paid by parents onsite)',
+    'Early check-in / late check-out & other items not mentioned (note: no rooms or services reserved at this stage)'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity & printed Vietnam E-Visa copy',
+    'Printout of flight tickets & hotel vouchers',
+    'Swimwear, quick-dry towel & baby/kids essentials for Aquatopia Water Park & Island Tour',
+    'Comfortable walking shoes & light jacket for Ba Na Hills, Hoi An & Hanoi',
+    'Sunscreen, sunglasses, sun hat & power bank'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 1,
+  perAdultPrice: 68495,
+  perKidPrice: 25459,
+  baseAmount: 299439,
+  gstPercentage: 5,
+  gstAmount: 14972,
+  tcsPercentage: 2,
+  tcsAmount: 5989,
+  finalQuotationAmount: 320400,
+  childPricingNote: '4-Star Package: 4 Adults × ₹68,495/- + 1 Child (5 yrs, no extra bed) × ₹25,459/- + 1 Child (1 yr) FOC (any extras to be paid by parents onsite) = ₹2,99,439/- (+ 5% GST & 2% TCS extra). Note: Please note that no rooms or services have been reserved at this stage.',
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -12315,6 +12564,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
 
+  // Vietnam Mr. Shashwat REVISED (8D7N Phu Quoc, Da Nang & Hanoi, 06 Jan - 13 Jan, 4 Adults + 2 Kids: 5 yrs & 1 yr, 4-Star)
+  'vietnam-shashwat-revised': vietnamShashwatRevisedManualItinerary,
+  'shashwat-vietnam-revised': vietnamShashwatRevisedManualItinerary,
+  'vietnam-shashwat-7n8d': vietnamShashwatRevisedManualItinerary,
+
   // Vietnam Mrs. Vaishnavi (7D6N Da Nang & Phu Quoc, 10 June - 16 June, 4 Adults + 1 Child + 1 Infant, 3-Star)
   'vietnam-vaishnavi': vietnamVaishnaviManualItinerary,
   'vaishnavi-vietnam': vietnamVaishnaviManualItinerary,
@@ -12357,6 +12611,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    vietnamShashwatRevisedManualItinerary,
     vietnamShashwatManualItinerary,
     vietnamVaishnaviManualItinerary,
     vietnamAbhijeetManualItinerary,
