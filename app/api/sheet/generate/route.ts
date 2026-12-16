@@ -229,9 +229,18 @@ export async function POST(req: NextRequest) {
     let resolvedHighlights = aiContent.highlights;
 
     // Resolve Curated Wanderphilia Moments (Pure Experiences Only)
+    const PLACEHOLDER_MOMENTS = new Set([
+      'Tandem Paragliding Flight from World-Renowned Takeoff Site',
+      'Exploring Majestic High-Altitude Himalayan Landscapes & Sacred Shrines',
+      'Scenic Forest Walk Along the Roaring River to Quiet Mountain Villages',
+      'Experiencing Local Monasteries, Spiritual Culture & Vibrant Mountain Cafés'
+    ]);
+    const isHimalayanDest = /himachal|bir|manali|shimla|spiti|kaza|ladakh|leh|kashmir|sikkim|uttarakhand|bhutan|nepal/i.test(destination);
     let resolvedMoments: string[] = [];
     if (Array.isArray(rawBody.moments) && rawBody.moments.length > 0) {
-      resolvedMoments = rawBody.moments.map((m: any) => String(m).trim()).filter(Boolean);
+      resolvedMoments = rawBody.moments
+        .map((m: any) => String(m).trim())
+        .filter((m: string) => Boolean(m) && (isHimalayanDest || !PLACEHOLDER_MOMENTS.has(m)));
     }
 
     if (isManual && Array.isArray(rawBody.manualDayPlans) && rawBody.manualDayPlans.length > 0) {
@@ -535,11 +544,11 @@ export async function POST(req: NextRequest) {
         kidsDetails: rawBody.kidsDetails || rawBody.childrenDetails || [],
         childrenDetails: rawBody.childrenDetails || rawBody.kidsDetails || [],
         hotels,
-        baseAmount: aiContent.baseAmount,
-        gstPercentage: aiContent.gstPercentage || 5,
-        tcsPercentage: aiContent.tcsPercentage || 0,
-        gstAmount: aiContent.gstAmount,
-        tcsAmount: aiContent.tcsAmount,
+        baseAmount: resolvedClientBaseAmount,
+        gstPercentage: effectiveGstPct,
+        tcsPercentage: effectiveTcsPct,
+        gstAmount: effectiveGstAmount,
+        tcsAmount: effectiveTcsAmount,
         advanceAmountPaid,
         balancePendingAmount,
         preferredRoomCategory: primaryRoom,

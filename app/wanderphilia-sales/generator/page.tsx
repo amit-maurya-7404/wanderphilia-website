@@ -5902,7 +5902,7 @@ export default function SheetItineraryPage() {
         points: md.sightseeingPoints.filter(p => p && p.trim()),
         sightseeingPoints: md.sightseeingPoints.filter(p => p && p.trim())
       })) : undefined,
-      moments: customMoments.length > 0 ? customMoments.filter(m => m && m.trim()) : undefined,
+      moments: (creationMode === 'manual' && customMoments.length > 0) ? customMoments.filter(m => m && m.trim()) : undefined,
       optionNumber: selectedOption,
       enableTokenPayment,
       enableAdvancePayment,
