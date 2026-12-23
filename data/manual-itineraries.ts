@@ -10850,7 +10850,7 @@ export const himachalJainikManualItinerary: ManualItinerary = {
   travelStyle: 'Adventure & Leisure Escape',
   tripType: 'Customised Group Holiday (4 Adults)',
   leadName: 'Jainik',
-  vehicleType: 'Comfortable Dedicated Private Vehicle (Ambala Cantt – Ambala Cantt)',
+  vehicleType: 'Private SUV (Toyota Rumion / Similar) — Ambala Cantt to Ambala Cantt',
   mealPlan: 'Jain Breakfast & Dinner (Except Day 1 Breakfast & Day 7 Dinner)',
   heroImage: '/images/himachal.jpg',
   galleryImages: [
@@ -10873,7 +10873,7 @@ export const himachalJainikManualItinerary: ManualItinerary = {
   ],
   highlights: [
     '3N Manali (Hotel Conifer / Similar) + 2N Kasol (Royal Castle / Similar) + 1N Bir Billing (Hotel The Grand View / Similar)',
-    'Pick Up & Drop from Ambala Cantt in Comfortable Dedicated Private Vehicle',
+    'Pick Up & Drop from Ambala Cantt in Private SUV (Toyota Rumion / Similar)',
     'Atal Tunnel, Sissu Lake & Solang Valley Adventure Day',
     'Old Manali Cafés, Hadimba Devi Temple, Vashisth Village & Mall Road',
     'Kasol Riverside Cafés, Chalal Forest Trail & Manikaran Sahib Gurudwara',
@@ -10894,7 +10894,7 @@ export const himachalJainikManualItinerary: ManualItinerary = {
       intro: 'Reach Ambala Cantt by 7:00 PM in the evening, meet your private driver, and embark on an overnight drive reaching Manali by approx. 3:00 AM.',
       timeline: [
         'Reach Ambala Cantt in the evening around 7:00 PM and meet your private driver.',
-        'Board your dedicated private vehicle for the overnight drive to Manali.',
+        'Board your private SUV (Toyota Rumion / Similar) for the overnight drive to Manali.',
         'Arrive in Manali by approx. 3:00 AM and check into Hotel Conifer / Similar to rest and freshen up.'
       ],
       stayLocation: 'Manali (Hotel Conifer / Similar — ~3:00 AM Arrival)',
@@ -11026,7 +11026,7 @@ export const himachalJainikManualItinerary: ManualItinerary = {
   ],
   inclusions: [
     '6 Nights Accommodation in Deluxe Hotels (Manali 3N, Kasol 2N, Bir Billing 1N)',
-    'Comfortable Dedicated Private Vehicle for the whole trip from Ambala Cantt – Ambala Cantt',
+    'Private SUV (Toyota Rumion / Similar) for the whole trip from Ambala Cantt – Ambala Cantt',
     'Meals: Jain Breakfast & Dinner (Except for Day 1 Breakfast & Day 7 Dinner)',
     'Paragliding in Bir Billing included',
     'Driver Cum Guide, Fuel, Toll & Parking Charges included',
@@ -11064,18 +11064,18 @@ export const himachalJainikOption2ManualItinerary: ManualItinerary = {
   id: 'himachal-jainik-option-2',
   slug: 'himachal-jainik-option-2',
   title: 'Manali – Kasol – Kullu Winter Escape Specially Curated for Jainik (Option 2)',
-  subtitle: '5 Nights / 6 Days (+ Overnight Drive) • Ambala Cantt – Manali (2N) – Kullu – Kasol (3N) – Ambala Cantt (16–22 Jan 2027)',
-  duration: '5 Nights / 6 Days (+ Overnight Drive) | 16 Jan – 22 Jan 2027',
-  numNights: 5,
+  subtitle: '6 Nights / 7 Days • Ambala Cantt – Manali (3N) – Kullu – Kasol (3N) – Ambala Cantt (16–22 Jan 2027)',
+  duration: '6 Nights / 7 Days | 16 Jan – 22 Jan 2027',
+  numNights: 6,
   numDays: 7,
   dates: '16 Jan – 22 Jan 2027',
-  route: 'Ambala Cantt → Manali (2N) → Kullu → Kasol (3N) → Ambala Cantt',
-  routeSummary: '2N Manali | 3N Kasol | Overnight Ambala–Manali Drive',
+  route: 'Ambala Cantt → Manali (3N) → Kullu → Kasol (3N) → Ambala Cantt',
+  routeSummary: '3N Manali | 3N Kasol',
   destination: 'Himachal',
   travelStyle: 'Winter Mountain & Valley Escape',
   tripType: 'Customised Group Holiday (4 Adults · 2 Rooms)',
   leadName: 'Jainik',
-  vehicleType: 'Private Ertiga or Similar SUV (Ambala Cantt – Ambala Cantt)',
+  vehicleType: 'Private SUV (Toyota Rumion / Similar) — Ambala Cantt to Ambala Cantt',
   mealPlan: 'Breakfast + Dinner (MAP) at Both Hotels',
   heroImage: '/images/himachal.jpg',
   galleryImages: [
@@ -11094,14 +11094,14 @@ export const himachalJainikOption2ManualItinerary: ManualItinerary = {
     'Day Excursion to Scenic Tosh / Kalga–Pulga Villages in Parvati Valley'
   ],
   highlights: [
-    '2 Nights in Manali at Hotel Conifer / Similar (2 Rooms, Early Check-in on 17 Jan Included)',
-    '3 Nights in Kasol at Royal Castle / Similar (2 Rooms, Room Heating Included)',
-    'Private Ertiga or Similar SUV Exclusively for 4 Adults (Ambala Cantt – Ambala Cantt)',
+    '3 Nights in Manali at Hotel Conifer / Similar (2 Heated Rooms, Early Check-in Included)',
+    '3 Nights in Kasol at Royal Castle / Similar (2 Heated Rooms, Room Heating Included)',
+    'Private SUV (Toyota Rumion / Similar) Exclusively for 4 Adults (Ambala Cantt – Ambala Cantt)',
     'Daily Breakfast & Dinner (MAP) at Both Hotels Including Early/Packed Breakfast on 22 Jan',
     'Solang Valley Snow Day, Atal Tunnel / Sissu, Kullu, Chalal, Manikaran & Tosh / Kalga–Pulga'
   ],
   accommodations: [
-    { city: 'Manali', nights: 2, hotelName: 'Hotel Conifer / Similar', roomCategory: '2 Heated Rooms (Early Check-in 17 Jan)' },
+    { city: 'Manali', nights: 3, hotelName: 'Hotel Conifer / Similar', roomCategory: '2 Heated Rooms (Early Check-in 17 Jan)' },
     { city: 'Kasol', nights: 3, hotelName: 'Royal Castle / Similar', roomCategory: '2 Heated Rooms (Heater / Electric Blanket)' }
   ],
   dayPlans: [
@@ -11110,11 +11110,11 @@ export const himachalJainikOption2ManualItinerary: ManualItinerary = {
       date: 'Sat, 16 Jan',
       title: 'Day 1 | 16 Jan — Ambala Cantt Evening Pickup (7:00 PM) & Overnight Drive to Manali (3:00 AM Arrival)',
       route: 'Ambala Cantt → Manali (Overnight Drive)',
-      durationNote: 'Private Ertiga / SUV (7:00 PM Pickup · 3:00 AM Arrival)',
+      durationNote: 'Private SUV Rumion (7:00 PM Pickup · 3:00 AM Arrival)',
       intro: 'Reach Ambala Cantt railway station in the evening around 7:00 PM, meet your private driver, and embark on an overnight drive reaching Manali by approx. 3:00 AM.',
       timeline: [
         'Arrival at Ambala Cantt railway station in the evening (~7:00 PM) and meet your private driver.',
-        'Board your private Ertiga or similar SUV for the overnight drive to Manali.',
+        'Board your private SUV (Toyota Rumion / Similar) for the overnight drive to Manali.',
         'Arrive in Manali by approx. 3:00 AM (early morning) for hotel check-in and rest.'
       ],
       stayLocation: 'En route / Manali (~3:00 AM Arrival)',
@@ -11226,10 +11226,10 @@ export const himachalJainikOption2ManualItinerary: ManualItinerary = {
     }
   ],
   inclusions: [
-    '5 Nights Accommodation in 2 Heated Rooms for 4 Adults: 2N Manali (Hotel Conifer / Similar with early check-in on 17 Jan) & 3N Kasol (Royal Castle / Similar)',
+    '6 Nights Accommodation in 2 Heated Rooms for 4 Adults: 3N Manali (Hotel Conifer / Similar with early check-in on 17 Jan) & 3N Kasol (Royal Castle / Similar)',
     'Room heating (central heating / heater / electric blanket) included in tariff',
     'Meals: Daily Breakfast & Dinner (MAP) at both hotels, including early/packed breakfast on 22 Jan',
-    'Private Ertiga or similar SUV exclusively for the group from Ambala Cantt to Ambala Cantt',
+    'Private SUV (Toyota Rumion / Similar) exclusively for the group from Ambala Cantt to Ambala Cantt',
     'Fuel, toll charges, parking, state taxes, Manali green tax & driver allowance, food and stay'
   ],
   exclusions: [
