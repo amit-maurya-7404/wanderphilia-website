@@ -10888,22 +10888,18 @@ export const himachalJainikManualItinerary: ManualItinerary = {
     {
       day: 1,
       date: '16 Jan',
-      title: 'Day 1 | 16 Jan — Ambala Cantt Pickup to Manali | Mountains & Old Manali',
-      route: 'Ambala Cantt → Manali',
-      durationNote: 'Private Transfer & Local Exploration',
-      intro: 'Pick up from Ambala Cantt and transfer to Manali. Check into your hotel, relax over lunch at a café in Old Manali, and visit Hadimba Devi Temple surrounded by cedar forests.',
+      title: 'Day 1 | 16 Jan — Ambala Cantt Evening Pickup (7:00 PM) & Drive to Manali (3:00 AM Arrival)',
+      route: 'Ambala Cantt → Manali (Overnight Drive)',
+      durationNote: 'Private Transfer (7:00 PM Pickup · 3:00 AM Manali Arrival)',
+      intro: 'Reach Ambala Cantt by 7:00 PM in the evening, meet your private driver, and embark on an overnight drive reaching Manali by approx. 3:00 AM.',
       timeline: [
-        'Pick up from Ambala Cantt and comfortable transfer to Manali.',
-        'Arrive in Manali and check into Hotel Conifer / Similar.',
-        'Relax and enjoy lunch at a café in Old Manali.',
-        'Visit Hadimba Devi Temple, surrounded by beautiful cedar forests.',
-        'Walk around Old Manali and explore its cafés, little shops and local streets.',
-        'Evening at leisure with a cosy dinner and mountain views.',
-        'Overnight in Manali.'
+        'Reach Ambala Cantt in the evening around 7:00 PM and meet your private driver.',
+        'Board your dedicated private vehicle for the overnight drive to Manali.',
+        'Arrive in Manali by approx. 3:00 AM and check into Hotel Conifer / Similar to rest and freshen up.'
       ],
-      stayLocation: 'Manali (Hotel Conifer / Similar)',
+      stayLocation: 'Manali (Hotel Conifer / Similar — ~3:00 AM Arrival)',
       image: '/images/himachal.jpg',
-      meals: 'Dinner'
+      meals: 'Self-Arranged'
     },
     {
       day: 2,
@@ -10933,14 +10929,14 @@ export const himachalJainikManualItinerary: ManualItinerary = {
       title: 'Day 3 | 18 Jan — Manali | Hidden Trails & Local Experiences',
       route: 'Manali Local Sightseeing',
       durationNote: 'Relaxed Sightseeing Day',
-      intro: 'Keep this day a little slower after the previous day’s adventure with Vashisth Village, a scenic waterfall walk, and Mall Road or Old Manali.',
+      intro: 'Keep this day relaxed after your adventure day — explore Hadimba Devi Temple, Old Manali cafés, Vashisth Village, a scenic waterfall walk, and Mall Road.',
       timeline: [
         'Keep this day a little slower after the previous day’s adventure.',
         'Breakfast at the hotel / mountain café.',
+        'Visit Hadimba Devi Temple, surrounded by beautiful cedar forests, and walk around Old Manali cafés and local streets.',
         'Visit Vashisth Village and explore traditional villages and lanes.',
         'Take a scenic walk toward a scenic waterfall.',
-        'Enjoy a relaxed lunch.',
-        'Explore Mall Road or spend the evening in Old Manali.',
+        'Enjoy a relaxed lunch and explore Mall Road in the evening.',
         'Optional: bonfire or live music at the stay, where permitted.',
         'In the evening, relish a delightful dinner at the hotel / local venue. Overnight in Manali.'
       ],
@@ -11112,16 +11108,16 @@ export const himachalJainikOption2ManualItinerary: ManualItinerary = {
     {
       day: 1,
       date: 'Sat, 16 Jan',
-      title: 'Day 1 | 16 Jan — Ambala Cantt Pickup & Overnight Drive to Manali',
+      title: 'Day 1 | 16 Jan — Ambala Cantt Evening Pickup (7:00 PM) & Overnight Drive to Manali (3:00 AM Arrival)',
       route: 'Ambala Cantt → Manali (Overnight Drive)',
-      durationNote: 'Private Ertiga / SUV (Pickup ~7:05 PM)',
-      intro: 'Pickup from Ambala Cantt railway station on arrival (approx. 7:05 PM) and embark on a comfortable overnight drive to Manali.',
+      durationNote: 'Private Ertiga / SUV (7:00 PM Pickup · 3:00 AM Arrival)',
+      intro: 'Reach Ambala Cantt railway station in the evening around 7:00 PM, meet your private driver, and embark on an overnight drive reaching Manali by approx. 3:00 AM.',
       timeline: [
-        'Arrival at Ambala Cantt railway station (approx. 7:05 PM) and meet your private driver.',
+        'Arrival at Ambala Cantt railway station in the evening (~7:00 PM) and meet your private driver.',
         'Board your private Ertiga or similar SUV for the overnight drive to Manali.',
-        'Overnight journey en route to Manali.'
+        'Arrive in Manali by approx. 3:00 AM (early morning) for hotel check-in and rest.'
       ],
-      stayLocation: 'En route (Overnight Drive to Manali)',
+      stayLocation: 'En route / Manali (~3:00 AM Arrival)',
       image: '/images/himachal.jpg',
       meals: 'Self-Arranged'
     },
