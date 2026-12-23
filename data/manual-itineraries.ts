@@ -10835,6 +10835,436 @@ export const vietnamShashwatRevised2ManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const himachalJainikManualItinerary: ManualItinerary = {
+  id: 'himachal-jainik',
+  slug: 'himachal-jainik',
+  title: '6 Nights / 7 Days Himachal Tour Itinerary Specially Curated for Jainik',
+  subtitle: '7D6N Manali, Sissu & Solang Valley, Kasol, Parvati Valley & Bir Billing Paragliding (16 Jan – 22 Jan)',
+  duration: '6 Nights / 7 Days | 16 Jan – 22 Jan',
+  numNights: 6,
+  numDays: 7,
+  dates: '16 Jan – 22 Jan',
+  route: 'Ambala Cantt → Manali (3N) → Kasol (2N) → Bir Billing (1N) → Ambala Cantt',
+  routeSummary: '3N Manali | 2N Kasol | 1N Bir Billing',
+  destination: 'Himachal',
+  travelStyle: 'Adventure & Leisure Escape',
+  tripType: 'Customised Group Holiday (4 Adults)',
+  leadName: 'Jainik',
+  vehicleType: 'Comfortable Dedicated Private Vehicle (Ambala Cantt – Ambala Cantt)',
+  mealPlan: 'Jain Breakfast & Dinner (Except Day 1 Breakfast & Day 7 Dinner)',
+  heroImage: '/images/himachal.jpg',
+  galleryImages: [
+    '/images/himachal.jpg',
+    '/images/himachal_hero.jpg',
+    '/images/Himachal1.jpg',
+    '/images/himachal2.jpg',
+    '/images/himachal3.jpg',
+    '/images/himachal4.jpg'
+  ],
+  moments: [
+    'Tandem Paragliding Flight from World-Renowned Billing Takeoff Site',
+    'Scenic Mountain Drive Through the Iconic Atal Tunnel into Lahaul Valley',
+    'Exploring the Turquoise Sissu Waterfall & High-Altitude Himalayan Landscapes',
+    'Hadimba Devi Temple Walk Surrounded by Ancient Deodar Cedars in Old Manali',
+    'Cosy Bohemian Café Hopping & Riverside Strolls in Old Manali & Kasol',
+    'Peaceful Nature Trail from Kasol Along the Parvati River to Chalal Village',
+    'Spiritual Visit to Sacred Manikaran Sahib Gurudwara & Natural Hot Springs',
+    'Discovering Bir’s Serene Tibetan Monasteries & Watching Colourful Gliders Land'
+  ],
+  highlights: [
+    '3N Manali (Hotel Conifer / Similar) + 2N Kasol (Royal Castle / Similar) + 1N Bir Billing (Hotel The Grand View / Similar)',
+    'Pick Up & Drop from Ambala Cantt in Comfortable Dedicated Private Vehicle',
+    'Atal Tunnel, Sissu Lake & Solang Valley Adventure Day',
+    'Old Manali Cafés, Hadimba Devi Temple, Vashisth Village & Mall Road',
+    'Kasol Riverside Cafés, Chalal Forest Trail & Manikaran Sahib Gurudwara',
+    'Bir Tibetan Colony, Monasteries & Tandem Paragliding Flight at Bir Billing'
+  ],
+  accommodations: [
+    { city: 'Manali', nights: 3, hotelName: 'Hotel Conifer / Similar', roomCategory: 'Deluxe Room' },
+    { city: 'Kasol', nights: 2, hotelName: 'Royal Castle / Similar', roomCategory: 'Deluxe Room' },
+    { city: 'Bir Billing', nights: 1, hotelName: 'Hotel The Grand View / Similar', roomCategory: 'Deluxe Room' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '16 Jan',
+      title: 'Day 1 | 16 Jan — Ambala Cantt Pickup to Manali | Mountains & Old Manali',
+      route: 'Ambala Cantt → Manali',
+      durationNote: 'Private Transfer & Local Exploration',
+      intro: 'Pick up from Ambala Cantt and transfer to Manali. Check into your hotel, relax over lunch at a café in Old Manali, and visit Hadimba Devi Temple surrounded by cedar forests.',
+      timeline: [
+        'Pick up from Ambala Cantt and comfortable transfer to Manali.',
+        'Arrive in Manali and check into Hotel Conifer / Similar.',
+        'Relax and enjoy lunch at a café in Old Manali.',
+        'Visit Hadimba Devi Temple, surrounded by beautiful cedar forests.',
+        'Walk around Old Manali and explore its cafés, little shops and local streets.',
+        'Evening at leisure with a cosy dinner and mountain views.',
+        'Overnight in Manali.'
+      ],
+      stayLocation: 'Manali (Hotel Conifer / Similar)',
+      image: '/images/himachal.jpg',
+      meals: 'Dinner'
+    },
+    {
+      day: 2,
+      date: '17 Jan',
+      title: 'Day 2 | 17 Jan — Sissu & Solang Valley | Adventure Day',
+      route: 'Manali → Atal Tunnel → Sissu → Solang Valley → Manali',
+      durationNote: 'Full Day Excursion',
+      intro: 'A full day dedicated to adventure and beautiful Himalayan landscapes across Atal Tunnel, Sissu Lake, and Solang Valley.',
+      timeline: [
+        'Relish a hearty breakfast at the hotel to energize for the day’s experiences.',
+        'A full day dedicated to adventure and beautiful Himalayan landscapes.',
+        'Visit offbeat beautiful Sissu Lake via Atal Tunnel (dependent on weather conditions).',
+        'Try tandem paragliding, subject to weather and operating conditions.',
+        'Enjoy adventure activities available that day, such as ziplining or other seasonal activities.',
+        'Take a scenic drive towards the Atal Tunnel and Lahaul side if conditions permit.',
+        'Visit Sissu for mountain views and a relaxed café stop.',
+        'Return to Manali by evening.',
+        'In the evening, relish a delightful dinner at the hotel / local venue. Overnight in Manali.'
+      ],
+      stayLocation: 'Manali (Hotel Conifer / Similar)',
+      image: '/images/himachal2.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 3,
+      date: '18 Jan',
+      title: 'Day 3 | 18 Jan — Manali | Hidden Trails & Local Experiences',
+      route: 'Manali Local Sightseeing',
+      durationNote: 'Relaxed Sightseeing Day',
+      intro: 'Keep this day a little slower after the previous day’s adventure with Vashisth Village, a scenic waterfall walk, and Mall Road or Old Manali.',
+      timeline: [
+        'Keep this day a little slower after the previous day’s adventure.',
+        'Breakfast at the hotel / mountain café.',
+        'Visit Vashisth Village and explore traditional villages and lanes.',
+        'Take a scenic walk toward a scenic waterfall.',
+        'Enjoy a relaxed lunch.',
+        'Explore Mall Road or spend the evening in Old Manali.',
+        'Optional: bonfire or live music at the stay, where permitted.',
+        'In the evening, relish a delightful dinner at the hotel / local venue. Overnight in Manali.'
+      ],
+      stayLocation: 'Manali (Hotel Conifer / Similar)',
+      image: '/images/himachal3.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 4,
+      date: '19 Jan',
+      title: 'Day 4 | 19 Jan — Kullu River Rafting | Kasol',
+      route: 'Manali → Kullu → Kasol',
+      durationNote: 'Scenic Drive & Optional Rafting',
+      intro: 'Check out after breakfast and drive towards Kullu for optional Beas River rafting before continuing to riverside Kasol.',
+      timeline: [
+        'Check out after breakfast and drive towards Kullu.',
+        'Head to the Beas River rafting zone around Pirdi or Babeli (optional rafting).',
+        'Have lunch and continue towards Kasol.',
+        'Check into Royal Castle / Similar, a riverside or mountain-view stay.',
+        'Spend the evening exploring Kasol cafés and the riverside atmosphere.',
+        'The Beas in the Kullu Valley is one of Himachal’s best-known recreational rafting stretches.',
+        'In the evening, relish a delightful dinner at the hotel / local venue. Overnight in Kasol.'
+      ],
+      stayLocation: 'Kasol (Royal Castle / Similar)',
+      image: '/images/himachal4.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 5,
+      date: '20 Jan',
+      title: 'Day 5 | 20 Jan — Kasol | Parvati Valley Exploration',
+      route: 'Kasol → Chalal → Manikaran → Kasol',
+      durationNote: 'Valley Exploration Day',
+      intro: 'Experience the relaxed side of the trip with a forest trail to Chalal, Manikaran Sahib Gurudwara, and optional Tosh.',
+      timeline: [
+        'Start with breakfast overlooking the mountains.',
+        'Walk the forest trail to Chalal.',
+        'Visit Manikaran Sahib Gurudwara and its natural hot springs.',
+        'Enjoy the forest, river views and small cafés along the way.',
+        'Continue towards Tosh if the group wants more village scenery and the road conditions are suitable.',
+        'Return to Kasol and enjoy a relaxed evening with dinner.',
+        'Overnight in Kasol.'
+      ],
+      stayLocation: 'Kasol (Royal Castle / Similar)',
+      image: '/images/himachal5.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 6,
+      date: '21 Jan',
+      title: 'Day 6 | 21 Jan — Kasol to Bir-Billing | Café & Mountain Vibes',
+      route: 'Kasol → Bir Billing',
+      durationNote: 'Scenic Transfer & Monastery Walk',
+      intro: 'After breakfast and check-out, drive to Bir, explore the Tibetan Colony and monasteries, and watch gliders land at sunset.',
+      timeline: [
+        'Breakfast and check out.',
+        'Drive to Bir.',
+        'Check into Hotel The Grand View / Similar with mountain views.',
+        'Explore Bir’s Tibetan Colony, monasteries and cafés.',
+        'Visit the paragliding landing site and watch the colourful gliders land.',
+        'Sunset at a scenic viewpoint.',
+        'Dinner and a relaxed evening with the group. Overnight in Bir.'
+      ],
+      stayLocation: 'Bir Billing (Hotel The Grand View / Similar)',
+      image: '/images/himachal6.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 7,
+      date: '22 Jan',
+      title: 'Day 7 | 22 Jan — Bir-Billing Paragliding | Fly & Return',
+      route: 'Bir Billing → Ambala Cantt',
+      durationNote: 'Paragliding & Return Drop',
+      intro: 'After an early breakfast, head to Billing for your included tandem paragliding flight, then begin your return journey to Ambala Cantt.',
+      timeline: [
+        'Early breakfast and check-out from Hotel The Grand View / Similar.',
+        'Head towards Billing for a tandem paragliding experience.',
+        'Fly with a qualified tandem pilot, subject to weather and wind conditions.',
+        'Enjoy the landing-site atmosphere and celebrate the final adventure.',
+        'Have lunch and begin the return journey to Ambala Cantt for your onward drop.'
+      ],
+      stayLocation: 'Ambala Cantt Drop — Tour Concludes',
+      image: '/images/himachal_hero.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Jainik & friends an unforgettable Himachal adventure with Wanderphilia! 🏔️🪂'
+    }
+  ],
+  inclusions: [
+    '6 Nights Accommodation in Deluxe Hotels (Manali 3N, Kasol 2N, Bir Billing 1N)',
+    'Comfortable Dedicated Private Vehicle for the whole trip from Ambala Cantt – Ambala Cantt',
+    'Meals: Jain Breakfast & Dinner (Except for Day 1 Breakfast & Day 7 Dinner)',
+    'Paragliding in Bir Billing included',
+    'Driver Cum Guide, Fuel, Toll & Parking Charges included',
+    'Wanderphilia assistance throughout the trip'
+  ],
+  exclusions: [
+    'Additional Activities Optional: River Rafting in Kullu',
+    'Day 1 Breakfast & Day 7 Dinner',
+    'Any monument entry tickets or camera fees',
+    'Personal expenses, laundry, tips or anything not mentioned in inclusions'
+  ],
+  thingsToCarry: [
+    'Warm layered clothing, thermal wear, woollen cap & gloves',
+    'Sturdy walking / trekking shoes with good grip',
+    'Sunscreen, sunglasses, lip balm & reusable water bottle',
+    'Personal medications & valid Photo ID (Aadhaar / Driving Licence)'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 0,
+  perAdultPrice: 26490,
+  baseAmount: 105960,
+  gstPercentage: 5,
+  gstAmount: 5298,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 111258,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
+export const himachalJainikOption2ManualItinerary: ManualItinerary = {
+  id: 'himachal-jainik-option-2',
+  slug: 'himachal-jainik-option-2',
+  title: 'Manali – Kasol – Kullu Winter Escape Specially Curated for Jainik (Option 2)',
+  subtitle: '5 Nights / 6 Days (+ Overnight Drive) • Ambala Cantt – Manali (2N) – Kullu – Kasol (3N) – Ambala Cantt (16–22 Jan 2027)',
+  duration: '5 Nights / 6 Days (+ Overnight Drive) | 16 Jan – 22 Jan 2027',
+  numNights: 5,
+  numDays: 7,
+  dates: '16 Jan – 22 Jan 2027',
+  route: 'Ambala Cantt → Manali (2N) → Kullu → Kasol (3N) → Ambala Cantt',
+  routeSummary: '2N Manali | 3N Kasol | Overnight Ambala–Manali Drive',
+  destination: 'Himachal',
+  travelStyle: 'Winter Mountain & Valley Escape',
+  tripType: 'Customised Group Holiday (4 Adults · 2 Rooms)',
+  leadName: 'Jainik',
+  vehicleType: 'Private Ertiga or Similar SUV (Ambala Cantt – Ambala Cantt)',
+  mealPlan: 'Breakfast + Dinner (MAP) at Both Hotels',
+  heroImage: '/images/himachal.jpg',
+  galleryImages: [
+    '/images/himachal.jpg',
+    '/images/himachal_hero.jpg',
+    '/images/Himachal1.jpg',
+    '/images/himachal2.jpg',
+    '/images/himachal3.jpg',
+    '/images/himachal4.jpg'
+  ],
+  moments: [
+    'Snow Activities at Solang Valley & Scenic Drive to Atal Tunnel / Sissu',
+    'Exploring Hadimba Temple, Old Manali Cafés & Mall Road at Leisure',
+    'Scenic Drive via Kullu Valley Along the Beas River to Kasol',
+    'Forest Walk to Chalal Village & Spiritual Visit to Manikaran Sahib Hot Springs',
+    'Day Excursion to Scenic Tosh / Kalga–Pulga Villages in Parvati Valley'
+  ],
+  highlights: [
+    '2 Nights in Manali at Hotel Conifer / Similar (2 Rooms, Early Check-in on 17 Jan Included)',
+    '3 Nights in Kasol at Royal Castle / Similar (2 Rooms, Room Heating Included)',
+    'Private Ertiga or Similar SUV Exclusively for 4 Adults (Ambala Cantt – Ambala Cantt)',
+    'Daily Breakfast & Dinner (MAP) at Both Hotels Including Early/Packed Breakfast on 22 Jan',
+    'Solang Valley Snow Day, Atal Tunnel / Sissu, Kullu, Chalal, Manikaran & Tosh / Kalga–Pulga'
+  ],
+  accommodations: [
+    { city: 'Manali', nights: 2, hotelName: 'Hotel Conifer / Similar', roomCategory: '2 Heated Rooms (Early Check-in 17 Jan)' },
+    { city: 'Kasol', nights: 3, hotelName: 'Royal Castle / Similar', roomCategory: '2 Heated Rooms (Heater / Electric Blanket)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: 'Sat, 16 Jan',
+      title: 'Day 1 | 16 Jan — Ambala Cantt Pickup & Overnight Drive to Manali',
+      route: 'Ambala Cantt → Manali (Overnight Drive)',
+      durationNote: 'Private Ertiga / SUV (Pickup ~7:05 PM)',
+      intro: 'Pickup from Ambala Cantt railway station on arrival (approx. 7:05 PM) and embark on a comfortable overnight drive to Manali.',
+      timeline: [
+        'Arrival at Ambala Cantt railway station (approx. 7:05 PM) and meet your private driver.',
+        'Board your private Ertiga or similar SUV for the overnight drive to Manali.',
+        'Overnight journey en route to Manali.'
+      ],
+      stayLocation: 'En route (Overnight Drive to Manali)',
+      image: '/images/himachal.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: 'Sun, 17 Jan',
+      title: 'Day 2 | 17 Jan — Manali Early Check-in & Local Sightseeing',
+      route: 'Manali Arrival & Local Sightseeing',
+      durationNote: 'Early Check-in (3:00–4:30 AM) + Leisure Sightseeing',
+      intro: 'Early morning arrival in Manali (approx. 3:00–4:30 AM) with guaranteed early check-in and rest, followed by local sightseeing at Hadimba Temple, Old Manali and Mall Road.',
+      timeline: [
+        'Arrive in Manali in the early hours (approx. 3:00–4:30 AM) with guaranteed early check-in at Hotel Conifer / Similar.',
+        'Rest and freshen up in your heated rooms.',
+        'Later, head out for local sightseeing covering Hadimba Devi Temple, Old Manali cafés, and Mall Road at leisure.',
+        'Enjoy dinner at the hotel. Overnight in Manali.'
+      ],
+      stayLocation: 'Manali (Hotel Conifer / Similar)',
+      image: '/images/himachal2.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 3,
+      date: 'Mon, 18 Jan',
+      title: 'Day 3 | 18 Jan — Solang Valley Snow Day & Atal Tunnel / Sissu',
+      route: 'Manali → Solang Valley → Atal Tunnel / Sissu → Manali',
+      durationNote: 'Full Day Snow & Mountain Excursion',
+      intro: 'After breakfast, enjoy a full day for snow activities at Solang Valley, with a visit to Atal Tunnel / Sissu subject to road and weather conditions.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Full day at Solang Valley for snow activities.',
+        'Visit Atal Tunnel / Sissu, subject to road and weather conditions on the day (4x4 / local union taxi, if required, payable separately).',
+        'Return to Manali by evening and enjoy dinner at the hotel. Overnight in Manali.'
+      ],
+      stayLocation: 'Manali (Hotel Conifer / Similar)',
+      image: '/images/himachal3.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 4,
+      date: 'Tue, 19 Jan',
+      title: 'Day 4 | 19 Jan — Manali to Kasol via Kullu',
+      route: 'Manali → Kullu → Kasol',
+      durationNote: 'Scenic Drive & Afternoon Check-in',
+      intro: 'After breakfast, drive from Manali to Kasol with en-route sightseeing in Kullu (time permitting) and check in at your Kasol hotel by afternoon.',
+      timeline: [
+        'Breakfast at the hotel and check-out from Manali.',
+        'Drive to Kasol with sightseeing en route in Kullu, time permitting.',
+        'Check in at Royal Castle / Similar in Kasol by afternoon.',
+        'Evening at leisure followed by dinner at the hotel. Overnight in Kasol.'
+      ],
+      stayLocation: 'Kasol (Royal Castle / Similar)',
+      image: '/images/himachal4.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 5,
+      date: 'Wed, 20 Jan',
+      title: 'Day 5 | 20 Jan — Kasol, Chalal Village & Manikaran Sahib',
+      route: 'Kasol → Chalal → Manikaran → Kasol',
+      durationNote: 'Valley Walk & Hot Springs',
+      intro: 'After breakfast, walk the forest trail to Chalal village, visit Manikaran Sahib Gurudwara and its hot springs, and spend the evening in Kasol.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Scenic walk to Chalal village along the Parvati River.',
+        'Visit Manikaran Sahib Gurudwara and the natural hot springs.',
+        'Spend time exploring Kasol town and cafés.',
+        'Dinner at the hotel. Overnight in Kasol.'
+      ],
+      stayLocation: 'Kasol (Royal Castle / Similar)',
+      image: '/images/himachal5.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 6,
+      date: 'Thu, 21 Jan',
+      title: 'Day 6 | 21 Jan — Tosh / Kalga–Pulga Day Excursion',
+      route: 'Kasol → Tosh / Kalga–Pulga → Kasol',
+      durationNote: 'Day Excursion (Weather Dependent)',
+      intro: 'After breakfast, head out for a day excursion to Tosh / Kalga–Pulga (subject to road conditions), returning to Kasol for a relaxed evening.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Day excursion to Tosh / Kalga–Pulga, subject to January road conditions (local transport beyond Barshaini, if required, as per actuals).',
+        'Return to Kasol with the evening at leisure.',
+        'Dinner at the hotel. Overnight in Kasol.'
+      ],
+      stayLocation: 'Kasol (Royal Castle / Similar)',
+      image: '/images/himachal6.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 7,
+      date: 'Fri, 22 Jan',
+      title: 'Day 7 | 22 Jan — Kasol to Ambala Cantt Departure',
+      route: 'Kasol → Ambala Cantt Railway Station',
+      durationNote: 'Early Departure (6:30–7:00 AM for 4:00 PM Train)',
+      intro: 'Check out after an early or packed breakfast, depart Kasol by 6:30–7:00 AM, and drive comfortably to Ambala Cantt for your 4:00 PM return train.',
+      timeline: [
+        'Early or packed breakfast at the hotel before 6:30–7:00 AM departure.',
+        'Check out from Royal Castle / Similar and depart for Ambala Cantt.',
+        'Drop at Ambala Cantt railway station comfortably before your approx. 4:00 PM return train.'
+      ],
+      stayLocation: 'Ambala Cantt Drop — Tour Concludes',
+      image: '/images/himachal_hero.jpg',
+      meals: 'Breakfast (Early / Packed)',
+      signOff: 'Wishing Jainik & group a memorable winter trip across Manali, Kullu & Kasol with Wanderphilia! 🏔️❄️'
+    }
+  ],
+  inclusions: [
+    '5 Nights Accommodation in 2 Heated Rooms for 4 Adults: 2N Manali (Hotel Conifer / Similar with early check-in on 17 Jan) & 3N Kasol (Royal Castle / Similar)',
+    'Room heating (central heating / heater / electric blanket) included in tariff',
+    'Meals: Daily Breakfast & Dinner (MAP) at both hotels, including early/packed breakfast on 22 Jan',
+    'Private Ertiga or similar SUV exclusively for the group from Ambala Cantt to Ambala Cantt',
+    'Fuel, toll charges, parking, state taxes, Manali green tax & driver allowance, food and stay'
+  ],
+  exclusions: [
+    'Train / Flight tickets & meals not mentioned (lunches)',
+    'Local union taxi / 4x4 vehicle for Solang Valley or Atal Tunnel–Sissu (if required due to snow/weather)',
+    'Local transport beyond Barshaini for Tosh / Kalga–Pulga (if charged separately)',
+    'Adventure activities such as river rafting or paragliding (payable directly on spot)',
+    'Rohtang Pass (closed in January), monument entry tickets & personal expenses'
+  ],
+  thingsToCarry: [
+    'Heavy winter jacket, thermals, woollen cap, gloves & warm socks',
+    'Waterproof snow/trekking shoes with good grip',
+    'Sunscreen, sunglasses, lip balm & personal medications',
+    'Valid Photo ID (Aadhaar / Driving Licence) & train tickets'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 0,
+  perAdultPrice: 26490,
+  baseAmount: 105960,
+  gstPercentage: 5,
+  gstAmount: 5298,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 111258,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -12790,6 +13220,14 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
 
+  // Himachal Jainik (6N/7D Manali, Kasol & Bir Billing, 16 Jan - 22 Jan, 4 Adults, Ambala Cantt Pickup)
+  'himachal-jainik': himachalJainikManualItinerary,
+  'jainik-himachal': himachalJainikManualItinerary,
+
+  // Himachal Jainik Option 2 (5N/6D Manali 2N & Kasol 3N, 16 Jan - 22 Jan 2027, 4 Adults, Ambala Cantt Pickup)
+  'himachal-jainik-option-2': himachalJainikOption2ManualItinerary,
+  'jainik-himachal-option-2': himachalJainikOption2ManualItinerary,
+
   // Vietnam Mr. Shashwat REVISED (8D7N Phu Quoc, Da Nang & Hanoi, 06 Jan - 13 Jan, 2 Adults + 1 Child + 1 Infant, 4-Star)
   'vietnam-shashwat-revised': vietnamShashwatRevisedManualItinerary,
   'shashwat-vietnam-revised': vietnamShashwatRevisedManualItinerary,
@@ -12841,6 +13279,8 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    himachalJainikOption2ManualItinerary,
+    himachalJainikManualItinerary,
     vietnamShashwatRevised2ManualItinerary,
     vietnamShashwatRevisedManualItinerary,
     vietnamShashwatManualItinerary,
