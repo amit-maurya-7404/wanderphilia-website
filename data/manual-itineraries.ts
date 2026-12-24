@@ -11487,10 +11487,10 @@ export const uttarakhandDarshanWeddingManualItinerary: ManualItinerary = {
   galleryImages: [
     '/images/uttarakhand/triyuginarayan-wedding.jpg',
     '/images/Rajasthan/ganges-yoga-morning.jpg',
-    '/images/himachal.jpg',
-    '/images/himachal2.jpg',
-    '/images/himachal3.jpg',
-    '/images/himachal4.jpg'
+    '/images/uttarakhand/triyuginarayan-wedding.jpg',
+    '/images/Rajasthan/ganges-yoga-morning.jpg',
+    '/images/uttarakhand/triyuginarayan-wedding.jpg',
+    '/images/Rajasthan/ganges-yoga-morning.jpg'
   ],
   moments: [
     'Sacred Wedding Ceremony at Historic Triyuginarayan Temple with Pooja Samagri & Pandit Arrangement',
@@ -11588,18 +11588,18 @@ export const uttarakhandDarshanWeddingManualItinerary: ManualItinerary = {
     {
       day: 2,
       date: 'Thu, 11 Mar 2027',
-      title: 'Day 2 | 11 Mar — Triyuginarayan Temple Wedding Day, Haldi & DJ Celebration',
-      route: 'Guptkashi / Sitapur → Triyuginarayan Temple → Hotel',
-      durationNote: 'Wedding Day · 2 × 12-Seater Tempo Travellers',
-      intro: 'Celebrate the sacred Wedding Ceremony at Triyuginarayan Temple with Pooja Samagri & Pandit arrangements, followed by lunch, evening Hi-Tea, Haldi decoration, and DJ celebrations at the hotel.',
+      title: 'Day 2 | 11 Mar — Haldi Celebration, Triyuginarayan Temple Wedding & DJ Night',
+      route: 'Hotel (Haldi) → Triyuginarayan Temple (Wedding) → Hotel (DJ)',
+      durationNote: 'Haldi & Wedding Day · 2 × 12-Seater Tempo Travellers',
+      intro: 'Begin the auspicious day with Breakfast and Haldi Ceremony & Decoration at the hotel, proceed to Triyuginarayan Temple for the Sacred Wedding Ceremony, return to the hotel for Lunch, followed by Evening Hi-Tea, DJ Night & Dinner.',
       timeline: [
         'Breakfast at the hotel.',
-        'Proceed in 2 × 12-Seater Tempo Travellers to Triyuginarayan Temple for the Wedding Ceremony.',
-        'Sacred Wedding Ceremony with complete Pooja Samagri and Pandit arrangement.',
-        'Enjoy Lunch arranged as part of the Wedding Day celebrations.',
-        'Return to the hotel for Evening Hi-Tea.',
-        'Celebrate the evening with Haldi Decoration & DJ music at the hotel.',
-        'Dinner and overnight stay at the hotel.'
+        'Morning Haldi Ceremony & Decoration celebration at the hotel.',
+        'Proceed in 2 × 12-Seater Tempo Travellers to Triyuginarayan Temple for the Sacred Wedding Ceremony.',
+        'Sacred Wedding Ceremony at Triyuginarayan Temple with complete Pooja Samagri and Pandit arrangement.',
+        'Return to the hotel and enjoy Lunch.',
+        'Evening Hi-Tea at the hotel.',
+        'Celebrate the wedding evening with DJ music, Dinner, and overnight stay at the hotel.'
       ],
       stayLocation: 'Guptkashi / Sitapur (Manni Shree / Village Retreat)',
       image: '/images/uttarakhand/triyuginarayan-wedding.jpg',
@@ -11618,7 +11618,7 @@ export const uttarakhandDarshanWeddingManualItinerary: ManualItinerary = {
         'Scenic return drive via Rishikesh to Haridwar for onward departure.'
       ],
       stayLocation: 'Haridwar Drop — Tour Concludes',
-      image: '/images/himachal2.jpg',
+      image: '/images/Rajasthan/ganges-yoga-morning.jpg',
       meals: 'Breakfast',
       signOff: 'Wishing Darshan & family a blessed and joyous Triyuginarayan Temple Wedding with Wanderphilia! 💐🛕✨'
     }
