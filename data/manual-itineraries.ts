@@ -11466,6 +11466,205 @@ export const rajasthanDeepmalaShahManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const uttarakhandDarshanWeddingManualItinerary: ManualItinerary = {
+  id: 'uttarakhand-darshan-wedding',
+  slug: 'uttarakhand-darshan-wedding',
+  title: 'Uttarakhand Triyuginarayan Wedding Special Trip Specially Curated for Darshan',
+  subtitle: '2 Nights / 3 Days · Haridwar → Guptkashi / Sitapur → Triyuginarayan Temple Wedding → Rishikesh → Haridwar (10–12 Mar 2027)',
+  duration: '2 Nights / 3 Days | 10 Mar – 12 Mar 2027',
+  numNights: 2,
+  numDays: 3,
+  dates: '10 Mar – 12 Mar 2027',
+  route: 'Haridwar → Guptkashi / Sitapur (2N) → Triyuginarayan Temple → Rishikesh → Haridwar',
+  routeSummary: '2N Guptkashi / Sitapur | Triyuginarayan Wedding | 20 Adults',
+  destination: 'Uttarakhand',
+  travelStyle: 'Triyuginarayan Temple Wedding Special · 2 Hotel Options',
+  tripType: 'Customised Wedding Group (20 Adults · 10 Rooms)',
+  leadName: 'Darshan',
+  vehicleType: '2 × 12-Seater Tempo Travellers (Haridwar – Haridwar)',
+  mealPlan: 'Night 1: Hi-Tea & Dinner | Day 2: Breakfast, Lunch, Hi-Tea & Dinner | Day 3: Breakfast',
+  heroImage: '/images/uttarakhand/triyuginarayan-wedding.jpg',
+  galleryImages: [
+    '/images/uttarakhand/triyuginarayan-wedding.jpg',
+    '/images/Rajasthan/ganges-yoga-morning.jpg',
+    '/images/himachal.jpg',
+    '/images/himachal2.jpg',
+    '/images/himachal3.jpg',
+    '/images/himachal4.jpg'
+  ],
+  moments: [
+    'Sacred Wedding Ceremony at Historic Triyuginarayan Temple with Pooja Samagri & Pandit Arrangement',
+    'Celebratory Haldi Decoration & DJ Night at the Hotel for All 20 Guests',
+    'Evening Hi-Tea Gatherings on Both Nights Amidst the Garhwal Himalayas',
+    'Scenic Mountain Drive from Haridwar to Guptkashi / Sitapur & Return via Rishikesh'
+  ],
+  highlights: [
+    '2 Nights Stay in 10 Mix-Category Rooms for 20 Adults (Check-in: 10 Mar | Check-out: 12 Mar 2027)',
+    'Choice of 2 Hotel Packages: Manni Shree Hotel (₹13,750/pp) or Village Retreat Hotel (₹25,500/pp)',
+    '2 × 12-Seater Tempo Travellers for All Transfers & Wedding Day Sightseeing (Haridwar – Haridwar)',
+    'Special Wedding Inclusions: Haldi Decoration & DJ, Pooja Samagri & Pandit Arrangement, Hi-Tea & Day 2 Lunch',
+    'All Tolls, Parking & Driver Food/Allowance Included'
+  ],
+  accommodations: [
+    { city: 'Guptkashi / Sonprayag Sitapur (Option 1)', nights: 2, hotelName: 'Manni Shree Hotel / Similar', roomCategory: '10 Mix Categories (Double Sharing · 20 Pax)' }
+  ],
+  options: [
+    {
+      id: 'manni-shree-option',
+      title: 'Option 1: Manni Shree Hotel (Sonprayag / Sitapur)',
+      subtitle: 'Manni Shree Hotel, Guptkashi / Sitapur · 10 Mix Rooms (20 Pax)',
+      badge: 'Option 1 · ₹13,750/pp',
+      isDefault: true,
+      perAdultPrice: 13750,
+      adults: 20,
+      kids: 0,
+      baseAmount: 275000,
+      gstPercentage: 5,
+      gstAmount: 13750,
+      tcsPercentage: 0,
+      tcsAmount: 0,
+      finalQuotationAmount: 288750,
+      accommodations: [
+        { city: 'Guptkashi / Sonprayag Sitapur', nights: 2, hotelName: 'Manni Shree Hotel / Similar', roomCategory: '10 Mix Categories (20 Pax · Check-in 10 Mar, Check-out 12 Mar)' }
+      ],
+      inclusions: [
+        'Pick up from Haridwar and drop at Haridwar via Rishikesh',
+        '2 Nights / 3 Days Hotel Accommodation at Manni Shree Hotel (10 Mix Categories for 20 Pax)',
+        'Meals: Night 1 (Hi-Tea, Dinner + Breakfast), Night 2 (Hi-Tea, Lunch, Dinner + Breakfast)',
+        '2 × 12-Seater Tempo Travellers for transfers & sightseeing as per itinerary',
+        'Haldi Decoration & DJ at Manni Shree Hotel (2nd Night)',
+        'Pooja Samagri & Pandit Arrangement (2nd Night / Wedding Day)',
+        'All toll, parking, driver accommodation, food and allowance'
+      ]
+    },
+    {
+      id: 'village-retreat-option',
+      title: 'Option 2: Village Retreat Hotel (Sitapur)',
+      subtitle: 'Village Retreat Hotel, Sitapur · 10 Mix Rooms (20 Pax)',
+      badge: 'Option 2 · ₹25,500/pp',
+      isDefault: false,
+      perAdultPrice: 25500,
+      adults: 20,
+      kids: 0,
+      baseAmount: 510000,
+      gstPercentage: 5,
+      gstAmount: 25500,
+      tcsPercentage: 0,
+      tcsAmount: 0,
+      finalQuotationAmount: 535500,
+      accommodations: [
+        { city: 'Sitapur', nights: 2, hotelName: 'Village Retreat Hotel / Similar', roomCategory: '10 Mix Categories (20 Pax · Check-in 10 Mar, Check-out 12 Mar)' }
+      ],
+      inclusions: [
+        'Pick up from Haridwar and drop at Haridwar via Rishikesh',
+        '2 Nights / 3 Days Hotel Accommodation at Village Retreat Hotel (10 Mix Categories for 20 Pax)',
+        'Meals: Night 1 (Hi-Tea, Dinner + Breakfast), Night 2 (Hi-Tea, Lunch, Dinner + Breakfast)',
+        '2 × 12-Seater Tempo Travellers for transfers & sightseeing as per itinerary',
+        'Haldi Decoration & DJ at Village Retreat Hotel (2nd Night)',
+        'Pooja Samagri & Pandit Arrangement at Temple (2nd Night / Wedding Day)',
+        'All toll, parking, driver accommodation, food and allowance'
+      ]
+    }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: 'Wed, 10 Mar 2027',
+      title: 'Day 1 | 10 Mar — Haridwar Pickup & Transfer to Guptkashi / Sitapur',
+      route: 'Haridwar → Guptkashi / Sitapur',
+      durationNote: '2 × 12-Seater Tempo Travellers',
+      intro: 'Pick up from Haridwar and embark on a scenic Himalayan drive to Guptkashi / Sitapur. Check in to your hotel, unwind with evening Hi-Tea, and enjoy dinner.',
+      timeline: [
+        'Pick up from Haridwar in 2 × 12-Seater Tempo Travellers.',
+        'Scenic drive towards Guptkashi / Sitapur.',
+        'Check in to the hotel (10 Mix-Category Rooms for 20 Adults).',
+        'Evening Hi-Tea at the hotel.',
+        'Dinner and overnight stay at the hotel.'
+      ],
+      stayLocation: 'Guptkashi / Sitapur (Manni Shree / Village Retreat)',
+      image: '/images/Rajasthan/ganges-yoga-morning.jpg',
+      meals: 'Hi-Tea & Dinner'
+    },
+    {
+      day: 2,
+      date: 'Thu, 11 Mar 2027',
+      title: 'Day 2 | 11 Mar — Triyuginarayan Temple Wedding Day, Haldi & DJ Celebration',
+      route: 'Guptkashi / Sitapur → Triyuginarayan Temple → Hotel',
+      durationNote: 'Wedding Day · 2 × 12-Seater Tempo Travellers',
+      intro: 'Celebrate the sacred Wedding Ceremony at Triyuginarayan Temple with Pooja Samagri & Pandit arrangements, followed by lunch, evening Hi-Tea, Haldi decoration, and DJ celebrations at the hotel.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Proceed in 2 × 12-Seater Tempo Travellers to Triyuginarayan Temple for the Wedding Ceremony.',
+        'Sacred Wedding Ceremony with complete Pooja Samagri and Pandit arrangement.',
+        'Enjoy Lunch arranged as part of the Wedding Day celebrations.',
+        'Return to the hotel for Evening Hi-Tea.',
+        'Celebrate the evening with Haldi Decoration & DJ music at the hotel.',
+        'Dinner and overnight stay at the hotel.'
+      ],
+      stayLocation: 'Guptkashi / Sitapur (Manni Shree / Village Retreat)',
+      image: '/images/uttarakhand/triyuginarayan-wedding.jpg',
+      meals: 'Breakfast, Lunch, Hi-Tea & Dinner'
+    },
+    {
+      day: 3,
+      date: 'Fri, 12 Mar 2027',
+      title: 'Day 3 | 12 Mar — Guptkashi / Sitapur to Haridwar via Rishikesh',
+      route: 'Guptkashi / Sitapur → Rishikesh → Haridwar',
+      durationNote: 'Departure · 2 × 12-Seater Tempo Travellers',
+      intro: 'Enjoy breakfast at the hotel, check out, and drive back to Haridwar via Rishikesh carrying cherished wedding memories.',
+      timeline: [
+        'Breakfast at the hotel and check-out formalities.',
+        'Depart from Guptkashi / Sitapur in 2 × 12-Seater Tempo Travellers.',
+        'Scenic return drive via Rishikesh to Haridwar for onward departure.'
+      ],
+      stayLocation: 'Haridwar Drop — Tour Concludes',
+      image: '/images/himachal2.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Darshan & family a blessed and joyous Triyuginarayan Temple Wedding with Wanderphilia! 💐🛕✨'
+    }
+  ],
+  inclusions: [
+    'Pick up from Haridwar and drop at Haridwar via Rishikesh',
+    'Hotel accommodation for 02 Nights / 03 Days in 10 Mix Categories (20 Adults, Double Sharing)',
+    'Meals: Night 1 (Hi-Tea, Dinner + Breakfast), Night 2 (Hi-Tea, Lunch, Dinner + Breakfast)',
+    '2 × 12-Seater Tempo Travellers for transfers & sightseeing as per itinerary only',
+    'Haldi Decoration & DJ at the hotel (2nd Night)',
+    'Pooja Samagri and Pandit Arrangement',
+    'All toll, parking, driver accommodation, food and allowance'
+  ],
+  exclusions: [
+    'GST 5% applicable extra',
+    'Any type of train and flight tickets',
+    'Extra sightseeing (Neelkanth Temple, Lakhamandal, Ukhimath, Kalimath, Chopta, Auli)',
+    'Note: Anything not mentioned in the inclusions is excluded'
+  ],
+  thingsToCarry: [
+    'Valid Government Photo ID proofs for all 20 guests',
+    'Traditional wedding attire, warm shawls / jackets & comfortable footwear',
+    'Personal medications & power bank'
+  ],
+  paymentTerms: [
+    'As per Hotel Policy, room holding does not mean that the room is confirmed.',
+    'Booking will be confirmed after receiving 20% amount in advance.',
+    '50% payable before 07 days of arrival.',
+    'Modification or amendment will be accepted in compliance with the cancellation policy.'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 20,
+  kids: 0,
+  perAdultPrice: 13750,
+  baseAmount: 275000,
+  gstPercentage: 5,
+  gstAmount: 13750,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 288750,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -13421,6 +13620,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
 
+  // Uttarakhand Triyuginarayan Wedding Darshan (2N/3D, 10-12 Mar 2027, 20 Adults, 2 Hotel Options)
+  'uttarakhand-darshan-wedding': uttarakhandDarshanWeddingManualItinerary,
+  'darshan-triyuginarayan-wedding': uttarakhandDarshanWeddingManualItinerary,
+  'triyuginarayan-darshan': uttarakhandDarshanWeddingManualItinerary,
+
   // Rajasthan Deepmala Shah (4N/5D Jaipur + Ganges Yoga + Delhi Drop, 12 Feb - 17 Feb, 2 Adults)
   'rajasthan-deepmala-shah': rajasthanDeepmalaShahManualItinerary,
   'deepmala-shah-rajasthan': rajasthanDeepmalaShahManualItinerary,
@@ -13485,6 +13689,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    uttarakhandDarshanWeddingManualItinerary,
     rajasthanDeepmalaShahManualItinerary,
     himachalJainikOption2ManualItinerary,
     himachalJainikManualItinerary,
