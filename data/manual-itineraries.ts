@@ -11321,7 +11321,7 @@ export const rajasthanDeepmalaShahManualItinerary: ManualItinerary = {
         'Return transfer and time at leisure to prepare for your onward flight to Jaipur.'
       ],
       stayLocation: 'Dehradun (Self-Arranged / Pre-Jaipur)',
-      image: '/images/Rajasthan/rajasthan2.jpeg',
+      image: '/images/Rajasthan/ganges-yoga-morning.jpg',
       meals: 'As per Dehradun stay'
     },
     {
