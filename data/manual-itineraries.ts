@@ -11261,6 +11261,211 @@ export const himachalJainikOption2ManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const rajasthanDeepmalaShahManualItinerary: ManualItinerary = {
+  id: 'rajasthan-deepmala-shah',
+  slug: 'rajasthan-deepmala-shah',
+  title: 'Royal Rajasthan Wanderphilia Exclusive Specially Curated for Deepmala Shah',
+  subtitle: 'Art, Culture, Adventure, Dining Experiences & Sunsets · 4 Nights / 5 Days in Jaipur (+ Ganges Wellness & Delhi Departure, 12–17 Feb)',
+  duration: '4 Nights / 5 Days in Jaipur | 12 Feb – 17 Feb',
+  numNights: 4,
+  numDays: 6,
+  dates: '12 Feb – 17 Feb',
+  route: 'Dehradun (Ganges Yoga) ✈ Jaipur (4N — Lily Pool Heritage Mahal) → Delhi Departure',
+  routeSummary: 'Ganges Wellness | 4N Jaipur (Lily Pool Heritage Mahal) | Delhi Drop',
+  destination: 'Rajasthan',
+  travelStyle: 'Wanderphilia Exclusive · Art, Culture, Adventure & Dining',
+  tripType: 'Customised Private Holiday (2 Adults)',
+  leadName: 'Deepmala Shah',
+  vehicleType: 'Innova Crysta Throughout (Dehradun & Jaipur)',
+  mealPlan: 'Daily Breakfast & Dinner + Curated Dining Experiences (Chokhi Dhani, Nahargarh & The Johri)',
+  heroImage: '/images/Rajasthan/jaipur/amer-fort-jaipur.webp',
+  galleryImages: [
+    '/images/Rajasthan/jaipur/amer-fort-jaipur.webp',
+    '/images/Rajasthan/jaipur/hawa-mahal-jaipur.webp',
+    '/images/Rajasthan/jaipur/city-palace-jaipur.webp',
+    '/images/Rajasthan/jaipur/nahargarh-fort-sunset.webp',
+    '/images/Rajasthan/jaipur/jal-mahal-sunset.webp',
+    '/images/Rajasthan/jaipur/albert-hall-museum.webp'
+  ],
+  moments: [
+    'Morning Yoga Session by the Sacred Ganges in Dehradun / Rishikesh',
+    'Chokhi Dhani Immersive Rajasthani Cultural & Traditional Dining Experience',
+    'Traditional Elephant Ride at Amber Fort, Panna Meena Ka Kund & Jaigarh Fort',
+    'Nahargarh Fort Sunset & Memorable Dining Overlooking the Pink City',
+    'Sunrise Hot Air Balloon Experience Over Jaipur’s Landscapes & Heritage',
+    'Guided Pink City Tour: Hawa Mahal, City Palace, Albert Hall, Birla Temple & Patrika Gate',
+    'Intimate Culinary Finale Dining Experience at The Johri in Jaipur'
+  ],
+  highlights: [
+    '4 Nights Stay at Lily Pool Heritage Mahal (Beautiful Premium Property in Jaipur)',
+    'Innova Crysta Throughout in Dehradun & Jaipur with All Tolls, Parking & Driver Charges',
+    'Daily Breakfast & Dinner Included',
+    'Morning Yoga Session on the Ganges + Chokhi Dhani + Nahargarh Sunset Dining + The Johri',
+    'Hot Air Balloon Experience in Jaipur & Traditional Elephant Ride at Amer Fort',
+    'Dedicated Local Guide for 2 Days in Jaipur (Fort Tour & City Tour)'
+  ],
+  accommodations: [
+    { city: 'Jaipur', nights: 4, hotelName: 'Lily Pool Heritage Mahal', roomCategory: 'Premium Heritage Stay (4 Nights)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '12 Feb',
+      title: 'Day 1 | 12 Feb — A Morning of Wellness by the Ganges',
+      route: 'Dehradun Hotel → Ganges Yoga Session',
+      durationNote: 'Innova Crysta Pickup & Wellness Session',
+      intro: 'Pick-up from your hotel and experience a serene morning Yoga Session on the banks of the Ganges.',
+      timeline: [
+        'Pick-up from your hotel in Innova Crysta.',
+        'Experience a rejuvenating morning Yoga Session on the Ganges.',
+        'Return transfer and time at leisure to prepare for your onward flight to Jaipur.'
+      ],
+      stayLocation: 'Dehradun (Self-Arranged / Pre-Jaipur)',
+      image: '/images/Rajasthan/rajasthan2.jpeg',
+      meals: 'As per Dehradun stay'
+    },
+    {
+      day: 2,
+      date: '13 Feb',
+      title: 'Day 2 | 13 Feb — From the Mountains to the Royal Pink City',
+      route: 'Dehradun Airport ✈ Jaipur → Chokhi Dhani',
+      durationNote: 'Airport Transfer, Flight & Evening Cultural Dining',
+      intro: 'Transfer to Dehradun Airport for your flight to Jaipur, check into Lily Pool Heritage Mahal, explore colourful local markets, and enjoy Chokhi Dhani in the evening.',
+      timeline: [
+        'Hotel pickup and transfer to Dehradun Airport in Innova Crysta.',
+        'Board your flight to Jaipur (airfare excluded).',
+        'Arrival assistance at Jaipur Airport and private transfer to Lily Pool Heritage Mahal.',
+        'Spend the afternoon relaxing and exploring Jaipur’s colourful local markets at your own pace.',
+        'As evening approaches, head to Chokhi Dhani for an immersive Rajasthani cultural and dining experience celebrating traditions, folk performances, local flavours and hospitality.',
+        'Overnight stay in Jaipur.'
+      ],
+      stayLocation: 'Jaipur (Lily Pool Heritage Mahal)',
+      image: '/images/Rajasthan/jaipur/hawa-mahal-jaipur.webp',
+      meals: 'Dinner (Chokhi Dhani)'
+    },
+    {
+      day: 3,
+      date: '14 Feb',
+      title: 'Day 3 | 14 Feb — Royal Forts, Heritage & Magical Sunsets',
+      route: 'Jaipur (Amber Fort → Panna Meena Ka Kund → Jaigarh → Jal Mahal → Nahargarh)',
+      durationNote: 'Guided Fort Tour (Day 1 of 2-Day Guide) + Sunset Dining',
+      intro: 'After a leisurely breakfast, meet your local guide to explore Amber Fort with a traditional elephant ride, Panna Meena Ka Kund, Jaigarh Fort, Jal Mahal, and Nahargarh Fort sunset dining.',
+      timeline: [
+        'Leisurely breakfast at Lily Pool Heritage Mahal.',
+        'Meet your local guide and explore the majestic Amber Fort, known for its grand architecture and royal history.',
+        'Experience the traditional elephant ride at Amber Fort (subject to availability and responsible operating practices).',
+        'Discover the beautiful architectural stepwell, Panna Meena Ka Kund.',
+        'Explore historic Jaigarh Fort overlooking the Aravalli hills.',
+        'Stop for memorable photographs at picturesque Jal Mahal.',
+        'As the day ends, head to Nahargarh Fort for a beautiful sunset and memorable dining experience overlooking the Pink City.',
+        'Return to your hotel. Overnight stay in Jaipur.'
+      ],
+      stayLocation: 'Jaipur (Lily Pool Heritage Mahal)',
+      image: '/images/Rajasthan/jaipur/nahargarh-fort-sunset.webp',
+      meals: 'Breakfast & Dinner (Nahargarh Sunset Dining)'
+    },
+    {
+      day: 4,
+      date: '15 Feb',
+      title: 'Day 4 | 15 Feb — Sunrise Adventures, Art & The Pink City’s Charms',
+      route: 'Jaipur (Hot Air Balloon → Pink City Heritage & Optional Crafts)',
+      durationNote: 'Sunrise Hot Air Balloon + Guided City Tour (Day 2 of 2-Day Guide)',
+      intro: 'Start early with a sunrise Hot Air Balloon Experience over Jaipur, followed by a guided exploration of Hawa Mahal, City Palace, Albert Hall Museum, Birla Temple, Patrika Gate & Toran Dwar.',
+      timeline: [
+        'Early morning Hot Air Balloon Experience — witness sunrise and breathtaking aerial views of Jaipur’s landscapes and heritage (subject to weather conditions).',
+        'Return to the hotel for breakfast before setting out on your guided exploration of Jaipur.',
+        'Hawa Mahal — admire the iconic Palace of Winds.',
+        'City Palace — discover Jaipur’s royal heritage and architecture.',
+        'Albert Hall Museum — explore Rajasthan’s art, history and cultural treasures.',
+        'Birla Temple — experience the serenity of this white-marble temple.',
+        'Patrika Gate & Toran Dwar — beautiful architectural photo stops.',
+        'Optional artistic stops: Anokhi Museum (traditional hand-block printing) & Blue Pottery Experience (craftsmanship).',
+        'Return to your hotel for dinner. Overnight stay in Jaipur.'
+      ],
+      stayLocation: 'Jaipur (Lily Pool Heritage Mahal)',
+      image: '/images/Rajasthan/jaipur/city-palace-jaipur.webp',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 5,
+      date: '16 Feb',
+      title: 'Day 5 | 16 Feb — Leisure, Local Discoveries & A Grand Culinary Finale',
+      route: 'Jaipur Markets → The Johri Dining Experience',
+      durationNote: 'Leisure Day & Fine Heritage Dining',
+      intro: 'Enjoy a relaxed morning, browse Jaipur’s vibrant bazaars for handicrafts, jewellery and textiles, and celebrate your evening with a special dining experience at The Johri.',
+      timeline: [
+        'Enjoy a relaxed morning and a leisurely breakfast at Lily Pool Heritage Mahal.',
+        'Spend the day discovering Jaipur’s vibrant local markets — exploring traditional handicrafts, jewellery, textiles and souvenirs.',
+        'In the evening, enjoy a special dining experience at The Johri, celebrating Rajasthan’s culinary heritage in an intimate and elegant setting.',
+        'Overnight stay in Jaipur.'
+      ],
+      stayLocation: 'Jaipur (Lily Pool Heritage Mahal)',
+      image: '/images/Rajasthan/jaipur/albert-hall-museum.webp',
+      meals: 'Breakfast & Dinner (The Johri)'
+    },
+    {
+      day: 6,
+      date: '17 Feb',
+      title: 'Day 6 | 17 Feb — Departure to Delhi for International Flight to Canada',
+      route: 'Jaipur → Delhi Airport (DEL)',
+      durationNote: 'Private Transfer in Innova Crysta',
+      intro: 'After breakfast, check out from Lily Pool Heritage Mahal and proceed with your private transfer to Delhi for your onward international flight to Canada.',
+      timeline: [
+        'Enjoy breakfast at Lily Pool Heritage Mahal and complete check-out formalities.',
+        'Proceed in your private Innova Crysta to Delhi for your onward international flight to Canada.'
+      ],
+      stayLocation: 'Delhi Departure — Tour Concludes',
+      image: '/images/Rajasthan/jaipur/jal-mahal-sunset.webp',
+      meals: 'Breakfast',
+      signOff: 'Wishing Deepmala Shah a truly royal and unforgettable Rajasthan experience with Wanderphilia! 👑✨'
+    }
+  ],
+  inclusions: [
+    '4 Nights Accommodation at Lily Pool Heritage Mahal (Beautiful Premium Property in Jaipur)',
+    'Meals: Daily Breakfast & Dinner',
+    'Transportation in Dehradun & Jaipur in Innova Crysta throughout',
+    'Morning Yoga Session on the Ganges (Day 1)',
+    'Chokhi Dhani Cultural & Dining Experience in Jaipur',
+    'Elephant Ride Experience at Amer Fort',
+    'Hot Air Balloon Experience in Jaipur',
+    'Nahargarh Fort Sunset Dining Experience',
+    'Special Dining Experience at The Johri',
+    'Guide for 2 Days in Jaipur for the City Tour & Fort Tour',
+    'All sightseeing as mentioned in the itinerary',
+    'Toll, parking & driver charges all included',
+    'Wanderphilia assistance throughout the trip'
+  ],
+  exclusions: [
+    '5% GST is applicable extra on total package cost.',
+    'Flight tickets (Dehradun–Jaipur domestic flight & international airfare) and rail tickets.',
+    'Monument entry tickets, museum entry fees and camera charges not explicitly listed.',
+    'Optional activities: Anokhi Museum & Blue Pottery Experience.',
+    'Lunches and personal beverages/refreshments.',
+    'Any personal expenses like laundry, room service, telephone calls, tips or gratuities.',
+    'Anything not explicitly mentioned under Inclusions.'
+  ],
+  thingsToCarry: [
+    'Valid Passport & Government Photo ID proofs',
+    'Comfortable walking shoes for fort and palace tours',
+    'Light cottons for daytime + warm jacket/shawl for early-morning Hot Air Balloon & February evenings',
+    'Sunscreen, sunglasses, hat & camera'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 2,
+  kids: 0,
+  perAdultPrice: 66354,
+  baseAmount: 132708,
+  gstPercentage: 5,
+  gstAmount: 6635,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 139343,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -13216,6 +13421,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
 
+  // Rajasthan Deepmala Shah (4N/5D Jaipur + Ganges Yoga + Delhi Drop, 12 Feb - 17 Feb, 2 Adults)
+  'rajasthan-deepmala-shah': rajasthanDeepmalaShahManualItinerary,
+  'deepmala-shah-rajasthan': rajasthanDeepmalaShahManualItinerary,
+  'deepmala-shah': rajasthanDeepmalaShahManualItinerary,
+
   // Himachal Jainik (6N/7D Manali, Kasol & Bir Billing, 16 Jan - 22 Jan, 4 Adults, Ambala Cantt Pickup)
   'himachal-jainik': himachalJainikManualItinerary,
   'jainik-himachal': himachalJainikManualItinerary,
@@ -13275,6 +13485,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    rajasthanDeepmalaShahManualItinerary,
     himachalJainikOption2ManualItinerary,
     himachalJainikManualItinerary,
     vietnamShashwatRevised2ManualItinerary,
