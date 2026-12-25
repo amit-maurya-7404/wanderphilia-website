@@ -11665,6 +11665,363 @@ export const uttarakhandDarshanWeddingManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const kashmirAditiManualItinerary: ManualItinerary = {
+  id: 'kashmir-aditi',
+  slug: 'kashmir-aditi',
+  title: 'Kashmir Escape Wanderphilia Exclusive Specially Curated for Aditi',
+  subtitle: '5 Days / 4 Nights | Srinagar • Gulmarg • Pahalgam · Snow & Valley Experience (11 Feb – 15 Feb)',
+  duration: '4 Nights / 5 Days | 11 Feb – 15 Feb',
+  numNights: 4,
+  numDays: 5,
+  dates: '11 Feb – 15 Feb',
+  route: 'Srinagar (1N) → Gulmarg (1N) → Pahalgam (1N) → Srinagar Houseboat (1N) → Srinagar',
+  routeSummary: '1N Srinagar | 1N Gulmarg | 1N Pahalgam | 1N Srinagar Houseboat',
+  destination: 'Kashmir',
+  travelStyle: 'Snow & Valley Experience · Super Deluxe Stay',
+  tripType: 'Customised Private Holiday (4 Adults · 1 Room Quad Sharing)',
+  leadName: 'Aditi',
+  vehicleType: 'Private SUV for 5 Days (Airport Transfers & Sightseeing)',
+  mealPlan: 'Breakfast & Dinner (Except Day 1 Breakfast & Day 5 Dinner)',
+  heroImage: '/images/kashmir/gulmarg-winter-snow.jpg',
+  galleryImages: [
+    '/images/kashmir/gulmarg-winter-snow.jpg',
+    '/images/kashmir/gulmarg-gondola.jpg',
+    '/images/kashmir/pahalgam-betaab-snow.jpg',
+    '/images/kashmir/pahalgam-lidder-valley.jpg',
+    '/images/kashmir/srinagar-houseboat.jpg',
+    '/images/kashmir.jpg'
+  ],
+  moments: [
+    'Serene Sunset Shikara Ride on Dal Lake Surrounded by Floating Gardens & Zabarwan Peaks',
+    'Scenic Gulmarg Gondola Ride (Phase 1) & Snow Activities Across Winter Landscapes',
+    'Exploring the Alpine Valleys of Pahalgam — Aru Valley, Betaab Valley & Lidder River',
+    'Traditional Kashmiri Houseboat Overnight Experience on Dal / Nigeen Lake'
+  ],
+  highlights: [
+    '3 Nights Accommodation in Super Deluxe Property + 1 Night Traditional Houseboat Experience (1 Room Quad Sharing)',
+    'Private SUV Transportation for All 5 Days with Tolls & Driver Charges Included',
+    'Meals: Breakfast & Dinner (Except Day 1 Breakfast & Day 5 Dinner)',
+    'Shikara Ride on Dal Lake & Gulmarg Gondola Phase 1 Tickets Included',
+    'Wanderphilia Assistance Throughout the Trip'
+  ],
+  accommodations: [
+    { city: 'Srinagar', nights: 1, hotelName: 'Hotel Grand Mamta / Similar', roomCategory: '1 Room (Quad Sharing · Super Deluxe)' },
+    { city: 'Gulmarg', nights: 1, hotelName: 'Shawn Inn By Stay Pattern / Similar', roomCategory: '1 Room (Quad Sharing · Super Deluxe)' },
+    { city: 'Pahalgam', nights: 1, hotelName: 'Hotel Pahalgam Shore / Similar', roomCategory: '1 Room (Quad Sharing · Super Deluxe)' },
+    { city: 'Srinagar Houseboat', nights: 1, hotelName: 'Premium Houseboat', roomCategory: '1 Room (Quad Sharing)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '11 Feb',
+      title: 'Day 1 | 11 Feb — Welcome to Kashmir – Srinagar & Dal Lake Shikara Ride',
+      route: 'Srinagar Airport → Srinagar Hotel & Dal Lake',
+      durationNote: 'Private SUV & Shikara Ride Included',
+      intro: 'Arrive at Srinagar Airport, check into your Super Deluxe stay, explore Srinagar’s local attractions, and enjoy a serene Shikara ride on Dal Lake.',
+      timeline: [
+        'Arrival at Srinagar Airport and meet your private SUV driver.',
+        'Transfer to your Super Deluxe property in Srinagar and check in (1 Room Quad Sharing).',
+        'Explore Srinagar’s local attractions and Mughal Gardens.',
+        'Enjoy a scenic Shikara ride on Dal Lake.',
+        'Dinner and overnight stay in Srinagar.'
+      ],
+      stayLocation: 'Srinagar (Hotel Grand Mamta / Similar)',
+      image: '/images/kashmir.jpg',
+      meals: 'Dinner'
+    },
+    {
+      day: 2,
+      date: '12 Feb',
+      title: 'Day 2 | 12 Feb — Gulmarg – A Day in the Snow & Gondola Phase 1',
+      route: 'Srinagar → Gulmarg',
+      durationNote: 'Private SUV · Gondola Phase 1 Tickets Included',
+      intro: 'Drive to Gulmarg to experience its snow-covered landscapes, enjoy the included Gondola Ride (Phase 1), and partake in snow activities.',
+      timeline: [
+        'Breakfast at the hotel and check-out.',
+        'Scenic drive to Gulmarg through snow-clad pine valleys.',
+        'Enjoy the Gulmarg Gondola Ride (Phase 1 tickets included) and snow activities.',
+        'Check in to your Super Deluxe property in Gulmarg (1 Room Quad Sharing).',
+        'Dinner and overnight stay in Gulmarg.'
+      ],
+      stayLocation: 'Gulmarg (Shawn Inn By Stay Pattern / Similar)',
+      image: '/images/kashmir/gulmarg-gondola.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 3,
+      date: '13 Feb',
+      title: 'Day 3 | 13 Feb — Gulmarg to Pahalgam – Valley Exploration',
+      route: 'Gulmarg → Pahalgam',
+      durationNote: 'Private SUV · Pahalgam Local Sightseeing via Union Taxi (Extra)',
+      intro: 'Drive towards the picturesque valley of Pahalgam and explore Aru Valley and Betaab Valley (subject to accessibility via local Union Taxi on additional cost).',
+      timeline: [
+        'Breakfast at the hotel and check-out from Gulmarg.',
+        'Drive towards the scenic valley of Pahalgam.',
+        'Explore Aru Valley, Betaab Valley, and Chandanwari (subject to accessibility; Union Taxi required at additional cost on spot).',
+        'Check in to your Super Deluxe property in Pahalgam (1 Room Quad Sharing).',
+        'Dinner and overnight stay in Pahalgam.'
+      ],
+      sections: [
+        {
+          title: 'Important Pahalgam Transport Note:',
+          items: [
+            'For Pahalgam sightseeing (Aru Valley, Betaab Valley & Chandanwari), guests need to hire a local Union Taxi on additional cost directly on spot.'
+          ]
+        }
+      ],
+      stayLocation: 'Pahalgam (Hotel Pahalgam Shore / Similar)',
+      image: '/images/kashmir/pahalgam-betaab-snow.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 4,
+      date: '14 Feb',
+      title: 'Day 4 | 14 Feb — Pahalgam to Srinagar – Houseboat Experience',
+      route: 'Pahalgam → Srinagar Houseboat',
+      durationNote: 'Private SUV · Traditional Houseboat Stay',
+      intro: 'Enjoy the scenic drive back to Srinagar and spend a relaxing evening aboard a traditional Kashmiri houseboat.',
+      timeline: [
+        'Breakfast at the hotel and check-out from Pahalgam.',
+        'Enjoy a scenic drive back to Srinagar.',
+        'Check in to your traditional Kashmiri Houseboat (1 Room Quad Sharing) and enjoy a relaxing evening on the lake.',
+        'Dinner and overnight stay in Srinagar Houseboat.'
+      ],
+      stayLocation: 'Srinagar (Premium Houseboat)',
+      image: '/images/kashmir/srinagar-houseboat.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 5,
+      date: '15 Feb',
+      title: 'Day 5 | 15 Feb — Departure – Until We Wander Again!',
+      route: 'Srinagar Houseboat → Srinagar Airport',
+      durationNote: 'Private SUV Airport Drop',
+      intro: 'Enjoy breakfast aboard the houseboat and transfer to Srinagar Airport with beautiful memories of Kashmir.',
+      timeline: [
+        'Breakfast at the houseboat and check-out.',
+        'Private SUV transfer to Srinagar Airport for your onward flight home.'
+      ],
+      stayLocation: 'Srinagar Airport Drop — Tour Concludes',
+      image: '/images/kashmir/pahalgam-lidder-valley.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Aditi & friends a magical snowy Kashmir escape with Wanderphilia! ❄️🏔️'
+    }
+  ],
+  inclusions: [
+    '3 Nights Accommodation in Super Deluxe Properties (1 Room Quad Sharing): 1N Hotel Grand Mamta / Similar (Srinagar), 1N Shawn Inn By Stay Pattern / Similar (Gulmarg) & 1N Hotel Pahalgam Shore / Similar (Pahalgam)',
+    '1 Night Traditional Premium Houseboat Experience in Srinagar (1 Room Quad Sharing)',
+    'Transportation on Private SUV for 5 Days',
+    'Meals: Breakfast & Dinner (Except Day 1 Breakfast & Day 5 Dinner)',
+    'Shikara Ride on Dal Lake',
+    'Gulmarg Gondola Phase 1 Tickets',
+    'Toll & Driver Charges throughout the trip',
+    'Wanderphilia assistance throughout the trip'
+  ],
+  exclusions: [
+    '5% GST applicable extra on total package cost',
+    'Pahalgam Union Taxi for Aru Valley, Betaab Valley & Chandanwari (payable directly on spot at additional cost)',
+    'Flight / train tickets & lunches',
+    'Gulmarg Gondola Phase 2, snow activities, pony rides, monument entry tickets & personal expenses'
+  ],
+  thingsToCarry: [
+    'Heavy winter jacket, thermals, woollen cap, gloves & waterproof snow shoes',
+    'Sunglasses, sunscreen, lip balm & personal medications',
+    'Valid Government Photo ID proofs for all 4 travelers'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 0,
+  perAdultPrice: 21849,
+  baseAmount: 87396,
+  gstPercentage: 5,
+  gstAmount: 4370,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 91766,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
+export const kashmirAditiOption2ManualItinerary: ManualItinerary = {
+  id: 'kashmir-aditi-option-2',
+  slug: 'kashmir-aditi-option-2',
+  title: 'Kashmir Relaxed Getaway Wanderphilia Exclusive Specially Curated for Aditi (Option 2)',
+  subtitle: '5 Days / 4 Nights | Srinagar (2N) • Gulmarg Excursion • Pahalgam (1N) • Srinagar Houseboat (1N) (11 Feb – 15 Feb)',
+  duration: '4 Nights / 5 Days | 11 Feb – 15 Feb',
+  numNights: 4,
+  numDays: 5,
+  dates: '11 Feb – 15 Feb',
+  route: 'Srinagar (2N) → Gulmarg Excursion → Pahalgam (1N) → Srinagar Houseboat (1N) → Srinagar',
+  routeSummary: '2N Srinagar | Gulmarg Day Excursion | 1N Pahalgam | 1N Srinagar Houseboat',
+  destination: 'Kashmir',
+  travelStyle: 'Relaxed Getaway · Snow & Valley Experience',
+  tripType: 'Customised Private Holiday (4 Adults · 1 Room Quad Sharing)',
+  leadName: 'Aditi',
+  vehicleType: 'Private SUV for 5 Days (Airport Transfers & Sightseeing)',
+  mealPlan: 'Breakfast & Dinner (Except Day 1 Breakfast & Day 5 Dinner)',
+  heroImage: '/images/kashmir/gulmarg-winter-snow.jpg',
+  galleryImages: [
+    '/images/kashmir/gulmarg-winter-snow.jpg',
+    '/images/kashmir/gulmarg-gondola.jpg',
+    '/images/kashmir/pahalgam-betaab-snow.jpg',
+    '/images/kashmir/pahalgam-lidder-valley.jpg',
+    '/images/kashmir/srinagar-houseboat.jpg',
+    '/images/kashmir.jpg'
+  ],
+  moments: [
+    'Serene Sunset Shikara Ride on Dal Lake Surrounded by Floating Gardens & Zabarwan Peaks',
+    'Full-Day Gulmarg Snow Adventure with Gondola Ride (Phase 1) & Return to Srinagar',
+    'Exploring the Alpine Valleys of Pahalgam — Aru Valley, Betaab Valley & Lidder River',
+    'Traditional Kashmiri Houseboat Overnight Experience on Dal / Nigeen Lake'
+  ],
+  highlights: [
+    '3 Nights Accommodation in Super Deluxe Properties (2N Srinagar + 1N Pahalgam) + 1 Night Premium Houseboat (1 Room Quad Sharing)',
+    'Private SUV Transportation for All 5 Days with Tolls & Driver Charges Included',
+    'Meals: Breakfast & Dinner (Except Day 1 Breakfast & Day 5 Dinner)',
+    'Shikara Ride on Dal Lake & Gulmarg Gondola Phase 1 Tickets Included',
+    'Wanderphilia Assistance Throughout the Trip'
+  ],
+  accommodations: [
+    { city: 'Srinagar', nights: 2, hotelName: 'Hotel Grand Mamta / Similar', roomCategory: '1 Room (Quad Sharing · Super Deluxe)' },
+    { city: 'Pahalgam', nights: 1, hotelName: 'Hotel Pahalgam Shore / Similar', roomCategory: '1 Room (Quad Sharing · Super Deluxe)' },
+    { city: 'Srinagar Houseboat', nights: 1, hotelName: 'Premium Houseboat', roomCategory: '1 Room (Quad Sharing)' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '11 Feb',
+      title: 'Day 1 | 11 Feb — Welcome to Kashmir – Srinagar & Dal Lake Shikara Ride',
+      route: 'Srinagar Airport → Srinagar Hotel & Dal Lake',
+      durationNote: 'Private SUV & Shikara Ride Included',
+      intro: 'Arrive at Srinagar Airport, check into Hotel Grand Mamta / Similar, explore local attractions, and enjoy a memorable Shikara ride on Dal Lake.',
+      timeline: [
+        'Arrival at Srinagar Airport and meet your private SUV driver.',
+        'Transfer to Hotel Grand Mamta / Similar in Srinagar and check in (1 Room Quad Sharing).',
+        'Explore local attractions in Srinagar.',
+        'Enjoy a memorable Shikara ride on Dal Lake.',
+        'Dinner and overnight stay in Srinagar.'
+      ],
+      stayLocation: 'Srinagar (Hotel Grand Mamta / Similar)',
+      image: '/images/kashmir.jpg',
+      meals: 'Dinner'
+    },
+    {
+      day: 2,
+      date: '12 Feb',
+      title: 'Day 2 | 12 Feb — Gulmarg – Snow Adventure Day Excursion',
+      route: 'Srinagar → Gulmarg → Srinagar',
+      durationNote: 'Private SUV Day Excursion · Gondola Phase 1 Tickets Included',
+      intro: 'Enjoy a full-day excursion to Gulmarg, experience the Gondola Ride and exciting snow activities, and return to Srinagar for a comfortable overnight stay.',
+      timeline: [
+        'Breakfast at Hotel Grand Mamta / Similar.',
+        'Depart for a full-day excursion to Gulmarg.',
+        'Experience the Gulmarg Gondola Ride (Phase 1 tickets included) and exciting snow activities.',
+        'Return to Srinagar in the evening.',
+        'Dinner and overnight stay in Srinagar.'
+      ],
+      stayLocation: 'Srinagar (Hotel Grand Mamta / Similar)',
+      image: '/images/kashmir/gulmarg-gondola.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 3,
+      date: '13 Feb',
+      title: 'Day 3 | 13 Feb — Srinagar to Pahalgam – Into the Valleys',
+      route: 'Srinagar → Pahalgam',
+      durationNote: 'Private SUV · Pahalgam Local Sightseeing via Union Taxi (Extra)',
+      intro: 'Drive towards the picturesque valley of Pahalgam and explore Aru Valley and Betaab Valley (subject to accessibility via local Union Taxi on additional cost).',
+      timeline: [
+        'Breakfast at the hotel and check-out from Srinagar.',
+        'Drive towards the picturesque valley of Pahalgam.',
+        'Explore Aru Valley, Betaab Valley, and Chandanwari (subject to accessibility; Union Taxi required at additional cost on spot).',
+        'Check in to Hotel Pahalgam Shore / Similar (1 Room Quad Sharing).',
+        'Dinner and overnight stay in Pahalgam.'
+      ],
+      sections: [
+        {
+          title: 'Important Pahalgam Transport Note:',
+          items: [
+            'For Pahalgam sightseeing (Aru Valley, Betaab Valley & Chandanwari), guests need to hire a local Union Taxi on additional cost directly on spot.'
+          ]
+        }
+      ],
+      stayLocation: 'Pahalgam (Hotel Pahalgam Shore / Similar)',
+      image: '/images/kashmir/pahalgam-betaab-snow.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 4,
+      date: '14 Feb',
+      title: 'Day 4 | 14 Feb — Pahalgam to Srinagar – Houseboat Stay',
+      route: 'Pahalgam → Srinagar Houseboat',
+      durationNote: 'Private SUV · Traditional Houseboat Stay',
+      intro: 'Enjoy a scenic drive back to Srinagar and spend a relaxing evening experiencing the charm of a traditional Kashmiri houseboat.',
+      timeline: [
+        'Breakfast at the hotel and check-out from Pahalgam.',
+        'Enjoy a scenic drive back to Srinagar.',
+        'Check in to your Premium Houseboat (1 Room Quad Sharing) and spend a relaxing evening on the lake.',
+        'Dinner and overnight stay in Srinagar Houseboat.'
+      ],
+      stayLocation: 'Srinagar (Premium Houseboat)',
+      image: '/images/kashmir/srinagar-houseboat.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 5,
+      date: '15 Feb',
+      title: 'Day 5 | 15 Feb — Departure – Until We Wander Again!',
+      route: 'Srinagar Houseboat → Srinagar Airport',
+      durationNote: 'Private SUV Airport Drop',
+      intro: 'Enjoy breakfast aboard the houseboat and transfer to Srinagar Airport taking back beautiful memories and experiences from Kashmir.',
+      timeline: [
+        'Breakfast at the houseboat and check-out.',
+        'Private SUV transfer to Srinagar Airport for your onward flight home.'
+      ],
+      stayLocation: 'Srinagar Airport Drop — Tour Concludes',
+      image: '/images/kashmir/pahalgam-lidder-valley.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Aditi & friends a relaxed and memorable Kashmir getaway with Wanderphilia! ❄️🏔️'
+    }
+  ],
+  inclusions: [
+    '3 Nights Accommodation in Super Deluxe Properties (1 Room Quad Sharing): 2N Hotel Grand Mamta / Similar (Srinagar) & 1N Hotel Pahalgam Shore / Similar (Pahalgam)',
+    '1 Night Traditional Premium Houseboat Experience in Srinagar (1 Room Quad Sharing)',
+    'Transportation on Private SUV for 5 Days',
+    'Meals: Breakfast & Dinner (Except Day 1 Breakfast & Day 5 Dinner)',
+    'Shikara Ride on Dal Lake',
+    'Gulmarg Gondola Phase 1 Tickets',
+    'Toll & Driver Charges throughout the trip',
+    'Wanderphilia assistance throughout the trip'
+  ],
+  exclusions: [
+    '5% GST applicable extra on total package cost',
+    'Pahalgam Union Taxi for Aru Valley, Betaab Valley & Chandanwari (payable directly on spot at additional cost)',
+    'Flight / train tickets & lunches',
+    'Gulmarg Gondola Phase 2, snow activities, pony rides, monument entry tickets & personal expenses'
+  ],
+  thingsToCarry: [
+    'Heavy winter jacket, thermals, woollen cap, gloves & waterproof snow shoes',
+    'Sunglasses, sunscreen, lip balm & personal medications',
+    'Valid Government Photo ID proofs for all 4 travelers'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 4,
+  kids: 0,
+  perAdultPrice: 19259,
+  baseAmount: 77036,
+  gstPercentage: 5,
+  gstAmount: 3852,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 80888,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -13620,6 +13977,15 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
 
+  // Kashmir Aditi (4N/5D Srinagar, Gulmarg, Pahalgam & Houseboat, 11-15 Feb, 4 Adults, 1 Room Quad Sharing)
+  'kashmir-aditi': kashmirAditiManualItinerary,
+  'aditi-kashmir': kashmirAditiManualItinerary,
+  'kashmir-aditi-4n5d': kashmirAditiManualItinerary,
+
+  // Kashmir Aditi Option 2 (4N/5D Srinagar 2N, Gulmarg Excursion, Pahalgam 1N & Houseboat 1N, 11-15 Feb, 4 Adults)
+  'kashmir-aditi-option-2': kashmirAditiOption2ManualItinerary,
+  'aditi-kashmir-option-2': kashmirAditiOption2ManualItinerary,
+
   // Uttarakhand Triyuginarayan Wedding Darshan (2N/3D, 10-12 Mar 2027, 20 Adults, 2 Hotel Options)
   'uttarakhand-darshan-wedding': uttarakhandDarshanWeddingManualItinerary,
   'darshan-triyuginarayan-wedding': uttarakhandDarshanWeddingManualItinerary,
@@ -13689,6 +14055,8 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    kashmirAditiOption2ManualItinerary,
+    kashmirAditiManualItinerary,
     uttarakhandDarshanWeddingManualItinerary,
     rajasthanDeepmalaShahManualItinerary,
     himachalJainikOption2ManualItinerary,
