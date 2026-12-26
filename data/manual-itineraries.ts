@@ -12022,6 +12022,256 @@ export const kashmirAditiOption2ManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const vietnamSanjhnaManualItinerary: ManualItinerary = {
+  id: 'vietnam-sanjhna',
+  slug: 'vietnam-sanjhna',
+  title: '8 Days Vietnam Explorer Specially Curated for Mrs. Sanjhna',
+  subtitle: '8D7N Hanoi, Ninh Binh, Ha Long Bay Cruise, Sapa Overnight Train, Fansipan, Hoi An & Ba Na Hills (28 Apr – 05 May)',
+  duration: '7 Nights / 8 Days | 28 Apr – 05 May',
+  numNights: 7,
+  numDays: 8,
+  dates: '28 Apr – 05 May',
+  route: 'Hanoi (2N) → Ha Long Bay → Sapa Train (1N) → Sapa (1N) → Hanoi Train (1N) → Da Nang (2N) → Hoi An & Ba Na Hills',
+  routeSummary: '2N Hanoi | 1N Sapa Train | 1N Sapa | 1N Return Train | 2N Da Nang',
+  destination: 'Vietnam',
+  travelStyle: '4-Star Curated Heritage, Mountains & Coastal Escape',
+  tripType: 'Customised Private Holiday (2 Adults)',
+  leadName: 'Mrs. Sanjhna',
+  vehicleType: '07-Seater Private Car + Overnight Sleeper Trains (4-Berth Cabin) + Aurora Halong Day Cruise',
+  mealPlan: 'Daily Breakfast at Hotels (Except Day 1) + Buffet Lunch on Aurora Halong Cruises (Day 3)',
+  heroImage: '/images/vietnam-highlights.png',
+  galleryImages: [
+    '/images/vietnam-highlights.png',
+    '/images/vietnam/hanoi-heritage.jpg',
+    '/images/vietnam/ninh-binh-tam-coc.jpg',
+    '/images/banner-vietnam-cruise.png',
+    '/images/vietnam/bana-hills-bridge.jpg',
+    '/images/vietnam/hoi-an-lanterns.jpg'
+  ],
+  moments: [
+    'Hanoi Heritage Tour: Ba Dinh Square, Ho Chi Minh Mausoleum, One Pillar Pagoda, Temple of Literature & Old Quarter',
+    'Ninh Binh Bamboo Boat Ride Through Tam Coc Caves, Bich Dong Pagoda & Hoa Lu Ancient Capital',
+    'Aurora Halong Cruises Luxury Day Cruise: Sung Sot Cave, Luon Cave Kayaking/Bamboo Boat, Titop Island & Sunset Party',
+    'Overnight Sleeper Train Experience to Sapa & Exploring Traditional Cat Cat Hmong Village',
+    'Thrilling Walk Across Rong May Glass Bottom Bridge Suspended Above the Clouds',
+    'Fansipan Legend Peak ("Roof of Indochina") via Muong Hoa Mountain Train, Cable Car & Summit Funicular',
+    'Lantern-Lit Hoi An Ancient Town Guided Walk & Ba Na Hills Iconic Golden Bridge'
+  ],
+  highlights: [
+    '4-Star Hotels: 2N Hanoi (La Casa Hotel), 1N Sapa (De Sapa Hotel) & 2N Da Nang (Maximilian Hotel) + 2N Overnight Trains',
+    '07-Seater Private Car Transfers with English-Speaking Guide (As Mentioned)',
+    'Aurora Halong Bay Luxury Day Cruise with Buffet Lunch & Sunset Party',
+    'Rong May Glass Bottom Bridge, Cat Cat Village & Fansipan Peak (Train + Cable Car + Funicular)',
+    'Hoi An Ancient Town, Ba Na Hills Golden Bridge & Da Nang City Tour'
+  ],
+  accommodations: [
+    { city: 'Hanoi', nights: 2, hotelName: 'La Casa Hotel / Similar (4-Star)', roomCategory: 'Deluxe Room' },
+    { city: 'Overnight Train (Hanoi → Sapa)', nights: 1, hotelName: 'Overnight Sleeper Train', roomCategory: 'Shared 4-Berth Cabin' },
+    { city: 'Sapa', nights: 1, hotelName: 'De Sapa Hotel / Similar (4-Star)', roomCategory: 'Deluxe Room (Late Check-out Day 5 Included)' },
+    { city: 'Overnight Train (Sapa → Hanoi)', nights: 1, hotelName: 'Overnight Sleeper Train', roomCategory: 'Shared 4-Berth Cabin' },
+    { city: 'Da Nang', nights: 2, hotelName: 'Maximilian Hotel / Similar (4-Star)', roomCategory: 'Deluxe Room' }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '28 Apr',
+      title: 'Day 1 | 28 Apr — Hanoi Arrival & City Heritage Tour',
+      route: 'Hanoi Airport (HAN) → Hanoi City Tour → Hotel',
+      durationNote: 'Driver + Guide',
+      intro: 'Upon arrival in Hanoi, meet your guide and begin exploring the city’s highlights before checking into La Casa Hotel for an evening at leisure.',
+      timeline: [
+        'Upon arrival in Hanoi, meet your guide and begin exploring the city’s highlights.',
+        'Transfer to La Casa Hotel / Similar for check-in (early check-in not included).',
+        'Visit Ba Dinh Square, view the Ho Chi Minh Mausoleum from outside, and see the iconic One Pillar Pagoda.',
+        'Discover the Temple of Literature, Vietnam’s first national university.',
+        'Enjoy scenic Hoan Kiem Lake, visit Ngoc Son Temple, and explore the vibrant Old Quarter.',
+        'Return back to the hotel and enjoy your evening at leisure. Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi (La Casa Hotel — Deluxe)',
+      image: '/images/vietnam/hanoi-heritage.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: '29 Apr',
+      title: 'Day 2 | 29 Apr — Hanoi to Ninh Binh Excursion (Tam Coc, Bich Dong & Hoa Lu)',
+      route: 'Hanoi → Ninh Binh → Tam Coc → Bich Dong → Hoa Lu → Hanoi',
+      durationNote: 'Driver + Guide (Full Day)',
+      intro: 'After breakfast, depart for Ninh Binh to explore Tam Coc’s three caves by bamboo boat, Bich Dong Pagoda, and Hoa Lu Ancient Capital before returning to Hanoi.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Depart for Ninh Binh to explore its natural and cultural highlights.',
+        'Enjoy a bamboo boat ride through Tam Coc’s three caves: Hang Ca, Hang Hai, and Hang Ba, surrounded by limestone mountains and rice fields.',
+        'Visit Bich Dong Pagoda, a charming ancient pagoda nestled in the mountains.',
+        'Discover Hoa Lu Ancient Capital, Vietnam’s former capital.',
+        'Return back to the hotel in Hanoi and enjoy your evening at leisure. Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi (La Casa Hotel — Deluxe)',
+      image: '/images/vietnam/ninh-binh-tam-coc.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: '30 Apr',
+      title: 'Day 3 | 30 Apr — Ha Long Bay Luxury Day Cruise & Overnight Train to Sapa',
+      route: 'Hanoi → Ha Long Bay (Aurora Cruise) → Hanoi Railway Station → Sapa Train',
+      durationNote: 'Driver + Aurora Halong Cruises · Overnight 4-Berth Cabin',
+      intro: 'After breakfast, pack your luggage and leave it at reception (late check-out not included). Transfer ~3 hours to Ha Long Bay for the Aurora Halong Luxury Day Cruise, then return to Hanoi to board your overnight sleeper train to Sapa.',
+      timeline: [
+        'Breakfast at the hotel, pack luggage and leave it at reception (late check-out not included).',
+        'Warm welcome by our guide and transfer to Ha Long (~3-hour drive).',
+        '11:30–11:45: Welcome aboard Aurora Halong Cruises at Halong International Port with welcome drink & safety briefing.',
+        '12:00–13:15: Enjoy Buffet Lunch on board while sailing past Bai Tho Mountain, Turtle Island, and Human Head Island.',
+        '13:15–14:15: Visit Sung Sot Cave (Surprise Cave), discovered in 1901 by French explorers.',
+        '14:30–15:15: Discover Luon Cave by local bamboo boat or kayak (choose one option) through the lagoon.',
+        '15:30–16:30: Visit Titop Island for panoramic views and relaxing sandy beach.',
+        '16:45: Sunset Party with music & Happy Hours on the sundeck while cruising back to Halong International Port.',
+        'Return to Hanoi, collect your luggage from the hotel, and transfer to Hanoi Railway Station for the overnight train to Sapa (shared 4-berth cabin).'
+      ],
+      stayLocation: 'On Overnight Sleeper Train to Sapa (4-Berth Cabin)',
+      image: '/images/banner-vietnam-cruise.png',
+      meals: 'Breakfast & Cruise Buffet Lunch'
+    },
+    {
+      day: 4,
+      date: '01 May',
+      title: 'Day 4 | 01 May — Lao Cai Arrival, Cat Cat Village & Rong May Glass Bridge',
+      route: 'Lao Cai Station → Sapa → Cat Cat Village → Rong May Glass Bridge → Sapa',
+      durationNote: 'Driver + Guide in Sapa',
+      intro: 'Arrive at Lao Cai Railway Station, transfer to De Sapa Hotel to leave your luggage, and explore traditional Cat Cat Village and the thrilling Rong May Glass Bottom Bridge.',
+      timeline: [
+        'Upon arrival at Lao Cai Railway Station, meet your driver and transfer to De Sapa Hotel / Similar to leave your luggage.',
+        'Meet your tour guide and start exploring Sapa.',
+        'Visit Cat Cat Village, a traditional Hmong village famous for its wooden houses, waterfalls, and traditional weaving.',
+        'Later, visit Rong May Glass Bottom Bridge for a thrilling walk above the clouds with panoramic mountain views.',
+        'Transfer back to the hotel. Overnight in Sapa.'
+      ],
+      stayLocation: 'Sapa (De Sapa Hotel — Deluxe)',
+      image: '/images/vietnam-wonders.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 5,
+      date: '02 May',
+      title: 'Day 5 | 02 May — Fansipan Legend Peak, Sapa Town & Overnight Train to Hanoi',
+      route: 'Sapa → Fansipan Peak → Sapa Town → Lao Cai Station → Hanoi Train',
+      durationNote: 'Driver + Guide in Sapa · Late Check-out Included · Overnight 4-Berth Cabin',
+      intro: 'After breakfast, ascend Fansipan Legend Peak ("Roof of Indochina"), explore Sapa town, relax with late check-out at your hotel, and board the overnight train back to Hanoi.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Explore Fansipan Legend Peak, the "Roof of Indochina": take the Muong Hoa mountain train (round-trip), scenic Fansipan cable car (round-trip), and summit funicular (one-way uphill) to reach the peak.',
+        'Discover Sapa town, visiting the iconic Stone Church, central square, and cultural landmarks in the centre area.',
+        'Return to De Sapa Hotel to relax (late check-out included on this day before going to the train station).',
+        'Private car pickup at your hotel and transfer to the railway station for the overnight journey to Hanoi by train (shared 4-berth cabin).'
+      ],
+      stayLocation: 'On Overnight Sleeper Train to Hanoi (4-Berth Cabin)',
+      image: '/images/vietnam-best.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: '03 May',
+      title: 'Day 6 | 03 May — Hanoi Arrival, Flight to Da Nang & Hoi An Ancient Town',
+      route: 'Hanoi Station → Hanoi Airport ✈ Da Nang → Hoi An → Da Nang',
+      durationNote: 'Driver (Hanoi) + Driver & Guide (Da Nang)',
+      intro: 'Arrive early morning at Hanoi Railway Station, transfer to Noi Bai Airport for your flight to Da Nang (after 10:00 AM recommended), and enjoy a guided lantern-lit walking tour of Hoi An Ancient Town.',
+      timeline: [
+        'Arrive at Hanoi Railway Station in the early morning.',
+        'Private car transfer from the railway station to Noi Bai International Airport for your flight to Da Nang (a flight departing after 10:00 AM is recommended; airfare excluded).',
+        'Upon arrival in Da Nang, transfer to Maximilian Hotel / Similar to rest or leave luggage if the room is not yet available (early check-in not included).',
+        'Later, depart for Hoi An Ancient Town and enjoy a guided walking tour visiting the Japanese Covered Bridge, Phuc Kien Assembly Hall, and Tan Ky Ancient House.',
+        'Stroll through the charming lantern-lit streets and enjoy the picturesque riverside atmosphere.',
+        'Return to Da Nang and check in at the hotel for an overnight stay.'
+      ],
+      stayLocation: 'Da Nang (Maximilian Hotel — Deluxe)',
+      image: '/images/vietnam/hoi-an-lanterns.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 7,
+      date: '04 May',
+      title: 'Day 7 | 04 May — Ba Na Hills Golden Bridge & Da Nang City Tour',
+      route: 'Da Nang → Ba Na Hills → Da Nang City Landmarks',
+      durationNote: 'Driver + Guide (Full Day)',
+      intro: 'After breakfast, take the scenic cable car up Ba Na Hills to visit the Golden Bridge, French Village & Fantasy Park, followed by Da Nang’s iconic bridges and Han Market.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'Depart for Ba Na Hills and enjoy a scenic cable car ride with breathtaking mountain views.',
+        'Visit the iconic Golden Bridge, explore the charming French Village, and enjoy attractions at Fantasy Park (Exclusions: Debay Wine Cellar, Wax Museum, Alpine Coaster, and 10D Movie).',
+        'Return to Da Nang and visit Han Bridge, Han Market, Dragon Bridge, and the romantic Love Bridge.',
+        'Return to the hotel and enjoy your evening at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang (Maximilian Hotel — Deluxe)',
+      image: '/images/vietnam/bana-hills-bridge.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 8,
+      date: '05 May',
+      title: 'Day 8 | 05 May — Departure from Da Nang',
+      route: 'Da Nang Hotel → Da Nang Airport (DAD)',
+      durationNote: 'Driver Only (Airport Transfer)',
+      intro: 'Enjoy breakfast, complete check-out (late check-out not included), and transfer privately to Da Nang Airport for your departure flight home.',
+      timeline: [
+        'Breakfast at the hotel.',
+        'After check-out (late check-out not included), private transfer to Da Nang Airport for your departure flight.'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Mrs. Sanjhna & partner an unforgettable 8-day Vietnam journey with Wanderphilia! 🇻🇳✨'
+    }
+  ],
+  inclusions: [
+    '4-Star Hotel Accommodation: 2N Hanoi (La Casa Hotel — Deluxe), 1N Sapa (De Sapa Hotel — Deluxe, incl. Day 5 late check-out) & 2N Da Nang (Maximilian Hotel — Deluxe)',
+    'Transfer on 07-seater car',
+    'Daily breakfast at the hotel (except Day 1)',
+    'Hanoi City Tour',
+    'Ninh Binh — Tam Coc & Hoa Lu Temple',
+    'Ha Long Bay Day Cruise (Aurora Halong Cruises with Buffet Lunch & Sunset Party)',
+    'Overnight journey to Sapa by train (shared 4-berth cabin)',
+    'Overnight journey to Hanoi by train (shared 4-berth cabin)',
+    'Cat Cat Village',
+    'Rong May Glass Bottom Bridge',
+    'Fansipan Legend Peak including 2-way Muong Hoa Train, 2-way cable car & one-way funicular to the summit',
+    'Sapa City Tour',
+    'Hoi An Ancient Town',
+    'Ba Na Hills (no lunch)',
+    'Da Nang City Tour',
+    'English-speaking guide as mentioned',
+    'Water on tour (2 bottles/pax/day)',
+    'Government tax & service charge'
+  ],
+  exclusions: [
+    'All flight tickets, meals NOT mentioned',
+    'Compulsory tipping for driver and guide: 5 USD/pax/day with tour guide',
+    'Lunch (except Day 3 Cruise Buffet Lunch)',
+    'Dinner with transfer',
+    'Vietnam E-Visa fees',
+    'Debay Wine Cellar, Wax Museum, Alpine Coaster & 10D Movie at Ba Na Hills; early check-in / late check-out (except Day 5 Sapa) & other items not mentioned (no rooms or services reserved at this stage)'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity & printed Vietnam E-Visa copy',
+    'Printout of flight tickets, train tickets & hotel vouchers',
+    'Comfortable walking shoes & light jacket for Sapa / Fansipan Peak & Ba Na Hills',
+    'Sunscreen, sunglasses, sun hat & power bank'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 2,
+  kids: 0,
+  perAdultPrice: 91855,
+  baseAmount: 183710,
+  gstPercentage: 5,
+  gstAmount: 9186,
+  tcsPercentage: 2,
+  tcsAmount: 3674,
+  finalQuotationAmount: 196570,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -13977,6 +14227,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'shashwat-vietnam': vietnamShashwatManualItinerary,
   'vietnam-shashwat-6n7d': vietnamShashwatManualItinerary,
 
+  // Vietnam Mrs. Sanjhna (8D7N Hanoi, Ninh Binh, Ha Long Cruise, Sapa Train, Fansipan, Hoi An & Da Nang, 28 Apr - 05 May, 2 Adults, 4-Star)
+  'vietnam-sanjhna': vietnamSanjhnaManualItinerary,
+  'sanjhna-vietnam': vietnamSanjhnaManualItinerary,
+  'mrs-sanjhna-vietnam': vietnamSanjhnaManualItinerary,
+
   // Kashmir Aditi (4N/5D Srinagar, Gulmarg, Pahalgam & Houseboat, 11-15 Feb, 4 Adults, 1 Room Quad Sharing)
   'kashmir-aditi': kashmirAditiManualItinerary,
   'aditi-kashmir': kashmirAditiManualItinerary,
@@ -14055,6 +14310,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    vietnamSanjhnaManualItinerary,
     kashmirAditiOption2ManualItinerary,
     kashmirAditiManualItinerary,
     uttarakhandDarshanWeddingManualItinerary,
