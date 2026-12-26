@@ -1,3 +1,6 @@
+import { jaipurAfterDarkBlog } from './jaipur-after-dark-blog'
+import { jaipurPracticalGuidePart2Blog } from './jaipur-practical-guide-part2-blog'
+
 export interface TripMediaItem {
   type: 'image' | 'video'
   src: string
@@ -10841,4 +10844,4 @@ export interface Blog {
   readTime: number
 }
 
-export const blogs: Blog[] = [];
+export const blogs: Blog[] = [jaipurAfterDarkBlog, jaipurPracticalGuidePart2Blog];
