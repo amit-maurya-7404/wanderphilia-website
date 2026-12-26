@@ -12025,7 +12025,7 @@ export const kashmirAditiOption2ManualItinerary: ManualItinerary = {
 export const vietnamSanjhnaManualItinerary: ManualItinerary = {
   id: 'vietnam-sanjhna',
   slug: 'vietnam-sanjhna',
-  title: '8 Days Vietnam Explorer Specially Curated for Mrs. Sanjhna',
+  title: '8 Days Vietnam Explorer Specially Curated for Ms. Sanjhna',
   subtitle: '8D7N Hanoi, Ninh Binh, Ha Long Bay Cruise, Sapa Overnight Train, Fansipan, Hoi An & Ba Na Hills (28 Apr – 05 May)',
   duration: '7 Nights / 8 Days | 28 Apr – 05 May',
   numNights: 7,
@@ -12036,7 +12036,7 @@ export const vietnamSanjhnaManualItinerary: ManualItinerary = {
   destination: 'Vietnam',
   travelStyle: '4-Star Curated Heritage, Mountains & Coastal Escape',
   tripType: 'Customised Private Holiday (2 Adults)',
-  leadName: 'Mrs. Sanjhna',
+  leadName: 'Ms. Sanjhna',
   vehicleType: '07-Seater Private Car + Overnight Sleeper Trains (4-Berth Cabin) + Aurora Halong Day Cruise',
   mealPlan: 'Daily Breakfast at Hotels (Except Day 1) + Buffet Lunch on Aurora Halong Cruises (Day 3)',
   heroImage: '/images/vietnam-highlights.png',
@@ -12219,7 +12219,7 @@ export const vietnamSanjhnaManualItinerary: ManualItinerary = {
       stayLocation: 'Onward Flight — Tour Concludes',
       image: '/images/vietnam/da-nang-coast.jpg',
       meals: 'Breakfast',
-      signOff: 'Wishing Mrs. Sanjhna & partner an unforgettable 8-day Vietnam journey with Wanderphilia! 🇻🇳✨'
+      signOff: 'Wishing Ms. Sanjhna & partner an unforgettable 8-day Vietnam journey with Wanderphilia! 🇻🇳✨'
     }
   ],
   inclusions: [
