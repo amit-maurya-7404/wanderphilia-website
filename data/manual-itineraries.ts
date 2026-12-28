@@ -12431,11 +12431,12 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 2,
       date: '25 Apr',
-      title: 'Day 2 | 25 Apr — Hanoi Guided City Tour: Temple of Literature, Hoan Kiem Lake & Train Street',
-      route: 'Hanoi City Tour',
+      title: 'Day 2 | 25 Apr — Morning Airport Pickup, Hanoi City Tour & Train Street',
+      route: 'Hanoi Airport (HAN) → Hotel → Hanoi City Tour',
       durationNote: 'Driver + Guide (13:00 – 21:30)',
-      intro: 'After breakfast, enjoy a relaxed morning before your guided Hanoi City Tour begins at 13:00, covering Hanoi’s historic landmarks, Old Quarter, and Train Street.',
+      intro: 'Your driver will pick up your friends at the airport upon their early morning arrival and transfer them to the hotel for some rest before the guided Hanoi City Tour starts at 13:00.',
       timeline: [
+        'Early morning airport pickup for your friends upon arrival in Hanoi and transfer to the hotel for rest.',
         'Breakfast at the hotel.',
         '13:00: Start the Hanoi City Tour with your driver and local guide.',
         'Visit the Temple of Literature, Vietnam’s first national university.',
