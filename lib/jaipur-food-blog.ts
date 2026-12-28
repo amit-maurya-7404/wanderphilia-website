@@ -7,14 +7,14 @@ export const jaipurFoodBlog: Blog = {
   slug: 'best-food-in-jaipur',
   image: '/images/Rajasthan/jaipur/hawa-mahal-jaipur.webp',
   excerpt:
-    'Plan your Jaipur food trip: pyaaz kachori, lassi, laal maas, ghewar and thalis, with exact outlets, dietary tips and a one-day route.',
+    'Plan your Jaipur food trip: pyaaz kachori, lassi, dal baati churma, ghewar and thalis, with exact outlets, dietary tips and a one-day route.',
   author: 'Huzaifa AK at Wanderphilia',
   date: '2026-12-14',
   lastUpdated: 'December 2026',
   category: 'Rajasthan guide',
   readTime: 16,
   content:
-    'First visit, one day: a hot pyaaz kachori, one proper Rajasthani thali, laal maas if you eat meat, and ghewar or mawa kachori to finish. Add one drink, not three: lassi if dairy suits you, chai if you want something lighter.',
+    'First visit, one day: a hot pyaaz kachori, one proper Rajasthani thali, gatte ki sabzi or ker sangri, and ghewar or mawa kachori to finish. Add one drink, not three: lassi if dairy suits you, chai if you want something lighter.',
   contentHtml: `<div class="space-y-5 text-slate-700 leading-relaxed text-base">
   <figure class="my-8">
     <img
@@ -33,7 +33,7 @@ export const jaipurFoodBlog: Blog = {
   <div class="rounded-2xl bg-amber-50/80 border border-amber-200/90 p-5 my-6 text-amber-950">
     <p class="font-bold text-amber-950 mb-2">The short answer</p>
     <ul class="list-disc pl-6 space-y-1.5 text-amber-900">
-      <li><strong>First visit, one day:</strong> a hot pyaaz kachori, one proper Rajasthani thali, laal maas if you eat meat, and ghewar or mawa kachori to finish.</li>
+      <li><strong>First visit, one day:</strong> a hot pyaaz kachori, one proper Rajasthani thali, gatte ki sabzi or ker sangri, and ghewar or mawa kachori to finish.</li>
       <li><strong>Add one drink, not three:</strong> lassi if dairy suits you, chai if you want something lighter.</li>
       <li><strong>Safe to skip:</strong> assuming every “Lassiwala” on MI Road is the same shop, carrying a fresh counter ghewar on a long journey without a label, and treating a rooftop as proof of regional cooking.</li>
       <li><strong>Check before you book:</strong> hours, prices, sold-out times and allergen handling. Reliable current dine-in prices were not published for most places below, so we haven’t invented any.</li>
@@ -55,7 +55,7 @@ export const jaipurFoodBlog: Blog = {
       <tbody class="divide-y divide-slate-200 bg-white">
         <tr><td class="py-3 px-4 font-semibold text-slate-900">First-time eater</td><td class="py-3 px-4">Pyaaz kachori at Rawat, a thali at LMB</td><td class="py-3 px-4">Lassi at Shop 312, MI Road</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Sweet tooth</td><td class="py-3 px-4">LMB for paneer ghewar and doodh phini</td><td class="py-3 px-4">Mawa kachori, a winter feeni stop</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Meat lover</td><td class="py-3 px-4">Laal maas at Spice Court or Handi</td><td class="py-3 px-4">Keema baati or junglee maas</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Regional thali</td><td class="py-3 px-4">Dal baati churma at LMB or Chokhi Dhani</td><td class="py-3 px-4">Gatte ki sabzi or ker sangri</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Vegetarian</td><td class="py-3 px-4">A thali at LMB, a vegetarian business by its own description</td><td class="py-3 px-4">Gatte ki sabzi and ker sangri elsewhere on the menu</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Street food</td><td class="py-3 px-4">Kachori and mirchi vada at Rawat</td><td class="py-3 px-4">Masala Chowk for variety</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Groups and families</td><td class="py-3 px-4">Masala Chowk, where each person picks a stall</td><td class="py-3 px-4">Chokhi Dhani as a booked evening</td></tr>
@@ -89,7 +89,6 @@ export const jaipurFoodBlog: Blog = {
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Missi roti and bajra roti</td><td class="py-3 px-4">Missi is gram flour blended with wheat flour and spices. Bajra is pearl millet: denser and earthier</td><td class="py-3 px-4">Is bajra roti available today? Missi isn’t gluten-free, and shared tawas cross-contact</td><td class="py-3 px-4">Rajasthan-wide</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Pyaaz, dal and mawa kachori</td><td class="py-3 px-4">Pyaaz has a spiced onion filling, dal a seasoned lentil one. Mawa kachori is a dessert: khoya (reduced milk) filling and syrup</td><td class="py-3 px-4">What chutney comes with it? Is the batch hot?</td><td class="py-3 px-4">Rajasthan-wide; Jodhpur is also strongly associated with pyaaz kachori</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Mirchi vada</td><td class="py-3 px-4">A large green chilli, often stuffed with spiced potato, dipped in gram-flour batter and fried</td><td class="py-3 px-4">How hot is it today? Heat varies considerably</td><td class="py-3 px-4">Common across Rajasthan</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Laal maas</td><td class="py-3 px-4">A fiery red meat curry. “Laal” doesn’t guarantee a standard recipe or heat level</td><td class="py-3 px-4">Mutton or lamb? How hot? Can the chilli be reduced?</td><td class="py-3 px-4">Rajasthan-wide</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Ghewar, feeni, rabri</td><td class="py-3 px-4">Ghewar is a honeycomb-textured disc sweet, often topped with malai, rabri, mawa or paneer. Feeni (also phini) is a thread-like winter sweet. Rabri is thickened sweet milk</td><td class="py-3 px-4">When was this batch made? Does it need refrigeration? What’s the printed shelf life?</td><td class="py-3 px-4">Ghewar is especially linked to Jaipur and festive monsoon (Teej) buying</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Lassi, chaas, chai</td><td class="py-3 px-4">Thick sweet lassi, often with a malai topping; salted chaas; milky chai</td><td class="py-3 px-4">How is it made, and with what water? A clay cup doesn’t certify dairy handling</td><td class="py-3 px-4">Lassi is a classic Jaipur stop</td></tr>
       </tbody>
@@ -103,14 +102,14 @@ export const jaipurFoodBlog: Blog = {
   </div>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">How to order a Rajasthani thali</h3>
-  <p>There is no single fixed thali. A vegetarian spread may combine dal, baati, churma, gatte ki sabzi, ker sangri, kadhi, papad, chutney, breads, rice and a sweet. A meat thali may add a meat curry.</p>
+  <p>There is no single fixed thali. A traditional spread may combine dal, baati, churma, gatte ki sabzi, ker sangri, kadhi, papad, chutney, breads, rice and a sweet.</p>
   <ul class="list-disc pl-6 space-y-2">
     <li><strong>Ask first:</strong> what’s included, whether it’s unlimited, whether baati and ghee are refillable, and whether drinks or dessert cost extra.</li>
     <li><strong>For two people:</strong> one thali plus one snack or dessert is a sensible start. Say you’re sharing, if the restaurant allows it.</li>
     <li><strong>Pace yourself:</strong> baati and ghee are filling and churma is sweet and dense. You can ask for less ghee, but some restaurants serve a fixed traditional format.</li>
     <li><strong>Jain or vegan:</strong> confirm each requirement separately. “Vegetarian” doesn’t mean Jain, and Rajasthani cooking commonly uses ghee, yoghurt, milk, paneer and cream.</li>
   </ul>
-  <p><strong>What this means for you:</strong> a good local guide labels a dish “Jaipur-associated” only when the evidence supports it. Dal baati churma, gatte, ker sangri, bajra roti and laal maas belong to Rajasthan broadly. Jaipur’s strongest food identity is its sweet shops and urban snack culture, with ghewar at the centre.</p>
+  <p><strong>What this means for you:</strong> a good local guide labels a dish “Jaipur-associated” only when the evidence supports it. Dal baati churma, gatte, ker sangri and bajra roti belong to Rajasthan broadly. Jaipur’s strongest food identity is its sweet shops and urban snack culture, with ghewar at the centre.</p>
 
   <hr class="my-10 border-slate-200" />
   <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-8 mb-4 tracking-tight">Where to eat: places worth your appetite</h2>
@@ -204,15 +203,15 @@ export const jaipurFoodBlog: Blog = {
   <div class="rounded-2xl border border-slate-200 p-5 bg-white shadow-sm my-5">
     <p class="font-bold text-slate-900 text-lg">6. Spice Court, Civil Lines</p>
     <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
-      <li><strong>Known for:</strong> laal maas, keema baati and other Rajasthani meat dishes, with a vegetarian thali for mixed groups.</li>
-      <li><strong>First-visit priority:</strong> High if meat is the point of the meal.</li>
+      <li><strong>Known for:</strong> a traditional Rajasthani vegetarian thali and regional curries in a courtyard setting.</li>
+      <li><strong>First-visit priority:</strong> Great for a sit-down courtyard dinner.</li>
       <li><strong>How long:</strong> about 1½ to 2 hours (planning range).</li>
       <li><strong>Which outlet:</strong> Achrol House, Hari Bhawan, Jacob Road, Civil Lines, Jaipur 302006. Published contact: +91 141 222 0202, spice@spicecourtjaipur.com.</li>
     </ul>
-    <p class="mt-3 text-sm sm:text-base">This is a sit-down lunch or dinner, not a quick stop. Ask how hot the laal maas is, whether it’s mutton or lamb, and which breads pair best.</p>
+    <p class="mt-3 text-sm sm:text-base">This is a sit-down lunch or dinner, not a quick stop. Ask for the seasonal Rajasthani vegetarian thali and which local breads pair best.</p>
     <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
       <li><strong>Heads-up:</strong> third-party listings report indoor and outdoor seating, reservations, highchairs and wheelchair access. Reconfirm access with the restaurant, since the exact route matters. Published hours differ by day and source, and one listing reports an earlier Monday closing.</li>
-      <li><strong>Dietary note:</strong> mixed veg and non-veg kitchen. A listing marking “halal” is not confirmation, so ask about supplier and preparation if it matters. Confirm allergies, Jain handling and vegetarian cookware directly.</li>
+      <li><strong>Dietary note:</strong> confirm allergies, Jain handling and pure-vegetarian cookware directly with staff.</li>
     </ul>
     <p class="mt-2 text-sm"><strong>Insider tip:</strong> call to confirm today’s hours, whether reservations are accepted, current prices and service charge.</p>
   </div>
@@ -220,15 +219,15 @@ export const jaipurFoodBlog: Blog = {
   <div class="rounded-2xl border border-slate-200 p-5 bg-white shadow-sm my-5">
     <p class="font-bold text-slate-900 text-lg">7. Handi, MI Road (opposite the GPO)</p>
     <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
-      <li><strong>Known for:</strong> laal maas, junglee maas, keema baati and tandoori cooking.</li>
-      <li><strong>First-visit priority:</strong> High if meat is the point of the meal.</li>
+      <li><strong>Known for:</strong> North Indian and Rajasthani sit-down dining on MI Road.</li>
+      <li><strong>First-visit priority:</strong> Optional; convenient central dinner option.</li>
       <li><strong>How long:</strong> about 1½ to 2 hours (planning range).</li>
       <li><strong>Which outlet:</strong> Handi Restaurant, Maya Mansion, opposite the General Post Office, MI Road, Jaipur 302001. Third-party listings give +91 98291 74873; confirm the number and hours before you set out.</li>
     </ul>
-    <p class="mt-3 text-sm sm:text-base">Ask for the chilli level, meat type and portion size, then share one curry with breads and one side.</p>
+    <p class="mt-3 text-sm sm:text-base">Ask for the chilli level and portion size, then share regional vegetarian curries with breads and one side.</p>
     <ul class="list-disc pl-6 space-y-1.5 mt-2 text-sm sm:text-base">
       <li><strong>Heads-up:</strong> menu aggregators show prices but can lag or differ between dine-in and delivery, so treat them as indicative and ask for the current dine-in menu. Confirm whether rooftop seating is open if it’s part of your plan. Reservations, waits, toilets and accessibility need direct confirmation.</li>
-      <li><strong>Dietary note:</strong> mixed kitchen. One third-party listing labels it halal, but travellers who need certified or specifically sourced halal meat should confirm directly. Ask about ghee, dairy, nuts, gluten, Jain preparation and cross-contact.</li>
+      <li><strong>Dietary note:</strong> ask about ghee, dairy, nuts, gluten, Jain preparation and cross-contact.</li>
     </ul>
   </div>
 
@@ -244,13 +243,13 @@ export const jaipurFoodBlog: Blog = {
         </tr>
       </thead>
       <tbody class="divide-y divide-slate-200 bg-white">
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Niros (Panch Batti)</td><td class="py-3 px-4">Mixed North Indian and Rajasthani menu</td><td class="py-3 px-4">A seated meal near Lassiwala</td><td class="py-3 px-4">Menu and prices unconfirmed</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Spice Court (Civil Lines)</td><td class="py-3 px-4">Laal maas, keema baati, a vegetarian thali</td><td class="py-3 px-4">Mixed groups; reservations reported</td><td class="py-3 px-4">Hours differ by source</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Handi (MI Road)</td><td class="py-3 px-4">Laal maas, junglee maas, tandoori</td><td class="py-3 px-4">Meat-first meal on a central road</td><td class="py-3 px-4">Aggregator prices may lag</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Niros (Panch Batti)</td><td class="py-3 px-4">North Indian and Rajasthani menu</td><td class="py-3 px-4">A seated meal near Lassiwala</td><td class="py-3 px-4">Menu and prices unconfirmed</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Spice Court (Civil Lines)</td><td class="py-3 px-4">Courtyard dining, Rajasthani thali</td><td class="py-3 px-4">Groups; reservations reported</td><td class="py-3 px-4">Hours differ by source</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Handi (MI Road)</td><td class="py-3 px-4">North Indian & Rajasthani curries</td><td class="py-3 px-4">Central MI Road sit-down meal</td><td class="py-3 px-4">Aggregator prices may lag</td></tr>
       </tbody>
     </table>
   </div>
-  <p><strong>What this means for you:</strong> for a group, one curry plus breads beats several rich mains on a first order. “Laal” doesn’t set a standard heat level, so ask.</p>
+  <p><strong>What this means for you:</strong> for a group, one regional curry plus breads beats several rich mains on a first order.</p>
 
   <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-6 mb-3">D. Food courts and cultural dining</h3>
 
@@ -325,7 +324,7 @@ export const jaipurFoodBlog: Blog = {
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Morning</td><td class="py-3 px-4">Rawat Mishthan Bhandar for one hot pyaaz kachori, then Lassiwala at Shop 312</td><td class="py-3 px-4">Kachori is best hot. Reach Lassiwala early, because stock may run out</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Lunch</td><td class="py-3 px-4">A Rajasthani thali at LMB, Johari Bazaar</td><td class="py-3 px-4">Share one thali if you’ve already snacked heavily</td></tr>
         <tr><td class="py-3 px-4 font-semibold text-slate-900">Afternoon</td><td class="py-3 px-4">An old-city walk, with a stop for ghewar or feeni</td><td class="py-3 px-4">Ask what’s seasonal and how to store it</td></tr>
-        <tr><td class="py-3 px-4 font-semibold text-slate-900">Dinner</td><td class="py-3 px-4">Spice Court or Handi for laal maas; Chokhi Dhani for a longer evening; Masala Chowk for casual variety</td><td class="py-3 px-4">Check which Masala Chowk stalls are open when you arrive</td></tr>
+        <tr><td class="py-3 px-4 font-semibold text-slate-900">Dinner</td><td class="py-3 px-4">Chokhi Dhani for a longer evening; Spice Court for a courtyard thali; Masala Chowk for casual variety</td><td class="py-3 px-4">Check which Masala Chowk stalls are open when you arrive</td></tr>
       </tbody>
     </table>
   </div>
@@ -423,7 +422,7 @@ export const jaipurFoodBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        A hot pyaaz kachori, one Rajasthani thali (dal baati churma with a vegetable such as gatte ki sabzi or ker sangri), laal maas if you eat meat, and ghewar or mawa kachori to finish. Add lassi if dairy suits you, or chai if you want something lighter. Share plates, because the food is rich and filling.
+        A hot pyaaz kachori, one Rajasthani thali (dal baati churma with a vegetable such as gatte ki sabzi or ker sangri), and ghewar or mawa kachori to finish. Add lassi if dairy suits you, or chai if you want something lighter. Share plates, because the food is rich and filling.
       </div>
     </details>
 
@@ -437,7 +436,7 @@ export const jaipurFoodBlog: Blog = {
         </span>
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        Ghewar is the one most closely tied to the city, especially around festive monsoon (Teej) buying. Dal baati churma, gatte, ker sangri, bajra roti and laal maas are Rajasthani dishes found well beyond Jaipur. Pyaaz kachori is a Rajasthan-wide favourite, and Jodhpur is also strongly associated with it.
+        Ghewar is the one most closely tied to the city, especially around festive monsoon (Teej) buying. Dal baati churma, gatte, ker sangri and bajra roti are Rajasthani dishes found well beyond Jaipur. Pyaaz kachori is a Rajasthan-wide favourite, and Jodhpur is also strongly associated with it.
       </div>
     </details>
 
@@ -452,20 +451,6 @@ export const jaipurFoodBlog: Blog = {
       </summary>
       <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
         LMB’s Johari Bazaar shop is a central old-city option, and Chokhi Dhani’s official Rajasthani dinner package features dal baati churma, gatta curry, kadhi, vegetables, breads, rice, sweets and drinks. Thalis aren’t standardised, so ask what’s included, whether it’s unlimited and whether baati and ghee are refillable.
-      </div>
-    </details>
-
-    <details class="group rounded-2xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-2xs transition-all duration-200 hover:border-orange-300 open:border-orange-400 open:bg-orange-50/20">
-      <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base sm:text-lg select-none list-none [&::-webkit-details-marker]:hidden">
-        <span class="pr-3 leading-snug">Where can I try laal maas, and how spicy is it?</span>
-        <span class="shrink-0 p-1.5 rounded-full bg-slate-100 group-open:bg-orange-100 text-slate-600 group-open:text-[#ff5d09] transition-transform duration-200">
-          <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </span>
-      </summary>
-      <div class="pt-3.5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-100 mt-3.5">
-        Spice Court (Civil Lines) and Handi (MI Road, opposite the GPO) both list it. Heat and recipe vary by kitchen, and “laal” doesn’t guarantee a standard level. Ask whether it’s mutton or lamb, how hot it runs, and whether the chilli can be reduced.
       </div>
     </details>
 

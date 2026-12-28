@@ -418,7 +418,7 @@ export const rajasthanGuideBlog: Blog = {
     <li>Carry some cash. Digital payments work in many places, but access depends on your setup and the network doesn't always cooperate</li>
     <li>Dress modestly at temples and shrines, and follow local guidance on footwear and photography</li>
     <li>Keep ID and emergency contacts handy, and use reputable transport at night. Avoid isolated areas when walking alone</li>
-    <li>Eat properly. Try dal baati churma (lentils, baked wheat balls and a sweet crumble), gatte ki sabzi (gram-flour dumplings in a yoghurt gravy) and laal maas (a fiery mutton curry). Leave the afternoon loose afterwards. You'll need it</li>
+    <li>Eat properly. Try dal baati churma (lentils, baked wheat balls and a sweet crumble) and gatte ki sabzi (gram-flour dumplings in a yoghurt gravy). Leave the afternoon loose afterwards. You'll need it</li>
   </ul>
 
   <hr class="my-10 border-slate-200" />
