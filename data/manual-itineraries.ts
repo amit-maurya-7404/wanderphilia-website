@@ -12415,7 +12415,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 1,
       date: '24 Apr',
-      title: 'Day 1 | 24 Apr — Arrival in Hanoi',
+      title: 'Day 1 | 24 Apr — Arrival in Hanoi, Private Airport Pickup & Hotel Rest',
       route: 'Hanoi Airport (HAN) → Hotel',
       durationNote: 'Private Driver Transfer',
       intro: 'Welcome to Vietnam! Upon your early morning arrival in Hanoi, your private driver will pick you up from the airport and transfer you to your hotel for rest.',
@@ -12431,7 +12431,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 2,
       date: '25 Apr',
-      title: 'Day 2 | 25 Apr — Hanoi City Tour & Train Street',
+      title: 'Day 2 | 25 Apr — Hanoi Guided City Tour: Temple of Literature, Hoan Kiem Lake & Train Street',
       route: 'Hanoi City Tour',
       durationNote: 'Driver + Guide (13:00 – 21:30)',
       intro: 'After breakfast, enjoy a relaxed morning before your guided Hanoi City Tour begins at 13:00, covering Hanoi’s historic landmarks, Old Quarter, and Train Street.',
@@ -12451,7 +12451,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 3,
       date: '26 Apr',
-      title: 'Day 3 | 26 Apr — Hanoi → Ninh Binh (Hoa Lu, Trang An & Mua Cave)',
+      title: 'Day 3 | 26 Apr — Ninh Binh Excursion: Hoa Lu Citadel, Trang An Boat Ride & Mua Cave Trek',
       route: 'Hanoi → Hoa Lu → Trang An → Mua Cave → Hanoi',
       durationNote: 'SIC Tour (07:00 – 19:30)',
       intro: 'Full-day Ninh Binh excursion through limestone karsts, ancient temples, rural cycling, a Trang An sampan boat ride, and the Mua Cave viewpoint trek.',
@@ -12472,7 +12472,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 4,
       date: '27 Apr',
-      title: 'Day 4 | 27 Apr — Ha Long Bay Luxury Day Cruise (Aurora Halong Cruises)',
+      title: 'Day 4 | 27 Apr — Ha Long Bay Luxury Day Cruise: Sung Sot Cave, Kayaking, Titop Island & Sunset Party',
       route: 'Hanoi → Ha Long Bay → Hanoi',
       durationNote: 'SIC Tour · Aurora Halong Cruises',
       intro: 'Transfer approximately 3 hours to Ha Long International Port to board the modern luxury Aurora Halong Cruises for caves, kayaking, Titop Island, and a Sunset Party.',
@@ -12493,7 +12493,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 5,
       date: '28 Apr',
-      title: 'Day 5 | 28 Apr — Hanoi → Da Nang (Included Flight VJ505)',
+      title: 'Day 5 | 28 Apr — Morning Flight to Da Nang & Coastal Evening at Leisure',
       route: 'Hanoi (HAN) → Da Nang (DAD)',
       durationNote: 'Flight VJ505: 09:05 – 10:25 (Included)',
       intro: 'After breakfast, transfer to Hanoi Airport for your included domestic flight to Da Nang, followed by hotel check-in and an evening at leisure.',
@@ -12510,7 +12510,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 6,
       date: '29 Apr',
-      title: 'Day 6 | 29 Apr — Ba Na Hills & Golden Bridge (Indian Buffet Lunch)',
+      title: 'Day 6 | 29 Apr — Ba Na Hills Cable Car, Iconic Golden Bridge, French Village & Indian Buffet Lunch',
       route: 'Da Nang → Ba Na Hills → Da Nang',
       durationNote: 'SIC Tour (Standard Tour with Shopping Stop)',
       intro: 'Ascend to Ba Na Hills by scenic cable car to walk the iconic Golden Bridge, explore the French Village, and enjoy an Indian buffet lunch.',
@@ -12528,7 +12528,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 7,
       date: '30 Apr',
-      title: 'Day 7 | 30 Apr — Coconut Forest, Hoi An, Cooking Class & Spa',
+      title: 'Day 7 | 30 Apr — Coconut Forest Basket Boat, Hoi An Ancient Town, Cooking Class, Spa & Lantern Boat Ride',
       route: 'Da Nang → Coconut Forest → Hoi An → Da Nang',
       durationNote: 'Driver + Guide',
       intro: 'Experience Coconut Forest basket boating, a guided Hoi An Ancient Town walk, a special Birthday Gift Vietnamese Cooking Class, a relaxing spa treatment, and a lantern boat ride.',
@@ -12557,7 +12557,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 8,
       date: '01 May',
-      title: 'Day 8 | 01 May — Da Nang Sightseeing & Flight to Ho Chi Minh City (VJ637)',
+      title: 'Day 8 | 01 May — Linh Ung Pagoda, Marble Mountain Elevator Tour & Flight to Ho Chi Minh City',
       route: 'Da Nang → Linh Ung Pagoda → Marble Mountain → Ho Chi Minh City (SGN)',
       durationNote: 'Driver + Guide + Flight VJ637: 16:40 – 18:00 (Included)',
       intro: 'Visit Linh Ung Pagoda and Marble Mountain in Da Nang before boarding your included late-afternoon flight to Ho Chi Minh City.',
@@ -12575,7 +12575,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
     {
       day: 9,
       date: '02 May',
-      title: 'Day 9 | 02 May — Ho Chi Minh City Highlights & Departure',
+      title: 'Day 9 | 02 May — Ho Chi Minh City Heritage Tour, Ben Thanh Market & Departure',
       route: 'Ho Chi Minh City Tour → Tan Son Nhat Airport (SGN)',
       durationNote: 'Driver + Guide',
       intro: 'After check-out, explore Ho Chi Minh City’s iconic heritage landmarks and Ben Thanh Market before transferring to the airport for your onward flight.',
