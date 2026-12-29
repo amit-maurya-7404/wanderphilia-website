@@ -12913,16 +12913,6 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
         'Enjoy a peaceful lantern boat ride on the river in Hoi An (excluding floating lanterns).',
         'Return to Da Nang in the evening and enjoy your leisure time. Overnight in Da Nang.'
       ],
-      sections: [
-        {
-          title: 'Optional Add-ons on 30 Apr:',
-          type: 'optional',
-          items: [
-            'Lantern-making workshop in Hoi An (join-in class): USD 10/pax.',
-            'Saffron Indian Restaurant, Hoi An (street-view table): Table decoration USD 35 (incl. small bouquet), Eggless birthday cake USD 36 (food & drinks paid directly at restaurant).'
-          ]
-        }
-      ],
       stayLocation: 'Da Nang',
       image: '/images/vietnam/hoi-an-lanterns.jpg',
       meals: 'Breakfast'
