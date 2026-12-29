@@ -12644,6 +12644,417 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const vietnamSanjana3ManualItinerary: ManualItinerary = {
+  id: 'vietnam-sanjana-3',
+  slug: 'vietnam-sanjana-3',
+  title: '9 Days Vietnam Explorer Specially Curated for Ms. Sanjana',
+  subtitle: '9D8N Hanoi, Ninh Binh, Ha Long Bay Cruise, Da Nang, Ba Na Hills, Hoi An, Cu Chi Tunnels & Ho Chi Minh City (24 Apr – 02 May 2027)',
+  duration: '8 Nights / 9 Days | 24 Apr – 02 May 2027',
+  numNights: 8,
+  numDays: 9,
+  dates: '24 Apr – 02 May 2027',
+  route: 'Hanoi (4N) → Da Nang (3N) → Ho Chi Minh City (1N)',
+  routeSummary: '4N Hanoi | 3N Da Nang | 1N Ho Chi Minh City',
+  destination: 'Vietnam',
+  travelStyle: '3-Star & 4-Star Curated Heritage, Coastal & City Explorer (Internal Flights, Visa & Spa Included)',
+  tripType: 'Customised Private Holiday (2 Adults)',
+  leadName: 'Ms. Sanjana',
+  vehicleType: '07-Seater Private Car + Aurora Halong Day Cruise + Included Internal Flights (HAN–DAD & DAD–SGN)',
+  mealPlan: 'Daily Breakfast at Hotels (Except Day 1) + Ninh Binh Lunch (Day 3) + Cruise Buffet Lunch (Day 4) + Ba Na Hills Indian Buffet Lunch (Day 6)',
+  heroImage: '/images/vietnam-highlights.png',
+  galleryImages: [
+    '/images/vietnam-highlights.png',
+    '/images/vietnam/hanoi-heritage.jpg',
+    '/images/vietnam/ninh-binh-tam-coc.jpg',
+    '/images/banner-vietnam-cruise.png',
+    '/images/vietnam/bana-hills-bridge.jpg',
+    '/images/vietnam/hoi-an-lanterns.jpg'
+  ],
+  moments: [
+    'Hanoi Heritage Tour: Temple of Literature, Hoan Kiem Lake, Ngoc Son Temple, Old Quarter & Iconic Train Street',
+    'Ninh Binh Full-Day Tour: Hoa Lu Ancient Citadel, Rural Cycling, Trang An Sampan Caves & Mua Cave Ngoa Long Peak',
+    'Aurora Halong Cruises Luxury Day Cruise: Sung Sot Cave, Luon Cave Kayaking/Bamboo Boat, Titop Island & Sunset Party',
+    'Ba Na Hills Cable Car, Iconic Golden Bridge, French Village & Indian Buffet Lunch',
+    'Hoi An Coconut Forest Basket Boat, Ancient Town Walk, Lantern Boat Ride & Relaxing Spa Treatment',
+    'Cu Chi Tunnels Historical Excursion & Ho Chi Minh City Highlights (War Remnants Museum, Reunification Palace & Ben Thanh Market)'
+  ],
+  highlights: [
+    'Choice of 3-Star (₹86,350/pp) or 4-Star (₹93,730/pp) Hotels across 4N Hanoi, 3N Da Nang & 1N Ho Chi Minh City',
+    'Included Internal Flights (Hanoi → Da Nang & Da Nang → Ho Chi Minh City) + Vietnam E-Visa Included for 2 Adults',
+    'Relaxing Spa Treatment Included in Hoi An + Separate Airport Pickups & 2 Departure Transfers on Day 9',
+    'Aurora Halong Bay Luxury Day Cruise, Ninh Binh Excursion & Ba Na Hills Golden Bridge with Included Lunches',
+    'Cu Chi Tunnels Guided Excursion & Ho Chi Minh City Heritage Tour'
+  ],
+  accommodations: [
+    { city: 'Hanoi (Option 1 · 3-Star)', nights: 4, hotelName: 'La Dolce Vita Hotel / Similar', roomCategory: 'Superior Twin (24 Apr – 28 Apr)' },
+    { city: 'Da Nang (Option 1 · 3-Star)', nights: 3, hotelName: 'Sepon Blue Hotel / Similar', roomCategory: 'Deluxe Twin (28 Apr – 01 May)' },
+    { city: 'Ho Chi Minh City (Option 1 · 3-Star)', nights: 1, hotelName: 'Liberty Green View Hotel / Similar', roomCategory: 'Deluxe Twin (01 May – 02 May)' }
+  ],
+  flightQuotations: [
+    {
+      optionId: 'client-booked-international-flights',
+      optionTitle: 'Client International Flights (Already Booked — Emirates)',
+      totalPrice: 0,
+      isExcludedFromPackage: false,
+      paxDetails: 'Ms. Sanjana (Already Booked)',
+      sectors: [
+        {
+          fromCity: 'London Gatwick (LGW)',
+          toCity: 'Dubai (DXB)',
+          fromCode: 'LGW',
+          toCode: 'DXB',
+          fromAirport: 'London Gatwick Airport',
+          toAirport: 'Dubai International Airport',
+          airline: 'Emirates',
+          flightNumber: 'EK010',
+          departureDate: '23 Apr 2027',
+          departureTime: '21:45',
+          arrivalDate: '24 Apr 2027',
+          arrivalTime: '07:40',
+          duration: '06 h 55 m',
+          stops: 'Non Stop',
+          cabinClass: 'ECONOMY / SAVER',
+          baggage: 'As per Emirates Ticket',
+          refundPolicy: 'Booked by Client (Confirmed)'
+        },
+        {
+          fromCity: 'Dubai (DXB)',
+          toCity: 'Hanoi (HAN)',
+          fromCode: 'DXB',
+          toCode: 'HAN',
+          fromAirport: 'Dubai International Airport',
+          toAirport: 'Noi Bai International Airport, Hanoi',
+          airline: 'Emirates',
+          flightNumber: 'EK388',
+          departureDate: '24 Apr 2027',
+          departureTime: '09:30',
+          arrivalDate: '24 Apr 2027',
+          arrivalTime: '19:15',
+          duration: '06 h 45 m',
+          stops: 'Non Stop',
+          cabinClass: 'ECONOMY / SAVER',
+          baggage: 'As per Emirates Ticket',
+          refundPolicy: 'Booked by Client (Confirmed)'
+        },
+        {
+          fromCity: 'Ho Chi Minh City (SGN)',
+          toCity: 'Dubai (DXB)',
+          fromCode: 'SGN',
+          toCode: 'DXB',
+          fromAirport: 'Tan Son Nhat International Airport, Ho Chi Minh City',
+          toAirport: 'Dubai International Airport',
+          airline: 'Emirates',
+          flightNumber: 'EK393',
+          departureDate: '02 May 2027',
+          departureTime: '23:50',
+          arrivalDate: '03 May 2027',
+          arrivalTime: '04:05',
+          duration: '07 h 15 m',
+          stops: 'Non Stop',
+          cabinClass: 'ECONOMY / SAVER',
+          baggage: 'As per Emirates Ticket',
+          refundPolicy: 'Booked by Client (Confirmed)'
+        },
+        {
+          fromCity: 'Dubai (DXB)',
+          toCity: 'London Stansted (STN)',
+          fromCode: 'DXB',
+          toCode: 'STN',
+          fromAirport: 'Dubai International Airport',
+          toAirport: 'London Stansted Airport',
+          airline: 'Emirates',
+          flightNumber: 'EK065',
+          departureDate: '03 May 2027',
+          departureTime: '08:20',
+          arrivalDate: '03 May 2027',
+          arrivalTime: '12:55',
+          duration: '07 h 35 m',
+          stops: 'Non Stop',
+          cabinClass: 'ECONOMY / SAVER',
+          baggage: 'As per Emirates Ticket',
+          refundPolicy: 'Booked by Client (Confirmed)'
+        }
+      ]
+    }
+  ],
+  options: [
+    {
+      id: '3-star-option',
+      title: 'Option 1: 3-Star Hotels (Includes Internal Flights, Visa & Spa)',
+      subtitle: 'La Dolce Vita (Hanoi) · Sepon Blue (Da Nang) · Liberty Green View (Ho Chi Minh City)',
+      badge: '3-Star · ₹86,350/pp',
+      isDefault: true,
+      perAdultPrice: 86350,
+      adults: 2,
+      kids: 0,
+      baseAmount: 172700,
+      gstPercentage: 5,
+      gstAmount: 8635,
+      tcsPercentage: 2,
+      tcsAmount: 3454,
+      finalQuotationAmount: 184789,
+      accommodations: [
+        { city: 'Hanoi', nights: 4, hotelName: 'La Dolce Vita Hotel / Similar (3-Star)', roomCategory: 'Superior Twin (24 Apr – 28 Apr)' },
+        { city: 'Da Nang', nights: 3, hotelName: 'Sepon Blue Hotel / Similar (3-Star)', roomCategory: 'Deluxe Twin (28 Apr – 01 May)' },
+        { city: 'Ho Chi Minh City', nights: 1, hotelName: 'Liberty Green View Hotel / Similar (3-Star)', roomCategory: 'Deluxe Twin (01 May – 02 May)' }
+      ]
+    },
+    {
+      id: '4-star-option',
+      title: 'Option 2: 4-Star Hotels (Includes Internal Flights, Visa & Spa)',
+      subtitle: 'La Casa Hotel (Hanoi) · Maximilian Hotel (Da Nang) · Muong Thanh Luxury (Ho Chi Minh City)',
+      badge: '4-Star · ₹93,730/pp',
+      isDefault: false,
+      perAdultPrice: 93730,
+      adults: 2,
+      kids: 0,
+      baseAmount: 187460,
+      gstPercentage: 5,
+      gstAmount: 9373,
+      tcsPercentage: 2,
+      tcsAmount: 3749,
+      finalQuotationAmount: 200582,
+      accommodations: [
+        { city: 'Hanoi', nights: 4, hotelName: 'La Casa Hotel / Similar (4-Star)', roomCategory: 'Deluxe Twin (24 Apr – 28 Apr)' },
+        { city: 'Da Nang', nights: 3, hotelName: 'Maximilian Hotel / Similar (4-Star)', roomCategory: 'Deluxe Twin (28 Apr – 01 May)' },
+        { city: 'Ho Chi Minh City', nights: 1, hotelName: 'Muong Thanh Luxury Hotel / Similar (4-Star)', roomCategory: 'Deluxe Twin (01 May – 02 May)' }
+      ]
+    }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      date: '24 Apr',
+      title: 'Day 1 | 24 Apr — Evening Arrival in Hanoi at 19:15, Airport Pickup & Hotel Check-In',
+      route: 'Hanoi Airport (HAN) → Hotel',
+      durationNote: 'Flight EK388 Arrives 19:15 · Private Driver Transfer',
+      intro: 'Welcome to Vietnam! Upon your evening arrival in Hanoi at 19:15 on Emirates EK388, your private driver will meet you at the airport and transfer you to the hotel for check-in.',
+      timeline: [
+        '19:15: Arrival at Noi Bai International Airport (HAN), Hanoi via Emirates EK388.',
+        'Private pickup by your driver and transfer to the hotel in Hanoi.',
+        'Head to the hotel for check-in (early check-in not included). Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi',
+      image: '/images/vietnam/hanoi-heritage.jpg',
+      meals: 'Self-Arranged'
+    },
+    {
+      day: 2,
+      date: '25 Apr',
+      title: 'Day 2 | 25 Apr — Morning Friend Airport Pickup, Hanoi Guided City Tour & Train Street',
+      route: 'Hanoi Airport (HAN) → Hotel → Hanoi City Tour',
+      durationNote: 'Driver + Guide (13:00 – 21:30)',
+      intro: 'Your driver will pick up your friend at the airport upon their early morning arrival and transfer them to the hotel for some rest, followed by the guided Hanoi City Tour starting at 13:00.',
+      timeline: [
+        'Early morning airport pickup: Your driver will pick up your friend at Hanoi Airport upon their early morning arrival and transfer them to the hotel for some rest.',
+        'Breakfast at the hotel.',
+        '13:00: Start the Hanoi City Tour with your driver and local guide.',
+        'Visit the Temple of Literature, Vietnam’s first national university.',
+        'Explore Hoan Kiem Lake and visit Ngoc Son Temple, then stroll through the lively Old Quarter.',
+        'Visit the famous Train Street (access subject to local authority on the day; drinks paid on your own).',
+        'Optional: Water Puppet Show standard ticket (+6 USD/pax).',
+        'Return to the hotel and enjoy your evening at leisure before 21:30. Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi',
+      image: '/images/vietnam/hanoi-heritage.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 3,
+      date: '26 Apr',
+      title: 'Day 3 | 26 Apr — Ninh Binh Excursion: Hoa Lu Citadel, Trang An Boat Ride & Mua Cave Trek',
+      route: 'Hanoi → Hoa Lu → Trang An → Mua Cave → Hanoi',
+      durationNote: 'SIC Tour (07:00 – 19:30)',
+      intro: 'Full-day Ninh Binh excursion through limestone karsts, ancient temples, rural cycling, a Trang An sampan boat ride, and the Mua Cave viewpoint trek.',
+      timeline: [
+        'Breakfast at the hotel.',
+        '07:00 – 07:45: Meet your guide at the meeting point for the 110 km bus journey through the countryside.',
+        '10:15 – 10:30: Visit Hoa Lu Ancient Citadel with Dinh King Temple and Le King Temple dating back to the 17th century.',
+        '11:30: Leisure cycling on rural roads alongside canals and limestone mountains.',
+        '12:00: Enjoy local cuisine lunch at the restaurant.',
+        '13:30: Leave for Trang An Grottoes and embark on a traditional sampan boat through Lam, Vang, Dai, Thanh Truot Caves and ancient temples.',
+        '15:30: Arrive at Mua Cave and trek up Ngoa Long mountain for panoramic views over the rice valley.',
+        '16:30: Return to the bus for Hanoi; 19:00 – 19:30 drop-off at the meeting point. Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi',
+      image: '/images/vietnam/ninh-binh-tam-coc.jpg',
+      meals: 'Breakfast & Lunch'
+    },
+    {
+      day: 4,
+      date: '27 Apr',
+      title: 'Day 4 | 27 Apr — Ha Long Bay Luxury Day Cruise: Sung Sot Cave, Kayaking, Titop Island & Sunset Party',
+      route: 'Hanoi → Ha Long Bay → Hanoi',
+      durationNote: 'SIC Tour · Aurora Halong Cruises',
+      intro: 'Transfer approximately 3 hours to Ha Long International Port to board the modern luxury Aurora Halong Cruises for caves, kayaking, Titop Island, and a Sunset Party.',
+      timeline: [
+        'Breakfast at the hotel, followed by transfer to Ha Long (~3-hour drive).',
+        '11:30 – 11:45: Welcome aboard Aurora Halong Cruises with a refreshing welcome drink and safety briefing.',
+        '12:00 – 13:15: Buffet lunch on board while sailing past Bai Tho Mountain, Turtle Island, and Human Head Island.',
+        '13:15 – 14:15: Explore Sung Sot Cave (Surprise Cave).',
+        '14:30 – 15:15: Discover Luon Cave by local bamboo boat or kayak.',
+        '15:30 – 16:30: Visit Titop Island for panoramic views and sandy beach relaxation.',
+        '16:45: Sunset Party with music and Happy Hours on the sundeck while cruising back to port.',
+        'Return to Hanoi and relax at the hotel. Overnight in Hanoi.'
+      ],
+      stayLocation: 'Hanoi',
+      image: '/images/banner-vietnam-cruise.png',
+      meals: 'Breakfast & Cruise Buffet Lunch'
+    },
+    {
+      day: 5,
+      date: '28 Apr',
+      title: 'Day 5 | 28 Apr — Included Flight from Hanoi to Da Nang & Coastal Evening at Leisure',
+      route: 'Hanoi (HAN) → Da Nang (DAD)',
+      durationNote: 'Driver + Included Internal Flight',
+      intro: 'After breakfast, transfer to Hanoi Airport for your included domestic flight to Da Nang, followed by hotel check-in and an evening at leisure.',
+      timeline: [
+        'Breakfast at the hotel and private transfer to Hanoi Airport (HAN).',
+        'Board your included internal flight from Hanoi to Da Nang.',
+        'Upon arrival at Da Nang Airport, meet your driver and check in at the hotel (early check-in not included).',
+        'Evening free at leisure in Da Nang. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang',
+      image: '/images/vietnam/da-nang-coast.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 6,
+      date: '29 Apr',
+      title: 'Day 6 | 29 Apr — Ba Na Hills Cable Car, Iconic Golden Bridge, French Village & Indian Buffet Lunch',
+      route: 'Da Nang → Ba Na Hills → Da Nang',
+      durationNote: 'SIC Tour (Standard Tour with Shopping Stop)',
+      intro: 'Ascend to Ba Na Hills by scenic cable car to walk the iconic Golden Bridge, explore the French Village, and enjoy an Indian buffet lunch.',
+      timeline: [
+        'Breakfast at the hotel, then depart for Ba Na Hills.',
+        'Ride the scenic cable car with breathtaking mountain views.',
+        'Visit the iconic Golden Bridge, French Village, and Fantasy Park (excludes Debay Wine Cellar, Wax Museum, Alpine Coaster & 10D Movie).',
+        'Enjoy an Indian buffet lunch on Ba Na Hills.',
+        'Return to Da Nang hotel and enjoy your evening at leisure. Overnight in Da Nang.'
+      ],
+      stayLocation: 'Da Nang',
+      image: '/images/vietnam/bana-hills-bridge.jpg',
+      meals: 'Breakfast & Indian Buffet Lunch'
+    },
+    {
+      day: 7,
+      date: '30 Apr',
+      title: 'Day 7 | 30 Apr — Coconut Forest Basket Boat, Hoi An Ancient Town, Lantern Boat Ride & Spa',
+      route: 'Da Nang → Coconut Forest → Hoi An → Da Nang',
+      durationNote: 'Driver + Guide',
+      intro: 'Enjoy a relaxed morning departure to Cam Thanh Coconut Forest, a guided Hoi An Ancient Town walk, a relaxing Spa Treatment, and a peaceful lantern boat ride.',
+      timeline: [
+        'Breakfast at the hotel and relaxed morning departure.',
+        'Head to Cam Thanh Coconut Forest for a traditional basket boat ride.',
+        'Explore Hoi An Ancient Town on a walking tour: Japanese Covered Bridge, Phuc Kien Assembly Hall & Tan Ky Ancient House.',
+        'Unwind with an included Relaxing Spa Treatment in Hoi An.',
+        'Enjoy a peaceful lantern boat ride on the river in Hoi An (excluding floating lanterns).',
+        'Return to Da Nang in the evening and enjoy your leisure time. Overnight in Da Nang.'
+      ],
+      sections: [
+        {
+          title: 'Optional Add-ons on 30 Apr:',
+          type: 'optional',
+          items: [
+            'Lantern-making workshop in Hoi An (join-in class): USD 10/pax.',
+            'Saffron Indian Restaurant, Hoi An (street-view table): Table decoration USD 35 (incl. small bouquet), Eggless birthday cake USD 36 (food & drinks paid directly at restaurant).'
+          ]
+        }
+      ],
+      stayLocation: 'Da Nang',
+      image: '/images/vietnam/hoi-an-lanterns.jpg',
+      meals: 'Breakfast'
+    },
+    {
+      day: 8,
+      date: '01 May',
+      title: 'Day 8 | 01 May — Morning Flight to Ho Chi Minh City & Cu Chi Tunnels Historical Excursion',
+      route: 'Da Nang (DAD) → Ho Chi Minh City (SGN) → Cu Chi Tunnels',
+      durationNote: 'Included Morning Flight + Driver + Guide',
+      intro: 'Board your included morning flight from Da Nang to Ho Chi Minh City, check in if time permits, and depart for a guided excursion to the historic Cu Chi Tunnels.',
+      timeline: [
+        'Breakfast at the hotel and transfer to Da Nang Airport for your included morning flight to Ho Chi Minh City.',
+        'Upon arrival in Ho Chi Minh City, proceed to the hotel for check-in if time permits (early check-in not included).',
+        'Meet your guide and depart for an excursion to the Cu Chi Tunnels, the historic underground network that played a crucial role during the Vietnam War.',
+        'Note: Shooting at Cu Chi is available for on-site purchase only (cost depends on bullet type/quantity and is payable directly at the site).',
+        'Return to Ho Chi Minh City to relax. Overnight in Ho Chi Minh City.'
+      ],
+      stayLocation: 'Ho Chi Minh City',
+      image: '/images/vietnam-highlights.png',
+      meals: 'Breakfast'
+    },
+    {
+      day: 9,
+      date: '02 May',
+      title: 'Day 9 | 02 May — Ho Chi Minh City Highlights, Ben Thanh Market & Dual Airport Transfers',
+      route: 'Ho Chi Minh City Tour → Tan Son Nhat Airport (SGN)',
+      durationNote: 'Driver + Guide · 2 Airport Transfers · EK393 Departs 23:50',
+      intro: 'After check-out, explore Ho Chi Minh City’s heritage landmarks and Ben Thanh Market, followed by two separate private airport transfers matching each traveller’s departure time (including 23:50 EK393).',
+      timeline: [
+        'Breakfast at the hotel and check-out (late check-out not included).',
+        'Meet your local guide for the Ho Chi Minh City Tour: War Remnants Museum, Reunification Palace, Notre Dame Cathedral & Central Post Office.',
+        'Transfer for lunch (meals paid on your own).',
+        'Shopping at Ben Thanh Market if time permits.',
+        '2 Private Airport Transfers provided at respective departure times: transfer for your friend’s departure flight, and evening transfer to Tan Son Nhat Airport (SGN) for Ms. Sanjana’s Emirates flight EK393 departing at 23:50.'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/vietnam-highlights.png',
+      meals: 'Breakfast',
+      signOff: 'Wishing Ms. Sanjana & partner an unforgettable 9-day Vietnam journey with Wanderphilia! 🇻🇳✨'
+    }
+  ],
+  inclusions: [
+    '8 Nights Accommodation (Option 1: 3-Star — 4N La Dolce Vita Hanoi, 3N Sepon Blue Da Nang, 1N Liberty Green View HCMC | Option 2: 4-Star — 4N La Casa Hanoi, 3N Maximilian Da Nang, 1N Muong Thanh Luxury HCMC)',
+    'Included Internal Flights (Hanoi → Da Nang on 28 Apr & Da Nang → Ho Chi Minh City morning flight on 01 May)',
+    'Vietnam E-Visa Included for 2 Adults',
+    'Relaxing Spa Treatment Included in Hoi An',
+    'Separate Airport Pickups (Day 1 at 19:15 & Day 2 morning for friend) & 2 Airport Departure Transfers on Day 9 at respective departure times (incl. 23:50 EK393)',
+    'Transfer on a 07-seater car',
+    'Daily breakfast at the hotel (except Day 1)',
+    'Hanoi City Tour',
+    'Ninh Binh — Hoa Lu, Trang An & Mua Cave SIC tour with local lunch',
+    'Ha Long Bay Day Cruise (Aurora Halong Cruises) with buffet lunch on board',
+    'Ba Na Hills SIC Tour (Standard tour with shopping stop) including Indian buffet lunch',
+    'Coconut Forest basket boat ride',
+    'Hoi An Ancient Town walking tour & peaceful lantern boat ride on the river (excluding floating lanterns)',
+    'Cu Chi Tunnels guided excursion',
+    'Ho Chi Minh City Tour',
+    'English-speaking guide as mentioned',
+    'Water on tour (2 bottles/pax/day)',
+    'Government tax & service charge'
+  ],
+  exclusions: [
+    'International flight tickets (already booked by client) & meals NOT mentioned',
+    'Compulsory tipping for driver and guide: 5 USD/pax/day with tour guide',
+    'Supplement cost for Water Puppet Show standard ticket: +6 USD/pax',
+    'Lantern-making workshop in Hoi An (join-in class on 30 Apr): 10 USD/pax',
+    'Optional Saffron Indian Restaurant, Hoi An (street-view table): Table decoration 35 USD (incl. small bouquet), Eggless birthday cake 36 USD (food & drinks paid directly at restaurant)',
+    'Shooting at Cu Chi (on-site purchase only, payable directly by guests)',
+    'Lunch & Dinner with transfer (other than Ninh Binh lunch, Cruise lunch & Ba Na Hills lunch)',
+    'Debay Wine Cellar, Wax Museum, Alpine Coaster & 10D Movie at Ba Na Hills; early check-in / late check-out; other items not mentioned (no rooms or services reserved at this stage)'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity & printed Vietnam E-Visa copy',
+    'Printout of Emirates flight tickets (EK010/EK388/EK393/EK065), internal flight tickets & hotel vouchers',
+    'Comfortable walking shoes & light jacket for Ba Na Hills / evenings',
+    'Sunscreen, sunglasses, sun hat & power bank'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 2,
+  kids: 0,
+  perAdultPrice: 86350,
+  baseAmount: 172700,
+  gstPercentage: 5,
+  gstAmount: 8635,
+  tcsPercentage: 2,
+  tcsAmount: 3454,
+  finalQuotationAmount: 184789,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 export const vietnamVaishnaviManualItinerary: ManualItinerary = {
   id: 'vietnam-vaishnavi',
   slug: 'vietnam-vaishnavi',
@@ -14609,6 +15020,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'sanjhna-vietnam-2': vietnamSanjhna9dManualItinerary,
   'ms-sanjhna-vietnam-9d': vietnamSanjhna9dManualItinerary,
 
+  // Vietnam Ms. Sanjana New (24 Apr - 02 May 2027, Cu Chi Tunnels, Client Booked Emirates Flights, Internal Flights, Visa & Spa)
+  'vietnam-sanjana-3': vietnamSanjana3ManualItinerary,
+  'sanjana-vietnam-3': vietnamSanjana3ManualItinerary,
+  'ms-sanjana-vietnam-3': vietnamSanjana3ManualItinerary,
+
   // Kashmir Aditi (4N/5D Srinagar, Gulmarg, Pahalgam & Houseboat, 11-15 Feb, 4 Adults, 1 Room Quad Sharing)
   'kashmir-aditi': kashmirAditiManualItinerary,
   'aditi-kashmir': kashmirAditiManualItinerary,
@@ -14687,6 +15103,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    vietnamSanjana3ManualItinerary,
     vietnamSanjhna9dManualItinerary,
     vietnamSanjhnaManualItinerary,
     kashmirAditiOption2ManualItinerary,
