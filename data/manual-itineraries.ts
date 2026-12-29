@@ -12693,10 +12693,10 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
   flightQuotations: [
     {
       optionId: 'client-booked-international-flights',
-      optionTitle: 'Client International Flights (Already Booked — Emirates)',
+      optionTitle: 'International Flights (Self Booked — Emirates)',
       totalPrice: 0,
       isExcludedFromPackage: false,
-      paxDetails: 'Ms. Sanjana (Already Booked)',
+      paxDetails: 'Ms. Sanjana (Self Booked)',
       sectors: [
         {
           fromCity: 'London Gatwick (LGW)',
@@ -12715,7 +12715,7 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
           stops: 'Non Stop',
           cabinClass: 'ECONOMY / SAVER',
           baggage: 'As per Emirates Ticket',
-          refundPolicy: 'Booked by Client (Confirmed)'
+          refundPolicy: 'Self Booked (Confirmed)'
         },
         {
           fromCity: 'Dubai (DXB)',
@@ -12734,7 +12734,7 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
           stops: 'Non Stop',
           cabinClass: 'ECONOMY / SAVER',
           baggage: 'As per Emirates Ticket',
-          refundPolicy: 'Booked by Client (Confirmed)'
+          refundPolicy: 'Self Booked (Confirmed)'
         },
         {
           fromCity: 'Ho Chi Minh City (SGN)',
@@ -12753,7 +12753,7 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
           stops: 'Non Stop',
           cabinClass: 'ECONOMY / SAVER',
           baggage: 'As per Emirates Ticket',
-          refundPolicy: 'Booked by Client (Confirmed)'
+          refundPolicy: 'Self Booked (Confirmed)'
         },
         {
           fromCity: 'Dubai (DXB)',
@@ -12772,7 +12772,7 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
           stops: 'Non Stop',
           cabinClass: 'ECONOMY / SAVER',
           baggage: 'As per Emirates Ticket',
-          refundPolicy: 'Booked by Client (Confirmed)'
+          refundPolicy: 'Self Booked (Confirmed)'
         }
       ]
     }
@@ -13024,7 +13024,7 @@ export const vietnamSanjana3ManualItinerary: ManualItinerary = {
     'Government tax & service charge'
   ],
   exclusions: [
-    'International flight tickets (already booked by client) & meals NOT mentioned',
+    'International flight tickets (Self Booked) & meals NOT mentioned',
     'Compulsory tipping for driver and guide: 5 USD/pax/day with tour guide',
     'Supplement cost for Water Puppet Show standard ticket: +6 USD/pax',
     'Lantern-making workshop in Hoi An (join-in class on 30 Apr): 10 USD/pax',
