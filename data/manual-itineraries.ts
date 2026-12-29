@@ -12025,7 +12025,7 @@ export const kashmirAditiOption2ManualItinerary: ManualItinerary = {
 export const vietnamSanjhnaManualItinerary: ManualItinerary = {
   id: 'vietnam-sanjhna',
   slug: 'vietnam-sanjhna',
-  title: '8 Days Vietnam Explorer Specially Curated for Ms. Sanjhna',
+  title: '8 Days Vietnam Explorer Specially Curated for Ms. Sanjana',
   subtitle: '8D7N Hanoi, Ninh Binh, Ha Long Bay Cruise, Sapa Overnight Train, Fansipan, Hoi An & Ba Na Hills (28 Apr – 05 May)',
   duration: '7 Nights / 8 Days | 28 Apr – 05 May',
   numNights: 7,
@@ -12036,7 +12036,7 @@ export const vietnamSanjhnaManualItinerary: ManualItinerary = {
   destination: 'Vietnam',
   travelStyle: '4-Star Curated Heritage, Mountains & Coastal Escape',
   tripType: 'Customised Private Holiday (2 Adults)',
-  leadName: 'Ms. Sanjhna',
+  leadName: 'Ms. Sanjana',
   vehicleType: '07-Seater Private Car + Overnight Sleeper Trains (4-Berth Cabin) + Aurora Halong Day Cruise',
   mealPlan: 'Daily Breakfast at Hotels (Except Day 1) + Buffet Lunch on Aurora Halong Cruises (Day 3)',
   heroImage: '/images/vietnam-highlights.png',
@@ -12219,7 +12219,7 @@ export const vietnamSanjhnaManualItinerary: ManualItinerary = {
       stayLocation: 'Onward Flight — Tour Concludes',
       image: '/images/vietnam/da-nang-coast.jpg',
       meals: 'Breakfast',
-      signOff: 'Wishing Ms. Sanjhna & partner an unforgettable 8-day Vietnam journey with Wanderphilia! 🇻🇳✨'
+      signOff: 'Wishing Ms. Sanjana & partner an unforgettable 8-day Vietnam journey with Wanderphilia! 🇻🇳✨'
     }
   ],
   inclusions: [
@@ -12275,7 +12275,7 @@ export const vietnamSanjhnaManualItinerary: ManualItinerary = {
 export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
   id: 'vietnam-sanjhna-2',
   slug: 'vietnam-sanjhna-2',
-  title: '9 Days Vietnam Explorer Specially Curated for Ms. Sanjhna',
+  title: '9 Days Vietnam Explorer Specially Curated for Ms. Sanjana',
   subtitle: '9D8N Hanoi, Ninh Binh, Ha Long Bay Cruise, Da Nang, Ba Na Hills, Hoi An & Ho Chi Minh City (24 Apr – 02 May 2027)',
   duration: '8 Nights / 9 Days | 24 Apr – 02 May 2027',
   numNights: 8,
@@ -12286,7 +12286,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
   destination: 'Vietnam',
   travelStyle: '3-Star & 4-Star Curated Heritage, Coastal & City Explorer (Internal Flights & Visa Included)',
   tripType: 'Customised Private Holiday (2 Adults)',
-  leadName: 'Ms. Sanjhna',
+  leadName: 'Ms. Sanjana',
   vehicleType: '07-Seater Private Car + Aurora Halong Day Cruise + Included Internal Flights (HAN–DAD & DAD–SGN)',
   mealPlan: 'Daily Breakfast at Hotels (Except Day 1) + Ninh Binh Lunch (Day 3) + Cruise Buffet Lunch (Day 4) + Ba Na Hills Indian Buffet Lunch (Day 6)',
   heroImage: '/images/vietnam-highlights.png',
@@ -12590,7 +12590,7 @@ export const vietnamSanjhna9dManualItinerary: ManualItinerary = {
       stayLocation: 'Onward Flight — Tour Concludes',
       image: '/images/vietnam-highlights.png',
       meals: 'Breakfast',
-      signOff: 'Wishing Ms. Sanjhna & partner an unforgettable 9-day Vietnam journey & Happy Birthday celebrations with Wanderphilia! 🇻🇳✨'
+      signOff: 'Wishing Ms. Sanjana & partner an unforgettable 9-day Vietnam journey & Happy Birthday celebrations with Wanderphilia! 🇻🇳✨'
     }
   ],
   inclusions: [
