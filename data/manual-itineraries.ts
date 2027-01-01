@@ -7466,6 +7466,303 @@ export const bhutanHeerManualItinerary: ManualItinerary = {
   enableFullPayment: true
 };
 
+export const bhutanVanishreeManualItinerary: ManualItinerary = {
+  id: 'bhutan-vanishree',
+  slug: 'bhutan-vanishree',
+  title: 'Wonderful Bhutan Road Trip Specially Curated for Vanishree',
+  subtitle: '6N/7D Scenic Himalayan Valleys, Tiger’s Nest Hike, Punakha River Rafting & Hot Stone Bath (2 Adults)',
+  duration: '6 Nights / 7 Days',
+  numNights: 6,
+  numDays: 7,
+  dates: 'Customised Dates',
+  route: 'Bagdogra → Phuentsholing (1N) → Thimphu (2N) → Paro (2N) → Siliguri (1N) → Bagdogra',
+  routeSummary: '1N Phuentsholing | 2N Thimphu | 2N Paro | 1N Siliguri',
+  destination: 'Bhutan',
+  travelStyle: 'Curated Private Mountain Expedition (Deluxe & Premium Options)',
+  tripType: 'Customised Private Holiday (2 Adults · 1 Double Room)',
+  leadName: 'Vanishree',
+  vehicleType: 'Swift Dzire / Similar (Indian Sector) + Dedicated Creta / MG / BYD (Bhutan Sector)',
+  mealPlan: 'Daily Breakfast & Dinner (Breakfast except Day 1 & Dinner except Day 7)',
+  heroImage: '/images/bhutan-cover1.jpg',
+  galleryImages: [
+    '/images/bhutan-cover1.jpg',
+    '/images/bhutan-cover2.jpg',
+    '/images/bhutan-cover3.PNG',
+    '/images/bhutan-cover4.PNG',
+    '/images/bhutan1.jpg',
+    '/images/bhutan2.jpg',
+    '/images/bhutan3.jpg',
+    '/images/bhutan5.PNG',
+    '/images/bhutan6.PNG',
+    '/images/bhutan7.PNG'
+  ],
+  accommodations: [
+    { city: 'Phuentsholing (Option 1 · Deluxe)', nights: 1, hotelName: 'Meta Pemo / Similar', roomCategory: '1 Double Room (MAP Plan)' },
+    { city: 'Thimphu (Option 1 · Deluxe)', nights: 2, hotelName: 'Ugyen / Tsenden / Similar', roomCategory: '1 Double Room (MAP Plan)' },
+    { city: 'Paro (Option 1 · Deluxe)', nights: 2, hotelName: 'Eco Nest / Similar', roomCategory: '1 Double Room (MAP Plan)' },
+    { city: 'Siliguri (Option 1 · Deluxe)', nights: 1, hotelName: 'Cinderella / Similar', roomCategory: '1 Double Room (MAP Plan)' }
+  ],
+  options: [
+    {
+      id: 'deluxe-option-1',
+      title: 'Option 1: Deluxe Hotels (₹40,159/- Per Person)',
+      subtitle: 'Meta Pemo (Phuentsholing) · Ugyen / Tsenden (Thimphu) · Eco Nest (Paro) · Cinderella (Siliguri)',
+      badge: 'Option 1 · ₹40,159/pp',
+      isDefault: true,
+      perAdultPrice: 40159,
+      adults: 2,
+      kids: 0,
+      baseAmount: 80318,
+      gstPercentage: 5,
+      gstAmount: 4016,
+      tcsPercentage: 0,
+      tcsAmount: 0,
+      finalQuotationAmount: 84334,
+      accommodations: [
+        { city: 'Phuentsholing', nights: 1, hotelName: 'Meta Pemo / Similar', roomCategory: '1 Double Room (Deluxe · MAP Plan)' },
+        { city: 'Thimphu', nights: 2, hotelName: 'Ugyen / Tsenden / Similar', roomCategory: '1 Double Room (Deluxe · MAP Plan)' },
+        { city: 'Paro', nights: 2, hotelName: 'Eco Nest / Similar', roomCategory: '1 Double Room (Deluxe · MAP Plan)' },
+        { city: 'Siliguri', nights: 1, hotelName: 'Cinderella / Similar', roomCategory: '1 Double Room (Deluxe · MAP Plan)' }
+      ]
+    },
+    {
+      id: 'premium-option-2',
+      title: 'Option 2: Upgraded Hotels (₹46,149/- Per Person)',
+      subtitle: 'Lotus Villa (Phuentsholing) · City Heritage (Thimphu) · Metta Resort (Paro) · Yashshree Imperial (Siliguri)',
+      badge: 'Option 2 · ₹46,149/pp',
+      isDefault: false,
+      perAdultPrice: 46149,
+      adults: 2,
+      kids: 0,
+      baseAmount: 92298,
+      gstPercentage: 5,
+      gstAmount: 4615,
+      tcsPercentage: 0,
+      tcsAmount: 0,
+      finalQuotationAmount: 96913,
+      accommodations: [
+        { city: 'Phuentsholing', nights: 1, hotelName: 'Lotus Villa / Similar', roomCategory: '1 Double Room (MAP Plan)' },
+        { city: 'Thimphu', nights: 2, hotelName: 'City Heritage / Similar', roomCategory: '1 Double Room (MAP Plan)' },
+        { city: 'Paro', nights: 2, hotelName: 'Metta Resort / Similar', roomCategory: '1 Double Room (MAP Plan)' },
+        { city: 'Siliguri', nights: 1, hotelName: 'Yashshree Imperial / Similar', roomCategory: '1 Double Room (MAP Plan)' }
+      ]
+    }
+  ],
+  dayPlans: [
+    {
+      day: 1,
+      title: 'Day 1 | Arrival in Bagdogra — Scenic Drive to Phuentsholing',
+      route: 'Bagdogra Airport (IXB) → Jaigaon → Phuentsholing',
+      durationNote: 'Scenic Drive (approx. 4 - 4.5 hrs)',
+      intro: 'Upon arrival at Bagdogra Airport, meet our representative who will help you board your private Swift Dzire / Similar transfer to Bhutan. Enjoy your drive to the last Indian border town called Jaigaon, after which you will enter Bhutan. Arrive in Phuentsholing in the evening, check in to your hotel, and relax.',
+      timeline: [
+        'Arrival at Bagdogra Airport (IXB) and warm meet-and-greet by our representative',
+        'Board your comfortable Swift Dzire / Similar for a scenic drive through Dooars tea estates to Jaigaon',
+        'Cross the vibrant Indo-Bhutan border into Phuentsholing',
+        'Check-in to your hotel in Phuentsholing & freshen up',
+        'Evening free to explore the peaceful border town and colorful local markets',
+        'Delicious dinner and overnight stay in Phuentsholing [1N]'
+      ],
+      stayLocation: 'Phuentsholing',
+      image: '/images/bhutan2.jpg',
+      meals: 'Dinner'
+    },
+    {
+      day: 2,
+      title: 'Day 2 | Phuentsholing to Thimphu — Mountain Drive to Bhutan’s Capital',
+      route: 'Phuentsholing → Chuzom Confluence → Thimphu',
+      durationNote: 'Scenic Mountain Drive (approx. 5 - 6 hrs)',
+      intro: 'Post breakfast, complete the permit formalities at Jaigaon/Phuentsholing and start your drive to Thimphu. Today’s road journey will take you through some of the most beautiful countryside landscapes of Bhutan.',
+      timeline: [
+        'Post breakfast at hotel, complete tourist permit formalities',
+        'Board your dedicated Creta / MG / BYD with professional Bhutanese chauffeur & local guide',
+        'Pass through meandering mountain roads lined with broad-leaved forests, waterfalls, and quaint villages',
+        'En route, take a small stopover at Chuzom Bridge — the beautiful confluence of the Paro and Thimphu rivers with portraits of the King and Queen',
+        'By evening, reach Thimphu (2,334m) and check in to your hotel',
+        'Explore Thimphu — the only capital city in the world without traffic lights — or stroll through local handicraft markets',
+        'Dinner and overnight stay in Thimphu [1N]'
+      ],
+      stayLocation: 'Thimphu',
+      image: '/images/bhutan-cover2.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 3,
+      title: 'Day 3 | Excursion to Punakha — Dochu La Pass, Chimi Lhakhang & River Rafting',
+      route: 'Thimphu → Dochula Pass (3,100m) → Punakha Valley → Thimphu',
+      durationNote: 'Full Day Excursion & Adventure',
+      intro: 'Have your breakfast in the morning and get ready for a memorable day. Today, we take you to Punakha, located 75 km to the east of Thimphu, crossing the scenic Dochula Pass and enjoying an exhilarating river rafting experience.',
+      timeline: [
+        'Breakfast at hotel in Thimphu',
+        'First stop at Dochu La (3,100m) — one of Bhutan’s most scenic mountain passes',
+        'Admire panoramic views of the snow-clad eastern Himalayas while sipping hot tea/coffee at the pass café',
+        'Visit the 108 Druk Wangyal Chortens built in memory of fallen Bhutanese soldiers',
+        'Descend into the warm subtropical Punakha Valley',
+        'Experience thrilling River Rafting on the scenic Mo Chhu / Po Chhu river',
+        'Short hike across picturesque paddy fields to Chimi Lhakhang (the famed Temple of Fertility dedicated to Lam Drukpa Kuenley)',
+        'Marvel at the architectural grandeur of Punakha Dzong at the confluence of two rivers',
+        'Scenic drive back to Thimphu by evening',
+        'Dinner and overnight stay in Thimphu [2N]'
+      ],
+      sections: [
+        {
+          title: 'Included Punakha Highlights:',
+          items: [
+            '108 Druk Wangyal Chortens & Himalayan viewpoint at Dochula Pass (3,100m)',
+            'River Rafting session in Punakha included',
+            'Chimi Lhakhang fertility temple hike & Punakha Dzong view'
+          ]
+        }
+      ],
+      stayLocation: 'Thimphu',
+      image: '/images/bhutan6.PNG',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 4,
+      title: 'Day 4 | Thimphu Local Sightseeing & Scenic Transfer to Paro Valley',
+      route: 'Thimphu City Sightseeing → Paro Valley',
+      durationNote: 'Sightseeing & 1.5 hr Drive',
+      intro: 'Post breakfast, explore the spiritual and cultural highlights of Thimphu before boarding your transfer along the scenic river to Paro.',
+      timeline: [
+        'Breakfast at hotel and check-out',
+        'Visit the colossal Buddha Dordenma (Buddha Point) overlooking the entire Thimphu valley',
+        'Visit Simply Bhutan — living cultural museum showcasing traditional dress, music, and Bhutanese heritage',
+        'Board your transfer to Paro along the scenic Pa Chhu river (approx. 1.5 hrs drive)',
+        'Arrive in Paro and check in to your hotel/resort',
+        'Afternoon leisure to stroll through Paro town and quaint handicraft shops',
+        'Dinner and overnight stay in Paro [1N]'
+      ],
+      sections: [
+        {
+          title: 'Included Highlights Today:',
+          items: [
+            'Buddha Dordenma (Great Buddha Statue) viewpoint visit',
+            'Simply Bhutan living cultural museum experience',
+            'Scenic valley transfer from Thimphu to Paro'
+          ]
+        }
+      ],
+      stayLocation: 'Paro',
+      image: '/images/bhutan-cover3.PNG',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 5,
+      title: 'Day 5 | Paro Sightseeing — Hike to Iconic Tiger’s Nest & Hot Stone Bath',
+      route: 'Paro → Taktsang Hiking Trail → Traditional Hot Stone Bath → Paro',
+      durationNote: 'Pilgrimage Hike & Rejuvenation',
+      intro: 'Post breakfast, get ready to watch the most magical sight of Bhutan — the famous Taktsang Monastery (Tiger’s Nest), clinging impossibly to a sheer cliff 900 meters above the valley. In the evening, rejuvenate with a traditional Bhutanese Hot Stone Bath.',
+      timeline: [
+        'Early breakfast at hotel',
+        'Drive to the starting point of the Taktsang hiking trail (11 km from Paro)',
+        'Begin your hike through beautiful pine forests and fluttering prayer flags',
+        'Hike for 2-4 hours to reach the magnificent Tiger’s Nest Monastery perched at 3,120m',
+        'Spend peaceful time walking around the monastery, listening to prayer chants, and meditating in holy caves',
+        'Return trek to the base and drive back to Paro',
+        'Indulge in a unique Traditional Bhutanese Hot Stone Bath in Paro — river stones heated in wood fire infuse therapeutic minerals into fresh mountain spring water',
+        'Delicious dinner and overnight stay in Paro [2N]'
+      ],
+      sections: [
+        {
+          title: 'Included Signature Experiences:',
+          items: [
+            'Guided hike to Paro Taktsang (Tiger’s Nest Monastery)',
+            'Traditional Bhutanese Hot Stone Bath experience in Paro included'
+          ]
+        }
+      ],
+      stayLocation: 'Paro',
+      image: '/images/bhutan-cover1.jpg',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 6,
+      title: 'Day 6 | Paro to Siliguri — Scenic Mountain Descent & Border Crossing',
+      route: 'Paro Valley → Chuzom → Phuentsholing / Jaigaon → Siliguri',
+      durationNote: 'Scenic Return Journey (approx. 5 - 6 hrs)',
+      intro: 'Have your breakfast in Paro and start your return road trip descending through Bhutan’s picturesque mountain corridors back across the border to Siliguri.',
+      timeline: [
+        'Breakfast at resort and check-out',
+        'Board your dedicated Creta / MG / BYD and embark on a scenic downhill return road trip from Paro',
+        'Enjoy panoramic mountain vistas, valleys, and river streams along the drive',
+        'Reach Phuentsholing by afternoon and complete border crossing formalities into Jaigaon',
+        'Board your private Swift Dzire / Similar for a smooth drive through Dooars tea estates to Siliguri',
+        'Check-in to your hotel in Siliguri',
+        'Relax and unwind after the road journey',
+        'Dinner and overnight stay in Siliguri [1N]'
+      ],
+      stayLocation: 'Siliguri',
+      image: '/images/bhutan-cover4.PNG',
+      meals: 'Breakfast & Dinner'
+    },
+    {
+      day: 7,
+      title: 'Day 7 | Departure — Siliguri to Bagdogra Airport Transfer',
+      route: 'Siliguri Hotel → Bagdogra Airport (IXB)',
+      durationNote: 'Airport Transfer (approx. 20 - 30 mins)',
+      intro: 'After breakfast, take a smooth transfer from your Siliguri hotel to Bagdogra International Airport for your onward flight home with unforgettable Bhutan memories!',
+      timeline: [
+        'Breakfast at hotel and check-out',
+        'Transfer from Siliguri hotel to Bagdogra International Airport (IXB) in Swift Dzire / Similar',
+        'Tour concludes with wonderful lifelong memories of your Bhutan journey with Wanderphilia! 🇧🇹✨'
+      ],
+      stayLocation: 'Onward Flight — Tour Concludes',
+      image: '/images/bhutan3.jpg',
+      meals: 'Breakfast',
+      signOff: 'Wishing Vanishree & partner a magical, safe, and joyful Bhutan journey with Wanderphilia! 🌸✨'
+    }
+  ],
+  inclusions: [
+    '6 Nights Accommodation for 2 Adults in 1 Double Room on MAP Plan (Option 1 Deluxe: Meta Pemo Phuentsholing, Ugyen / Tsenden Thimphu, Eco Nest Paro, Cinderella Siliguri | Option 2: Lotus Villa Phuentsholing, City Heritage Thimphu, Metta Resort Paro, Yashshree Imperial Siliguri)',
+    'Daily Breakfast & Dinner included (Breakfast except Day 1 & Dinner except Day 7)',
+    'Exciting River Rafting experience in Punakha included',
+    'Unique Traditional Bhutanese Hot Stone Bath in Paro included',
+    'Dedicated Creta / MG / BYD for 6 Days in Bhutan Sector',
+    'Private Swift Dzire / Similar for Indian Sector (Bagdogra Airport ↔ Jaigaon / Phuentsholing & Siliguri)',
+    'Professional Local English-Speaking Bhutanese Guide throughout Bhutan sightseeing',
+    'Bhutan Government Sustainable Development Fee (SDF) included for all nights in Bhutan',
+    'All toll charges, parking fees, fuel, driver allowances & driver night charges included',
+    '24x7 Dedicated Wanderphilia trip assistance throughout the tour'
+  ],
+  exclusions: [
+    'Any flight or train tickets',
+    'GST (5%) is applicable extra on land package',
+    'Entry tickets to monuments, museums, or attractions (payable directly on spot)',
+    'Any food or beverage not included in the package (highway meals, refreshments, mineral water, alcoholic drinks)',
+    'Any personal expenses (tips to drivers/guide, camera fees, laundry, telephone bills, etc.)',
+    'Any cost arising due to natural calamities such as landslides or roadblocks',
+    'Cost arising due to any change in tourism policy between Bhutan and India',
+    'Cost arising due to change or delay in flight timings',
+    'Travel insurance or anything not specifically mentioned in inclusions'
+  ],
+  thingsToCarry: [
+    'Original Passport with minimum 6 months validity or original Voter ID Card',
+    'Passport-size photographs (minimum 4 copies)',
+    'Warm woolens, layered jacket & gloves for cool evenings in Thimphu & Paro',
+    'Sturdy trekking shoes / sneakers with good grip for Tiger’s Nest hike',
+    'Modest attire covering shoulders and knees for visiting Dzongs and Monasteries',
+    'Personal medicines, motion sickness tablets & lip balm / moisturizer',
+    'Sunglasses, sun hat & high SPF sunscreen',
+    'Universal power adapter & mobile power bank',
+    'Indian Currency notes (INR notes of ₹10, ₹20, ₹50, ₹100 & ₹500 are widely accepted in Bhutan)'
+  ],
+  showWithoutTaxesInProposal: true,
+  adults: 2,
+  kids: 0,
+  perAdultPrice: 40159,
+  baseAmount: 80318,
+  gstPercentage: 5,
+  gstAmount: 4016,
+  tcsPercentage: 0,
+  tcsAmount: 0,
+  finalQuotationAmount: 84334,
+  enableOnlineBooking: true,
+  enableTokenPayment: true,
+  enableAdvancePayment: true,
+  enableFullPayment: true
+};
+
 
 export const bhutanKunalManualItinerary: ManualItinerary = {
   id: 'bhutan-kunal',
@@ -14897,6 +15194,11 @@ export const manualItinerariesRegistry: Record<string, ManualItinerary> = {
   'bhutan-ms-heer': bhutanHeerManualItinerary,
   'wp-bhutan-heer': bhutanHeerManualItinerary,
 
+  // Bhutan Vanishree (6N/7D Phuentsholing, Thimphu, Paro & Siliguri, 2 Adults, 2 Hotel Options)
+  'bhutan-vanishree': bhutanVanishreeManualItinerary,
+  'vanishree-bhutan': bhutanVanishreeManualItinerary,
+  'bhutan-vanishree-6n7d': bhutanVanishreeManualItinerary,
+
   // Bhutan Mr. Kunal (7N/8D Super Deluxe, 15 Mar, 4 Adults + 2 Kids)
   'bhutan-kunal': bhutanKunalManualItinerary,
   'kunal-bhutan': bhutanKunalManualItinerary,
@@ -15055,6 +15357,7 @@ export function getManualItinerary(idOrSlug: string): ManualItinerary | null {
 
 export function getAllManualItineraries(): ManualItinerary[] {
   return [
+    bhutanVanishreeManualItinerary,
     vietnamSanjana3ManualItinerary,
     vietnamSanjhna9dManualItinerary,
     vietnamSanjhnaManualItinerary,
